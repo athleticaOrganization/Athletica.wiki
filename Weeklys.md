@@ -5,13 +5,13 @@
 <br>
 
 <details>
-<summary> 🗓️ Reuniones con Product Owner</summary>
+<summary> 📅🤝 Reuniones con Product Owner</summary>
 
 <div align="center">
 
 
 
-## **Primera Reunión con el PO**
+## **📌 Primera Reunión con el PO**
 > 🗓 **Date: 07/02/2026**
 
 ### **Resumen de la reunión:**
@@ -32,12 +32,11 @@ El Product Owner propuso un enfoque centrado en el usuario, empezando por evalua
 </details>
 
 <details>
-<summary> 🗓️ Reuniones (Team) </summary>
+<summary> 🎯 Reuniones (Team) </summary>
 
 <div align="center">
 
 
 
-## **Primera Reunión con el PO**
 
 
