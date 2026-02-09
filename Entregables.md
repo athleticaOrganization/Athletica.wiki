@@ -50,6 +50,7 @@ En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANC
 ### **1.2 Personas y roles del proyecto**
 
 | Nombre | Correo | Rol |
+| :-: | :- |
 | Sahian Salome Gutierrez Ossa | ssgutierro@eafit.edu.co | Desarrollador |
 | Alejandro Arteaga | aarteagah@eafit.edu.co | Desarrollador |
 | Daniela Salazar | dsalazara1@eafit.edu.co | Desarrollador |
