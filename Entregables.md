@@ -36,7 +36,94 @@ En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANC
 |Presentación|20|
 
 
-# <a name="_heading=h.35nkun2"></a>**Definición del Producto -> Daniela**
+# <a name="_heading=h.35nkun2"></a>**Definición del Producto**
+
+## **Sección 1. Generalidades del Proyecto**
+
+### **1.1 Descripción del problema y su solución software**
+
+<p>La **problemática** que abordamos es la dificultad que enfrentan muchas personas al momento de monitorear su rendimiento físico en el gimnasio a lo largo del tiempo. Actualmente, la mayoría de deportistas registran sus entrenamientos de manera informal en cuadernos o aplicaciones de notas, lo cual resulta poco eficiente, propenso a errores y con alto riesgo de pérdida de información. Esta falta de organización limita la posibilidad de analizar el progreso y tomar decisiones basadas en datos.</p>
+
+<p>Como **solución**, proponemos **Athletica**, una aplicación móvil que permite a los usuarios llevar un registro estructurado de sus entrenamientos, rutinas y alimentación, generando estadísticas y visualizaciones que faciliten la toma de decisiones orientadas a mejorar el rendimiento físico. Además, la plataforma busca simplificar la experiencia mediante funciones como la posibilidad de guardar y compartir rutinas creadas por otros usuarios, evitando comenzar desde cero y aportando un enfoque tipo comunidad. Asimismo, Athletica incluirá herramientas para la gestión de grupos de entrenamiento, permitiendo que entrenadores accedan al progreso y métricas de sus deportistas de forma centralizada.
+</p>
+
+### **1.2 Personas y roles del proyecto**
+
+| Nombre || Correo || Rol |
+| Sahian Salome Gutierrez Ossa | ssgutierro@eafit.edu.co | Desarrollador |
+| Alejandro Arteaga | aarteagah@eafit.edu.co | Desarrollador |
+| Daniela Salazar | dsalazara1@eafit.edu.co | Desarrollador |
+| Laura Marin | lmarinv2@eafit.edu.co | Desarrollador |
+| Juan Pablo Gaviria | jjgaviriaa@eafit.edu.co | Desarrollador |
+
+### **1.3 Público objetivo y contexto**
+
+<a href="https://lucid.app/lucidchart/9a0046dd-6f6b-4cc8-8bfe-33d5a50fe309/edit?viewport_loc=-43%2C97%2C1767%2C687%2C0_0&invitationId=inv_551c0c38-4623-4821-a969-5ddd6f2f4eb6">Diagrama de contexto:</a>
+
+<img width="1740" height="860" alt="Diag  de contexto - Athletica" src="https://github.com/user-attachments/assets/a3a99567-bce1-40c3-8b47-d249d050fcc9" />
+
+#### **Agentes externos**
+
+**1. Deportista (Usuario final)**
+
+<p>Es el actor principal del sistema. Interactúa con Athletica registrando sus entrenamientos, rutinas, cargas de trabajo y alimentación diaria. Además, consulta estadísticas, historial y métricas de progreso que le permiten optimizar su rendimiento físico y mantener constancia en sus objetivos.</p>
+
+**2. Entrenador**
+
+<p>Actor encargado de supervisar y gestionar el progreso de uno o varios deportistas. A través de Athletica, puede acceder a reportes de rendimiento, asignar rutinas, monitorear grupos de entrenamiento y apoyar el seguimiento personalizado de sus atletas mediante datos centralizados.</p>
+
+**3. Servicio de Autenticación (Firebase Auth / Google Login)**
+
+<p>Entidad externa encargada de gestionar el acceso seguro a la plataforma. Permite el registro e inicio de sesión de usuarios mediante credenciales verificadas, garantizando la autenticación y protección de la información personal dentro de Athletica.</p>
+
+**4. Catálogo Externo de Ejercicios (API de ejercicios)**
+
+<p>Servicio externo que proporciona información estructurada sobre ejercicios disponibles, incluyendo descripciones, categorías musculares y características técnicas. Athletica puede consumir este catálogo para facilitar la creación de rutinas sin necesidad de construir una base de datos desde cero.</p>
+
+**5. Servicio de Notificaciones (Firebase Cloud Messaging)**
+
+<p>Sistema externo utilizado para el envío de recordatorios y alertas al usuario. Permite notificar eventos relevantes como entrenamientos programados, seguimiento de hábitos o actualizaciones dentro de la aplicación, mejorando la interacción y retención del usuario.</p>
+
+### **1.4 Descripción del proceso de interacción**
+
+**Interacción del Deportista con el sistema**
+
+<p>El deportista utiliza Athletica como herramienta principal para registrar y monitorear su progreso físico. A través de la aplicación, ingresa datos relacionados con sus entrenamientos, como rutinas, ejercicios realizados, series, repeticiones y pesos utilizados, así como información sobre su alimentación diaria. El sistema procesa estos registros y le devuelve estadísticas, visualizaciones e historial de rendimiento, permitiéndole evaluar su evolución y tomar decisiones orientadas a mejorar sus resultados deportivos.</p>
+
+**Interacción del Entrenador con el sistema**
+
+<p>El entrenador interactúa con Athletica como un usuario con funciones de supervisión y gestión. Mediante la plataforma, puede acceder al progreso y métricas de sus deportistas, asignar rutinas de entrenamiento, administrar grupos y realizar seguimiento centralizado del rendimiento físico de sus atletas. El sistema le proporciona reportes y datos estructurados que facilitan la planificación, el control y la optimización del entrenamiento personalizado.</p>
+
+### **1.5 Glosario de términos**
+
+**- Ejercicio:** Actividad física individual dentro de una rutina, orientada al trabajo de un grupo muscular o habilidad específica (por ejemplo, press banca o sentadillas).
+
+**- Registro de entrenamiento:** Entrada de datos realizada por el usuario que almacena la información de un ejercicio ejecutado, incluyendo peso, repeticiones, series y fecha.
+
+**- Progreso físico:** Evolución del rendimiento del usuario a lo largo del tiempo, medida mediante cambios en cargas, volumen de entrenamiento, consistencia y otros indicadores.
+
+**- Volumen de entrenamiento:** Métrica que representa la carga total de trabajo realizada, calculada comúnmente como series × repeticiones × peso.
+
+**- Historial de entrenamientos:** Conjunto de registros almacenados que permite consultar sesiones pasadas y analizar la evolución del usuario.
+
+**- Seguimiento nutricional:** Proceso de registrar y controlar la alimentación diaria del usuario, con el fin de complementar el rendimiento deportivo.
+
+**- Comida (registro alimenticio):** Entrada que representa un alimento o conjunto de alimentos consumidos, asociada a datos nutricionales como calorías o macronutrientes.
+
+**- Macronutrientes:** Componentes principales de la dieta: proteínas, carbohidratos y grasas, utilizados para evaluar el aporte energético y nutricional.
+
+**- Estadísticas de rendimiento:** Indicadores generados por el sistema a partir de los registros del usuario, como progresión de fuerza, frecuencia de entrenamiento y metas alcanzadas.
+
+**- Grupo de entrenamiento:** Conjunto de usuarios organizados bajo la supervisión de un entrenador, utilizado para gestionar rutinas y monitorear el rendimiento colectivo.
+
+**- Entrenador:** Usuario con permisos adicionales dentro del sistema, encargado de asignar rutinas y consultar métricas de progreso de sus deportistas.
+
+**- Deportista (usuario final):** Usuario principal de Athletica que registra sus entrenamientos y alimentación para monitorear su progreso físico.
+
+**- Catálogo de ejercicios:** Repositorio de ejercicios disponibles en la aplicación, utilizados como base para crear rutinas y registrar sesiones.
+
+**- Notificación:** Mensaje enviado al usuario desde el sistema para recordatorios, alertas o eventos relevantes relacionados con entrenamientos o hábitos.
+
 
 |**Sección 1. Generalidades del Proyecto**||
 | :-: | :- |
