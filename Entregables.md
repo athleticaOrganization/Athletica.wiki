@@ -1,5 +1,6 @@
 <details>
 <summary> 🌟 Deliverable 1 </summary>
+
 # **Documento maestro - Sprint 0**
 
 # <a name="_heading=h.gjdgxs"></a>**Notas importantes:**
