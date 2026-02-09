@@ -61,9 +61,9 @@ En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANC
 
 <a href="https://lucid.app/lucidchart/9a0046dd-6f6b-4cc8-8bfe-33d5a50fe309/edit?viewport_loc=-43%2C97%2C1767%2C687%2C0_0&invitationId=inv_551c0c38-4623-4821-a969-5ddd6f2f4eb6">Diagrama de contexto:</a>
 
-<img width="1740" height="860" alt="Diag  de contexto - Athletica" src="https://github.com/user-attachments/assets/a3a99567-bce1-40c3-8b47-d249d050fcc9" />
+<img width="1540" height="860" alt="Diag  de contexto - Athletica" src="https://github.com/user-attachments/assets/a3a99567-bce1-40c3-8b47-d249d050fcc9" />
 
-<h4>Agentes externos</h4>
+<h4>Agentes externos:</h4>
 
 **1. Deportista (Usuario final)**
 
@@ -124,15 +124,6 @@ En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANC
 **- Catálogo de ejercicios:** Repositorio de ejercicios disponibles en la aplicación, utilizados como base para crear rutinas y registrar sesiones.
 
 **- Notificación:** Mensaje enviado al usuario desde el sistema para recordatorios, alertas o eventos relevantes relacionados con entrenamientos o hábitos.
-
-
-|**Sección 1. Generalidades del Proyecto**||
-| :-: | :- |
-|**Descripción del problema y su solución software**|Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.|
-|**Personas y roles del proyecto**|Una tabla que lista los integrantes del equipo, su correo institucional, foto, y el rol que desempeña.|
-|**Público objetivo y contexto**|<p>Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.</p><p>RECOMENDACIÓN: Elaborar un diagrama de contexto.</p>|
-|**Descripción del proceso de interacción**|Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.|
-|**Glosario de términos**|<p>Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.</p><p>Palabras clave</p>|
 
 Laura Marin
 
