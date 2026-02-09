@@ -1,4 +1,5 @@
-
+<details>
+<summary> 🌟 Deliverable 1 </summary>
 # **Documento maestro - Sprint 0**
 
 # <a name="_heading=h.gjdgxs"></a>**Notas importantes:**
@@ -87,3 +88,5 @@ La sustentación del **Sprint 0** debe cubrir los siguientes ítems:
 - Identificar y exponer aplicaciones similares que ya existan en el mercado y hablar sobre la ventaja competitiva que el sistema que el equipo va a desarrollar tenga sobre dichas aplicaciones.
 - Mostrar el *backlog.*
 - Se sugiere que sea tipo *pitch*.
+
+</details>
