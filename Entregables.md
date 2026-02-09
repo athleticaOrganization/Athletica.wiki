@@ -148,6 +148,41 @@ Laura Marin
 |**Modelado del dominio**|<p>Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.</p><p>Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.</p>|
 |**Descripción de los componentes**|<p>Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.</p><p>Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.</p>|
 |**Diagrama de componentes del sistema**|<p>Diagrama que muestre la solución arquitectónica del sistema.</p><p>Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios.</p>|
+
+### **Alcance**
+*Objetivo Principal del MVP:* El objetivo principal del MVP de Athletica es desarrollar una versión funcional, usable y técnicamente viable de la aplicación que permita validar el núcleo de la solución propuesta: el registro estructurado y el seguimiento del rendimiento físico y nutricional de los usuarios.
+
+Esta versión inicial se enfoca en proporcionar a los deportistas herramientas confiables para registrar sus entrenamientos, rutinas y alimentación diaria, así como visualizar su progreso a través de métricas y estadísticas básicas que faciliten la toma de decisiones orientadas a mejorar el desempeño físico.
+
+Asimismo, el MVP busca establecer una base sólida para la interacción entre deportistas y entrenadores, permitiendo la asignación de rutinas y la consulta centralizada del progreso, sin incorporar aún funcionalidades avanzadas de comunicación o comunidad. 
+
+De manera complementaria, el sistema integrará una primera aproximación de inteligencia artificial orientada a la recomendación de ejercicios, utilizando el historial de entrenamiento y el nivel del usuario como referencia, garantizando que dichas recomendaciones sean informativas y no clínicas, en concordancia con los límites definidos en los requisitos del proyecto.
+
+## **Dimensiones del sistema**
+
+**En desarrollo**
+
+Athletica, en su versión MVP, está diseñada para operar en un entorno de uso controlado y de carga moderada, propio de una aplicación en etapa inicial sin base de usuarios previa.
+ Métricas Objetivo (Fase de Prueba)
+- Usuarios de prueba: 5-7 (equipo de desarrollo y evaluadores)
+- Datos simulados: 50-100 perfiles mock para demostración
+- Carga en pruebas: < 5 RPS (peticiones por segundo)
+
+**Estimación en producción (Post-MVP)**
+
+Dado que el lanzamiento del MVP se realiza sin estrategias de difusión masiva, se asume un crecimiento orgánico. Por esta razón, se estima que el sistema tendrá entre 50 y 200 usuarios registrados durante su primera etapa de uso.
+No todos los usuarios utilizarán la aplicación de forma constante Por ello, se espera que aproximadamente entre 40% y 60% de los usuarios registrados se mantengan activos semanalmente, lo que equivale a entre 20 y 120 usuarios activos.
+El uso del sistema se concentrará principalmente en horarios asociados a las rutinas de entrenamiento, como las mañanas y las noches, momentos en los que se estima que alrededor del 10% de los usuarios activos estarán conectados al mismo tiempo, es decir, entre 5 y 15 usuarios concurrentes.
+Para estimar la carga del sistema, se consideró el comportamiento típico de un usuario durante una sesión, en la cual realiza acciones como iniciar sesión, consultar rutinas, registrar entrenamientos y alimentación, y revisar su progreso. Estas interacciones generan entre 5 y 10 acciones por sesión, lo que permite estimar una carga aproximada de 5 a 15 peticiones por segundo en los momentos de mayor actividad.
+La aplicación garantizará tiempos de respuesta óptimos para una experiencia fluida:
+Operaciones simples (login, registro básico): < 2 segundos
+Consultas con procesamiento (historial, métricas): 1-3 segundos
+Funcionalidades con IA/servicios externos: ≤ 4 segundos
+
+
+El volumen de datos por usuario será bajo (principalmente registros numéricos), asegurando estabilidad en el MVP y facilitando escalabilidad futura.
+
+
 # **Diseño de Interfaces -> Alejandro**
 
 |**Prototipo**|Presentar un prototipo dinámico *(tipo mockup-interactivo)* que permita las primeras pruebas de aceptación por parte del usuario.|
