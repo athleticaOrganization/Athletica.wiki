@@ -158,7 +158,7 @@ Asimismo, el MVP busca establecer una base sólida para la interacción entre de
 
 De manera complementaria, el sistema integrará una primera aproximación de inteligencia artificial orientada a la recomendación de ejercicios, utilizando el historial de entrenamiento y el nivel del usuario como referencia, garantizando que dichas recomendaciones sean informativas y no clínicas, en concordancia con los límites definidos en los requisitos del proyecto.
 
-## **Dimensiones del sistema**
+### **Dimensiones del sistema**
 
 **En desarrollo**
 
@@ -181,6 +181,128 @@ Funcionalidades con IA/servicios externos: ≤ 4 segundos
 
 
 El volumen de datos por usuario será bajo (principalmente registros numéricos), asegurando estabilidad en el MVP y facilitando escalabilidad futura.
+
+### **Requisitos no funcionales**
+
+
+**1. Seguridad**
+
+* RNF-01: El sistema deberá implementar autenticación mediante Firebase Auth, con contraseñas de al menos 8 caracteres que incluyan mayúsculas, minúsculas y números.
+
+* RNF-02: Toda comunicación cliente-servidor deberá usar HTTPS con TLS 1.2+, protegiendo credenciales y registros de entrenamiento.
+
+* RNF-03: Los datos sensibles de los usuarios (peso, progresos, historial) deberán almacenarse encriptados en reposo en la base de datos.
+
+**2.  Usabilidad**
+
+* RNF-04: La interfaz debe cumplir con Material Design (Android) y Human Interface Guidelines (iOS), asegurando coherencia visual entre plataformas.
+
+* RNF-05: Las pantallas deberán adaptarse a diferentes tamaños de dispositivo, manteniendo legibilidad, consistencia y funcionalidad.
+
+
+**3. Rendimiento**
+
+* RNF-06: La aplicación debe iniciar completamente en menos de 2 segundos en dispositivos de gama media 
+
+* RNF-07: Consultas de historial y métricas deben ejecutarse en menos de 3 segundos
+
+**4. Accesibilidad**
+
+* RNF-08: La interfaz debe ser clara y legible, con botones de al menos 44x44 píxeles para facilitar la interacción durante entrenamientos.
+
+**5. Disponibilidad**
+
+* RNF-9: Datos de usuario críticos deberán replicarse con mecanismos de respaldo diario y posibilidad de restauración en caso de fallo.
+
+### **Modelado del Dominio**
+
+Principales entidades que componen el dominio del negocio y la solución planteada.
+
+
+**1. Usuario**
+
+Entidad base que representa a cualquier persona que accede a la plataforma Athletica. Contiene la información general de identificación, credenciales y preferencias del sistema. A partir de esta entidad se derivan los distintos roles del sistema.
+
+
+**2. Deportista**
+
+Representa al usuario final que utiliza la aplicación para registrar y monitorear su actividad física y alimentación. Almacena información personal y física relevante, como peso, altura, nivel de experiencia y objetivos, permitiendo el seguimiento del progreso deportivo a lo largo del tiempo.
+
+**3. Entrenador**
+
+Entidad que representa al usuario con permisos avanzados para supervisar deportistas. Puede gestionar grupos de entrenamiento, asignar rutinas y planes de alimentación, así como consultar reportes y métricas del rendimiento de sus atletas de forma centralizada.
+
+**4. Grupo de Entrenamiento**
+
+Agrupa a varios deportistas bajo la supervisión de un entrenador. Facilita la organización de usuarios, la asignación de rutinas comunes y el seguimiento colectivo del progreso físico.
+
+ **5. Rutina**
+
+Conjunto estructurado de ejercicios planificados para una sesión o periodo de entrenamiento. Define el tipo de entrenamiento, duración estimada y objetivos específicos, y puede ser reutilizada, compartida o asignada por un entrenador.
+
+**6. Ejercicio**
+
+Entidad que representa un ejercicio base del catálogo de la aplicación. Contiene información general como nombre, descripción, grupo muscular y tipo de ejercicio, y sirve como referencia para la construcción de rutinas.
+
+**7. Ejercicio Rutina**
+
+Representa la configuración específica de un ejercicio dentro de una rutina determinada. Define parámetros como orden, series, repeticiones y tiempo de descanso, adaptando el ejercicio base a un plan de entrenamiento concreto.
+
+**8. Serie Ejecutada**
+
+Entidad que registra la ejecución real de un ejercicio durante una sesión de entrenamiento. Almacena datos como número de repeticiones, peso utilizado, tiempo de descanso y orden dentro del ejercicio, permitiendo un seguimiento detallado del rendimiento.
+
+**9. Registro de Entrenamiento**
+
+Representa una sesión de entrenamiento realizada por el deportista en una fecha determinada. Agrupa las series ejecutadas y almacena información general como duración, calorías estimadas y estado de finalización.
+
+**10. Registro de Comida**
+
+Entidad encargada de almacenar la información de la alimentación diaria del usuario. Incluye datos como fecha, alimentos consumidos, porciones, calorías y macronutrientes, permitiendo el seguimiento nutricional complementario al entrenamiento.
+
+ **11. Estadística**
+
+Entidad que representa los indicadores generados a partir del análisis de los registros del usuario. Incluye métricas como volumen de entrenamiento, progresión de fuerza, calorías consumidas y frecuencia de entrenamiento, facilitando la evaluación del progreso físico.
+
+**12. Reporte**
+
+Representa un resumen estructurado del rendimiento del usuario durante un periodo determinado. Contiene estadísticas consolidadas y es utilizado tanto por el deportista como por el entrenador para analizar resultados y tomar decisiones.
+
+**13. Objetivo**
+
+Entidad que define metas personales del usuario relacionadas con su rendimiento físico, como aumento de fuerza, reducción de peso o mejora de resistencia. Incluye valores esperados y fechas límite para evaluar su cumplimiento.
+
+**14. Publicación**
+
+Permite a los usuarios compartir contenido dentro de la comunidad Athletica, como rutinas o avances personales. Facilita la interacción social, el intercambio de conocimiento y la motivación entre usuarios.
+
+ **15. Mensaje**
+
+Entidad que representa la comunicación directa entre usuarios dentro del sistema. Permite la interacción entre deportistas y entrenadores mediante conversaciones privadas.
+
+ **16. Conversación**
+
+Agrupa los mensajes intercambiados entre dos o más usuarios. Permite mantener un historial organizado de la comunicación dentro de la plataforma.
+
+**17. Notificación**
+
+Entidad encargada de informar al usuario sobre eventos relevantes, como entrenamientos programados, recordatorios, metas o mensajes recibidos. Mejora la interacción y la adherencia al uso de la aplicación.
+
+ **18. Logro**
+
+Representa reconocimientos otorgados al usuario por cumplir metas o hitos específicos dentro de la aplicación. Se utiliza como mecanismo de motivación y gamificación.
+
+**19. Preferencia**
+
+Entidad que almacena las configuraciones personalizadas del usuario, como idioma, formato de notificaciones y opciones visuales de la aplicación.
+
+
+### **Diagrama del Dominio**
+<img  alt="Clase UML (5)" src="https://github.com/user-attachments/assets/46c17063-3255-48e4-baf1-6870db503e56" />
+
+
+
+
 
 
 # **Diseño de Interfaces -> Alejandro**
