@@ -63,7 +63,7 @@ En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANC
 
 <img width="1740" height="860" alt="Diag  de contexto - Athletica" src="https://github.com/user-attachments/assets/a3a99567-bce1-40c3-8b47-d249d050fcc9" />
 
-#### **Agentes externos**
+<h4>Agentes externos</h4>
 
 **1. Deportista (Usuario final)**
 
