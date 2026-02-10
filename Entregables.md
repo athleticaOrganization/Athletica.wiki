@@ -319,7 +319,9 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 
 
+<img alt="image" src="https://github.com/user-attachments/assets/5f4ad530-fc67-4614-97d7-fbfe86c6c3b3" />
 
+**Link:** https://app.creately.com/d/a6Xw27Pr9mn/edit
 
 
 
