@@ -140,16 +140,9 @@ Laura Marin
 |***Backlog***|<p>Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la Wiki.</p><p>Deben ser al menos 20 historias de usuario, reunidas en épicas.</p><p>Usaremos para planeacion el metodo moscow, que cada integrante haga n requisitos para sprint 1</p>|
 |**Sprint 1 *Planning***|<p>Detalle las historias de usuario asignadas para el **Sprint 1**.<br>Cada historia debe de incluir:</p><p>- Lista de tareas que se deben de cumplir</p><p>- Criterios de aceptación</p><p>- Estimación de esfuerzo</p><p>- Responsable</p>|
 
-# **Diseño de la Arquitectura -> Salome**
+# **Sección 4. Diseño de la Arquitectura**
 
-|**Alcance**|Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.|
-| :-: | :- |
-|**Dimensiones del sistema y Requisitos no funcionales**|<p>Descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir por segundo, y otras dimensiones y medidas que den claridad sobre el tamaño de los escenarios donde será usado el sistema.</p><p>Adicionar cualesquiera otros requisitos no funcionales a tener en cuenta, como seguridad, accesibilidad, usabilidad, etc.</p>|
-|**Modelado del dominio**|<p>Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.</p><p>Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.</p>|
-|**Descripción de los componentes**|<p>Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.</p><p>Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.</p>|
-|**Diagrama de componentes del sistema**|<p>Diagrama que muestre la solución arquitectónica del sistema.</p><p>Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios.</p>|
-
-### **Alcance**
+### **4.1 Alcance**
 *Objetivo Principal del MVP:* El objetivo principal del MVP de Athletica es desarrollar una versión funcional, usable y técnicamente viable de la aplicación que permita validar el núcleo de la solución propuesta: el registro estructurado y el seguimiento del rendimiento físico y nutricional de los usuarios.
 
 Esta versión inicial se enfoca en proporcionar a los deportistas herramientas confiables para registrar sus entrenamientos, rutinas y alimentación diaria, así como visualizar su progreso a través de métricas y estadísticas básicas que faciliten la toma de decisiones orientadas a mejorar el desempeño físico.
@@ -158,7 +151,7 @@ Asimismo, el MVP busca establecer una base sólida para la interacción entre de
 
 De manera complementaria, el sistema integrará una primera aproximación de inteligencia artificial orientada a la recomendación de ejercicios, utilizando el historial de entrenamiento y el nivel del usuario como referencia, garantizando que dichas recomendaciones sean informativas y no clínicas, en concordancia con los límites definidos en los requisitos del proyecto.
 
-### **Dimensiones del sistema**
+### **4.2 Dimensiones del sistema**
 
 **En desarrollo**
 
@@ -182,7 +175,7 @@ Funcionalidades con IA/servicios externos: ≤ 4 segundos
 
 El volumen de datos por usuario será bajo (principalmente registros numéricos), asegurando estabilidad en el MVP y facilitando escalabilidad futura.
 
-### **Requisitos no funcionales**
+### **4.2.1 Requisitos no funcionales**
 
 
 **1. Seguridad**
@@ -214,7 +207,7 @@ El volumen de datos por usuario será bajo (principalmente registros numéricos)
 
 * RNF-9: Datos de usuario críticos deberán replicarse con mecanismos de respaldo diario y posibilidad de restauración en caso de fallo.
 
-### **Modelado del Dominio**
+### **4.3 Modelado del Dominio**
 
 Principales entidades que componen el dominio del negocio y la solución planteada.
 
@@ -297,8 +290,26 @@ Representa reconocimientos otorgados al usuario por cumplir metas o hitos espec�
 Entidad que almacena las configuraciones personalizadas del usuario, como idioma, formato de notificaciones y opciones visuales de la aplicación.
 
 
-### **Diagrama del Dominio**
+### **4.3.1 Diagrama del Dominio**
 <img  alt="Clase UML (5)" src="https://github.com/user-attachments/assets/46c17063-3255-48e4-baf1-6870db503e56" />
+
+**Link:** https://lucid.app/lucidchart/e07fde2e-7d4b-4882-a576-011f889e3f23/edit?viewport_loc=-727%2C120%2C4395%2C2062%2C2siqD6Z4m8hI&invitationId=inv_c6ba0b8e-a19b-4301-95b1-0c449e553ae2
+
+### 4.4 Descripción de los Componentes del Sistema Athletica
+
+| Componente | Descripción | Responsabilidades | Tecnologías |
+|-----------|-------------|-------------------|-------------|
+| 1. Frontend (Aplicación Móvil) | Interfaz de usuario que permite la interacción directa de deportistas y entrenadores con la aplicación Athletica. | Autenticación e inicio de sesión del usuario<br>Registro y edición del perfil<br>Gestión de rutinas, ejercicios y entrenamientos<br>Visualización de estadísticas y reportes<br>Registro de alimentación y metas<br>Interacción social (publicaciones, mensajes y notificaciones) | Flutter<br>Dart<br>HTTP / REST<br>Charts (Flutter packages)<br>Firebase Cloud Messaging (FCM) |
+| 2. Backend (API de Negocio) | Subsistema central encargado de la lógica de negocio, validación de datos y orquestación de procesos mediante una API REST. | Gestión de usuarios, deportistas y entrenadores<br>Administración de rutinas, ejercicios y entrenamientos<br>Procesamiento de estadísticas y reportes<br>Gestión de planes de alimentación y objetivos<br>Control de permisos y roles<br>Integración con servicios externos | Django<br>Django REST Framework<br>Python<br>JWT |
+| 3. Persistencia de Datos | Subsistema responsable del almacenamiento y gestión de la información del sistema, garantizando integridad y consistencia. | Almacenamiento de usuarios, entrenamientos y rutinas<br>Persistencia de datos nutricionales y estadísticas<br>Gestión de relaciones entre entidades del dominio | PostgreSQL<br>Django ORM |
+| 4. Autenticación y Seguridad | Componente encargado de garantizar el acceso seguro a la plataforma y la protección de la información sensible. | Registro e inicio de sesión de usuarios<br>Validación de credenciales<br>Gestión de tokens de acceso<br>Protección de endpoints | Firebase Authentication<br>JWT<br>HTTPS |
+| 5. Notificaciones | Subsistema encargado de la gestión y envío de notificaciones y recordatorios relevantes para los usuarios. | Envío de recordatorios de entrenamientos<br>Alertas de metas, logros y mensajes<br>Notificaciones de actividades del entrenador | Firebase Cloud Messaging (FCM)<br>Django Tasks / Celery |
+| 6. Comunidad y Comunicación | Subsistema que permite la interacción social entre los usuarios de la plataforma. | Gestión de publicaciones y rutinas compartidas<br>Sistema de mensajería privada<br>Gestión de comentarios y reacciones | Django REST Framework |
+| 7. Inteligencia Artificial (IA) | Componente encargado del análisis de datos del usuario y generación de recomendaciones personalizadas mediante servicios de IA externos. | Análisis del historial de entrenamientos y progreso<br>Generación de recomendaciones personalizadas<br>Soporte a la toma de decisiones del deportista | APIs externas de IA<br>HTTP / REST<br>Django como intermediario<br>JSON |
+
+
+
+
 
 
 
