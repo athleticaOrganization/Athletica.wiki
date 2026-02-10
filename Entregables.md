@@ -295,7 +295,14 @@ Entidad que almacena las configuraciones personalizadas del usuario, como idioma
 
 **Link:** https://lucid.app/lucidchart/e07fde2e-7d4b-4882-a576-011f889e3f23/edit?viewport_loc=-727%2C120%2C4395%2C2062%2C2siqD6Z4m8hI&invitationId=inv_c6ba0b8e-a19b-4301-95b1-0c449e553ae2
 
-### 4.4 Descripción de los Componentes del Sistema Athletica
+### **4.4 Descripción de los Componentes del Sistema Athletica**
+
+
+El diseño del sistema Athletica se basa en una arquitectura cliente–servidor de tres capas: presentación, lógica de negocio y datos. 
+
+La capa de presentación está representada por la aplicación móvil, encargada de la interacción con el usuario. La capa de lógica de negocio corresponde al backend desarrollado en Django, que centraliza las reglas del sistema y actúa como único intermediario entre el cliente, la base de datos y los servicios externos. La capa de datos se encarga de la persistencia de la información mediante una base de datos relacional.
+
+Aunque el sistema incluye múltiples componentes funcionales (autenticación, notificaciones, comunidad e inteligencia artificial), estos no constituyen capas independientes, sino servicios y subsistemas integrados dentro de la capa de lógica de negocio o consumidos como servicios cloud externos (SaaS). Dichos servicios cloud permiten delegar funcionalidades complejas (como autenticación, mensajería o análisis inteligente) a plataformas especializadas, mantenimiento y escalabilidad del sistema.
 
 | Componente | Descripción | Responsabilidades | Tecnologías |
 |-----------|-------------|-------------------|-------------|
@@ -306,6 +313,9 @@ Entidad que almacena las configuraciones personalizadas del usuario, como idioma
 | 5. Notificaciones | Subsistema encargado de la gestión y envío de notificaciones y recordatorios relevantes para los usuarios. | Envío de recordatorios de entrenamientos<br>Alertas de metas, logros y mensajes<br>Notificaciones de actividades del entrenador | Firebase Cloud Messaging (FCM)<br>Django Tasks / Celery |
 | 6. Comunidad y Comunicación | Subsistema que permite la interacción social entre los usuarios de la plataforma. | Gestión de publicaciones y rutinas compartidas<br>Sistema de mensajería privada<br>Gestión de comentarios y reacciones | Django REST Framework |
 | 7. Inteligencia Artificial (IA) | Componente encargado del análisis de datos del usuario y generación de recomendaciones personalizadas mediante servicios de IA externos. | Análisis del historial de entrenamientos y progreso<br>Generación de recomendaciones personalizadas<br>Soporte a la toma de decisiones del deportista | APIs externas de IA<br>HTTP / REST<br>Django como intermediario<br>JSON |
+
+
+### **4.5 Diagrama de componentes del sistema**
 
 
 
