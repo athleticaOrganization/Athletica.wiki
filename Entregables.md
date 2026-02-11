@@ -333,8 +333,11 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 # **Diseño de Interfaces -> Alejandro**
 
-|**Prototipo**|Presentar un prototipo dinámico *(tipo mockup-interactivo)* que permita las primeras pruebas de aceptación por parte del usuario.|
-| :-: | :- |
+<img width="900" height="700" alt="Prototipos" src="https://github.com/user-attachments/assets/8dd7ed38-4bb3-4071-9e3d-dd550a476982" />
+
+**Link:** Demo Figma [aquí](https://www.figma.com/make/bW1o2RyLs23eo0JhEaV6dP/Fitness-app-design-Athletica?fullscreen=1&t=xvkwaSWUjLup2GnT-1)
+
+
 |**Prueba de prototipo**|Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.|
 
 </details>
