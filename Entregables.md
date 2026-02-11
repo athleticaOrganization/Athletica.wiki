@@ -337,7 +337,24 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 **Link:** Demo Figma [aquí](https://www.figma.com/make/bW1o2RyLs23eo0JhEaV6dP/Fitness-app-design-Athletica?fullscreen=1&t=xvkwaSWUjLup2GnT-1)
 
+## Pruebas de uso con 2 personas probando el demo (no el PO)
 
-|**Prueba de prototipo**|Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.|
+
+Feedback general, la pantalla de comunidad puede generar confusión si hago parte de un grupo de entrenamiento, cambiar a Blog.
+
+Mejorar la disposición de información en el perfil para que sea mas claro y fácil de encontrar todo.
+
+Podríamos omitir algunas funcionalidades para un usuario entrenador y para este tipo de usuario centrar los datos que se presentan mas en los grupos de trabajo de tiene y sus ejercicios asigandos
+
+|<a name="_heading=h.1fob9te"></a>**Tarea**|**Feedback**|
+| :-: | :-: |
+|**Tipo cliente**|**Usuario**|
+|Llega a la sección de comida|Es fácil llegar porque el acceso es directo y lineal, las acciones que tengo que hacer son intuitivas |
+|Encontrar ejercicios asignados|Es difícil encontrar porque está muy escondido, debería estar en la pestaña de ejercicios o en el perfil pero de manera más visible|
+|Compartir métricas con el entrenador|La opción de compartir métricas también debería estar en ejercicios, tiene que ser más visible|
+|**Tipo cliente**|**Entrenador**|
+|Completar datos iniciales |El usuario entrenador no debería llenar un formulario igual al de usuario ya que siente que no son muy necesario para alguien como entrenador|
+|Buscar dónde está el grupo de entrenamiento|Llega a esta sección luego de investigar la página de entrenamientos, tiene más sentido que esté en esta página|
+
 
 </details>
