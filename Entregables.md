@@ -1,5 +1,5 @@
 <details>
-<summary> 🌟 Deliverable 1 </summary>
+<summary> 🌟 Entregable 1 </summary>
 
 
 
