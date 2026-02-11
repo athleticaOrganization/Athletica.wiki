@@ -331,7 +331,7 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 
 
-# **Diseño de Interfaces -> Alejandro**
+# **Diseño de Interfaces**
 
 <img width="900" height="700" alt="Prototipos" src="https://github.com/user-attachments/assets/8dd7ed38-4bb3-4071-9e3d-dd550a476982" />
 
