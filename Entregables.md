@@ -331,27 +331,10 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 
 
-
-
 # **Diseño de Interfaces -> Alejandro**
 
 |**Prototipo**|Presentar un prototipo dinámico *(tipo mockup-interactivo)* que permita las primeras pruebas de aceptación por parte del usuario.|
 | :-: | :- |
 |**Prueba de prototipo**|Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.|
-
-# **Sustentación**
-Es de carácter obligatorio para todos los integrantes; Si un integrante no asiste ni presenta la sustentación tendrá una nota de 0,0 EN EL SPRINT. 
-## <a name="_heading=h.ri1nicig35nb"></a>**Para el cliente y profesor**
-La sustentación del **Sprint 0** debe cubrir los siguientes ítems:
-
-- Problemática que se está abordando. Obligatorio mencionar cifras y estadísticas que sustenten la problemática.
-- Presentar la solución propuesta y explicar cómo ésta resolvería o ayudaría a resolver la problemática.
-  - Exponer la arquitectura planteada para la solución.
-  - Enumerar las tecnologías que se van a usar para el desarrollo de la aplicación *(lenguajes de programación, frameworks, bibliotecas, bases de datos, etc)*.
-  - Explicar las principales funcionalidades que tendrá el sistema en relación a la solución.
-  - Enseñar los prototipos, preferiblemente si son interactivos.
-- Identificar y exponer aplicaciones similares que ya existan en el mercado y hablar sobre la ventaja competitiva que el sistema que el equipo va a desarrollar tenga sobre dichas aplicaciones.
-- Mostrar el *backlog.*
-- Se sugiere que sea tipo *pitch*.
 
 </details>
