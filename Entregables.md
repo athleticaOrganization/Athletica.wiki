@@ -1,39 +1,6 @@
 <details>
 <summary> 🌟 Deliverable 1 </summary>
 
-# **Documento maestro - Sprint 0**
-
-# <a name="_heading=h.gjdgxs"></a>**Notas importantes:**
-- Por cada sprint es necesario tener un repositorio de las ceremonias hechas al interior del equipo, con sus respectivas evidencias *(grabaciones, fotos, actas de reuniones)*. Estas evidencias tendrán un peso en la rúbrica de evaluación.
-- En este documento se enuncian los contenidos de cada entrega, pero no serán documentos en Word, sino que serán secciones dentro de una Wiki *(o su elemento homólogo en la herramienta de gestión del proyecto que se esté trabajando)*.
-- En cada entrega hay una presentación, y cada presentación tiene contenidos asociados.
-- La sustentación de cada entrega es de carácter obligatorio. Ojo: si un integrante no asiste a la sustentación tendrá 0.0 en la nota completa del sprint.
-- Este documento estará disponible en Teams.
-
-
-# **Entrega Sprint 0**
-A continuación, encontrarán todos los ítems evaluables para el **Sprint 0**.
-
-Recuerden que toda la entrega debe diligenciarse en la plataforma de gestión de proyectos que se esté utilizando. NO se recibe un documento por aparte; SOLO SE REVISA LA HERRAMIENTA DE GESTIÓN DE PROYECTOS**.**
-
-En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANCES A NIVEL DE DESARROLLO.
-
-## **Entregables:**
-- Repositorios creados.
-- Acuerdos con el cliente.
-- Evidencias de las ceremonias.
-- Definición del Producto.
-- Diseño de la Arquitectura.
-- Mockups de las Interfaces de la aplicación a construir.
-- Sustentación *(hay sustentación para clientes, y para los profesores)*.
-
-|<a name="_heading=h.1fob9te"></a>**Entregable**|**Peso en la nota**|
-| :-: | :-: |
-|Repositorios, Wiki, Acuerdos con el cliente, y Evidencias de las ceremonias|10|
-|Definición del Producto|20|
-|Diseño de la Arquitectura|30|
-|Mockups de las Interfaces|20|
-|Presentación|20|
 
 
 # <a name="_heading=h.35nkun2"></a>**Definición del Producto**
@@ -125,20 +92,30 @@ En este Sprint nos centramos en la definición del producto. NO SE ESPERAN AVANC
 
 **- Notificación:** Mensaje enviado al usuario desde el sistema para recordatorios, alertas o eventos relevantes relacionados con entrenamientos o hábitos.
 
-Laura Marin
+## **Sección 2. Determinación de necesidades**
 
-|**Sección 2. Determinación de necesidades**||
-| :-: | :- |
-|**Requisitos Funcionales**|<p>Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.</p><p>Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.</p>|
-|**Análisis de la competencia**|<p>Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.</p><p>Por cada aplicación identificada identificar: cuál empresa la ofrece, su costo, y una breve descripción del factor que diferencia la solución propuesta por ustedes.</p>|
+### **Requisitos Funcionales**
+Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.</p><p>Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.</p>
+
+### **Análisis de la competencia**
 
 
+<p>Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.</p><p>Por cada aplicación identificada identificar: cuál empresa la ofrece, su costo, y una breve descripción del factor que diferencia la solución propuesta por ustedes.</p>
 
-|**Sección 3. *User Story Mapping* y *Backlog* del Producto -> Juan Pablo**||
-| :-: | :- |
-|***Story Mapping***|<p>Realice el Story Mapping del sistema que se va a desarrollar.</p><p>Se puede realizar en páginas externas como Canva o Miro.</p>|
-|***Backlog***|<p>Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la Wiki.</p><p>Deben ser al menos 20 historias de usuario, reunidas en épicas.</p><p>Usaremos para planeacion el metodo moscow, que cada integrante haga n requisitos para sprint 1</p>|
-|**Sprint 1 *Planning***|<p>Detalle las historias de usuario asignadas para el **Sprint 1**.<br>Cada historia debe de incluir:</p><p>- Lista de tareas que se deben de cumplir</p><p>- Criterios de aceptación</p><p>- Estimación de esfuerzo</p><p>- Responsable</p>|
+## **Sección 3. *User Story Mapping* y *Backlog* del Producto**
+
+### ***Story Mapping***
+
+<p>Realice el Story Mapping del sistema que se va a desarrollar.</p><p>Se puede realizar en páginas externas como Canva o Miro.</p>|
+
+### ***Backlog***
+
+<p>Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la Wiki.</p><p>Deben ser al menos 20 historias de usuario, reunidas en épicas.</p><p>Usaremos para planeacion el metodo moscow, que cada integrante haga n requisitos para sprint 1</p>
+
+### **Sprint 1 *Planning***
+
+<p>Detalle las historias de usuario asignadas para el **Sprint 1**.<br>Cada historia debe de incluir:</p><p>- Lista de tareas que se deben de cumplir</p><p>- Criterios de aceptación</p><p>- Estimación de esfuerzo</p><p>- Responsable</p>
+
 
 # **Sección 4. Diseño de la Arquitectura**
 
@@ -321,23 +298,20 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 ### **4.5 Diagrama de componentes del sistema**
 
-
-
 <img  alt="image" src="https://github.com/user-attachments/assets/3395f79c-f361-4620-95d3-08ab31a77b28" />
-
 
 **Link:** https://app.creately.com/d/a6Xw27Pr9mn/edit
 
 
 
 
-# **Diseño de Interfaces**
+## **Sección 5. Diseño de Interfaces**
 
 <img width="900" height="700" alt="Prototipos" src="https://github.com/user-attachments/assets/8dd7ed38-4bb3-4071-9e3d-dd550a476982" />
 
 **Link:** Demo Figma [aquí](https://www.figma.com/make/bW1o2RyLs23eo0JhEaV6dP/Fitness-app-design-Athletica?fullscreen=1&t=xvkwaSWUjLup2GnT-1)
 
-## Pruebas de uso con 2 personas probando el demo (no el PO)
+### **Sección 5.1 Pruebas de uso con 2 personas probando el demo (no el PO)**
 
 
 Feedback general, la pantalla de comunidad puede generar confusión si hago parte de un grupo de entrenamiento, cambiar a Blog.
