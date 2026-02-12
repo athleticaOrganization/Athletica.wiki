@@ -99,11 +99,14 @@
 
 **- RF-01
 Cuando un usuario o entrenador accede a la aplicación, el sistema deberá proporcionar el registro e inicio de sesión con validación segura de credenciales, si y solo si los datos ingresados son válidos.
-RF-02
+
+**- RF-02
 Cuando un usuario inicia sesión, el sistema deberá permitir la creación, edición y eliminación del perfil personal con información básica y datos físicos.
-RF-03
+
+**- RF-03
 Mientras el usuario utiliza la aplicación, el sistema deberá proporcionar la clasificación automática del nivel de experiencia desde principiante hasta avanzado, con base en su historial.
-RF-04
+
+**- RF-04
 Cuando el usuario registra una rutina, el sistema deberá almacenar cada rutina personalizada con fecha, duración y tipo de entrenamiento.
 RF-05
 Cuando el usuario agrega un ejercicio, el sistema deberá almacenar cada ejercicio con series, repeticiones y peso.
