@@ -198,7 +198,7 @@ El sistema no deberá integrar dispositivos inteligentes externos.
 **RF-30 – Asesoría médica**  
 El sistema no deberá proporcionar asesoría médica profesional.
 
---
+---
 ## **2.1 Análisis de la competencia**
 
 
@@ -264,7 +264,7 @@ Apple Salud se centra en la integración y visualización de datos de salud gene
 Athletica, por su parte, se enfoca específicamente en objetivos fitness y rendimiento en gimnasio, integrando entrenamiento y nutrición en una sola plataforma sin depender de múltiples aplicaciones externas.
 
 
-**Conclusión Comparativa**
+### **Conclusión Comparativa**
 
 Aunque Garmin Connect, Samsung Health y Apple Salud ofrecen funcionalidades relacionadas con el monitoreo de actividad y salud, ninguna integra de manera especializada:
 
@@ -275,7 +275,7 @@ Aunque Garmin Connect, Samsung Health y Apple Salud ofrecen funcionalidades rela
 
 Athletica se diferencia al ofrecer una solución centrada en entrenamiento de fuerza y nutrición integrada, accesible sin necesidad obligatoria de dispositivos externos.
 
---
+---
 ## **Sección 3. *User Story Mapping* y *Backlog* del Producto**
 
 ### ***Story Mapping***
