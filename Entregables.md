@@ -97,10 +97,10 @@
 ### **Requisitos Funcionales**
 <p>Los requisitos del sistema Athletica fueron priorizados mediante la técnica MoSCoW, permitiendo organizar las funcionalidades según su criticidad, valor para el usuario y viabilidad técnica, garantizando el desarrollo progresivo del producto.</p>
 
-**- RF-01
+**- RF-01 **
 Cuando un usuario o entrenador accede a la aplicación, el sistema deberá proporcionar el registro e inicio de sesión con validación segura de credenciales, si y solo si los datos ingresados son válidos.
 
-**- RF-02
+**- RF-02 **
 Cuando un usuario inicia sesión, el sistema deberá permitir la creación, edición y eliminación del perfil personal con información básica y datos físicos.
 
 **- RF-03
