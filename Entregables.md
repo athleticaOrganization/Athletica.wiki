@@ -96,12 +96,12 @@ Los requisitos funcionales del sistema **Athletica** fueron priorizados mediante
 
 ---
 
-#Funcionalidades esenciales para el funcionamiento del sistema.
+# Funcionalidades esenciales para el funcionamiento del sistema.
 
-## RF-01 – Registro e inicio de sesión
+### RF-01 – Registro e inicio de sesión
 El sistema deberá proporcionar el registro e inicio de sesión con validación segura de credenciales, si y solo si los datos ingresados son válidos.
 
-## RF-02 – Gestión de perfil
+### RF-02 – Gestión de perfil
 El sistema deberá permitir la creación, edición y eliminación del perfil personal con información básica y datos físicos.
 
 ## RF-03 – Clasificación automática de nivel
