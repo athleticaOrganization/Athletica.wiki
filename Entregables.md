@@ -99,6 +99,8 @@ Los requisitos funcionales del sistema **Athletica** fueron priorizados mediante
 ---
 ## Funcionalidades esenciales para el funcionamiento del sistema.
 
+<p>Los requisitos del sistema Athletica fueron priorizados mediante la técnica MoSCoW, permitiendo organizar las funcionalidades según su criticidad, valor para el usuario y viabilidad técnica, garantizando el desarrollo progresivo del producto.</p>
+
 **RF-01 – Registro e inicio de sesión**  
 El sistema deberá proporcionar el registro e inicio de sesión con validación segura de credenciales, si y solo si los datos ingresados son válidos.
 
@@ -138,8 +140,6 @@ El sistema deberá mostrar el progreso del usuario mediante reportes detallados 
 **RF-13 – Definición de metas**  
 El sistema deberá registrar los objetivos personales con fechas y valores esperados.
 
----
-
 **Funcionalidades importantes pero no críticas para la primera versión.**
 
 **RF-14 – Estadísticas comparativas**  
@@ -160,7 +160,6 @@ El sistema debería permitir mensajería directa entre usuario y entrenador.
 **RF-19 – Publicación de rutinas**  
 El sistema debería permitir la publicación de rutinas con permisos configurables.
 
----
 
 **Funcionalidades complementarias que aportan valor adicional.**
 
@@ -185,12 +184,10 @@ El sistema podría almacenar rutinas externas en una biblioteca personal.
 **RF-26 – Gamificación**  
 El sistema podría incluir mecanismos de gamificación como niveles y retos.
 
----
-
 **Funcionalidades excluidas del alcance actual del proyecto.**
 
 **RF-27 – Inteligencia artificial avanzada**  
-El sistema no deberá proporcionar planes personalizados mediante inteligencia artificial.
+El sistema no deberá proporcionar planes personalizados de alimentación mediante inteligencia artificial.
 
 **RF-28 – Videollamadas**  
 El sistema no deberá permitir videollamadas con entrenadores.
@@ -201,7 +198,7 @@ El sistema no deberá integrar dispositivos inteligentes externos.
 **RF-30 – Asesoría médica**  
 El sistema no deberá proporcionar asesoría médica profesional.
 
-
+--
 ## **2.1 Análisis de la competencia**
 
 
@@ -224,7 +221,6 @@ Athletica, en cambio, está diseñada para:
 - Integración directa con planes de alimentación.
 - Uso independiente de dispositivos externos.
 
----
 
 ## 2. Samsung Health
 
@@ -246,7 +242,6 @@ Samsung Health ofrece un seguimiento general de salud y actividad física, pero:
 
 Athletica propone una solución especializada en entrenamiento de fuerza y nutrición personalizada, orientada a objetivos de rendimiento.
 
----
 
 ## 3. Apple Salud (Apple Health)
 
@@ -268,7 +263,6 @@ Apple Salud se centra en la integración y visualización de datos de salud gene
 
 Athletica, por su parte, se enfoca específicamente en objetivos fitness y rendimiento en gimnasio, integrando entrenamiento y nutrición en una sola plataforma sin depender de múltiples aplicaciones externas.
 
----
 
 **Conclusión Comparativa**
 
@@ -281,6 +275,7 @@ Aunque Garmin Connect, Samsung Health y Apple Salud ofrecen funcionalidades rela
 
 Athletica se diferencia al ofrecer una solución centrada en entrenamiento de fuerza y nutrición integrada, accesible sin necesidad obligatoria de dispositivos externos.
 
+--
 ## **Sección 3. *User Story Mapping* y *Backlog* del Producto**
 
 ### ***Story Mapping***
