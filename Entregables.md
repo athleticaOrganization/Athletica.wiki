@@ -95,12 +95,99 @@
 ## **Sección 2. Determinación de necesidades**
 
 ### **Requisitos Funcionales**
-Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.</p><p>Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.</p>
+<p>Los requisitos del sistema Athletica fueron priorizados mediante la técnica MoSCoW, permitiendo organizar las funcionalidades según su criticidad, valor para el usuario y viabilidad técnica, garantizando el desarrollo progresivo del producto.</p>
+
+**- RF-01
+Cuando un usuario o entrenador accede a la aplicación, el sistema deberá proporcionar el registro e inicio de sesión con validación segura de credenciales, si y solo si los datos ingresados son válidos.
+RF-02
+Cuando un usuario inicia sesión, el sistema deberá permitir la creación, edición y eliminación del perfil personal con información básica y datos físicos.
+RF-03
+Mientras el usuario utiliza la aplicación, el sistema deberá proporcionar la clasificación automática del nivel de experiencia desde principiante hasta avanzado, con base en su historial.
+RF-04
+Cuando el usuario registra una rutina, el sistema deberá almacenar cada rutina personalizada con fecha, duración y tipo de entrenamiento.
+RF-05
+Cuando el usuario agrega un ejercicio, el sistema deberá almacenar cada ejercicio con series, repeticiones y peso.
+RF-06
+Cuando el usuario consulta su historial, el sistema deberá mostrar el historial completo de entrenamientos entre fechas seleccionadas.
+RF-07
+Cuando el usuario registra alimentos, el sistema deberá almacenar la alimentación diaria con porciones y calorías.
+RF-08
+Si el usuario revisa su progreso, el sistema deberá generar métricas físicas con gráficas y estadísticas.
+RF-09
+Cuando el usuario realiza una búsqueda, el sistema deberá mostrar resultados con filtros por palabra clave.
+RF-10
+Cuando el entrenador gestiona usuarios, el sistema deberá permitir la asignación de rutinas del entrenador al usuario.
+RF-11
+Cuando el entrenador diseña planes, el sistema deberá asignar planes de alimentación del entrenador al usuario.
+RF-12
+Cuando el entrenador revisa perfiles, el sistema deberá mostrar el progreso del usuario mediante reportes detallados.
+RF-13
+Cuando el usuario define metas, el sistema deberá registrar los objetivos personales con fechas y valores esperados.
+RF-14
+Mientras se analizan los datos del usuario, el sistema debería generar estadísticas automáticas con gráficos comparativos.
+RF-15
+Cuando el usuario solicita reportes, el sistema debería generar informes periódicos con opción de exportación.
+RF-16
+Cuando el usuario configura alertas, el sistema debería enviar recordatorios dentro de los horarios definidos.
+RF-17
+Si el usuario desea ver ejercicios sugeridos, el sistema le recomendará algunos ejercicios de acuerdo a sus necesidades
+RF-17
+Cuando el usuario y el entrenador se comunican, el sistema debería permitir mensajería directa entre ambas partes.
+RF-18
+Cuando el usuario comparte contenido, el sistema debería permitir la publicación de rutinas con permisos configurables.
+RF-19
+En caso de acceso a la comunidad, el sistema podría permitir la interacción interna mediante comentarios y reacciones.
+RF-20
+Mientras el usuario cumple metas, el sistema podría otorgar logros y reconocimientos mediante insignias digitales.
+RF-21
+Cuando el usuario comparte avances, el sistema podría publicar estadísticas en redes sociales autorizadas.
+RF-22
+Cuando el usuario edita preferencias, el sistema podría permitir la personalización avanzada del perfil con temas y estilos.
+RF-23
+Cuando el usuario decide seguir entrenadores, el sistema podría permitir el seguimiento con notificaciones asociadas.
+RF-24
+Cuando el usuario guarda rutinas externas, el sistema podría almacenarlas en su biblioteca personal.
+RF-25
+Mientras el usuario progresa, el sistema podría incluir mecanismos de gamificación como niveles y retos.
+RF-26
+En caso de solicitud avanzada, el sistema no deberá proporcionar planes personalizados mediante inteligencia artificial.
+RF-27
+En caso de solicitud de comunicación visual, el sistema no deberá permitir videollamadas con entrenadores.
+RF-28
+En caso de solicitud de integración, el sistema no deberá integrar dispositivos inteligentes externos.
+RF-29
+En caso de consulta médica, el sistema no deberá proporcionar asesoría médica profesional.
+RF-30
+En caso de solicitud clínica, el sistema no deberá generar diagnósticos médicos.
 
 ### **Análisis de la competencia**
 
 
 <p>Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.</p><p>Por cada aplicación identificada identificar: cuál empresa la ofrece, su costo, y una breve descripción del factor que diferencia la solución propuesta por ustedes.</p>
+
+<p>Garmin Connect, Samsung Health y Apple Salud son plataformas ampliamente reconocidas en el ámbito del monitoreo de la actividad física y la salud. Sin embargo, presentan limitaciones en cuanto a la integración profunda entre entrenamiento, nutrición y planes personalizados.</p>
+
+Garmin.
+Aplicación gratuita, descargable sin costo.
+Requiere dispositivo Garmin (reloj o banda) que sí tiene un costo adicional según modelo.
+Descripción:
+Garmin Connect es una plataforma de seguimiento de actividad física y salud que recopila datos de dispositivos Garmin, como relojes deportivos o bandas de actividad. Permite visualizar métricas deportivas avanzadas como distancia, frecuencia cardíaca, pasos, sueño y actividades específicas (carrera, ciclismo, natación, etc.).
+Diferenciador frente a Athletica:
+La solución de Garmin se enfoca principalmente en el monitoreo de actividades deportivas en general y métricas fisiológicas, apoyada en hardware especializado. En cambio, Athletica está diseñada para el seguimiento estructurado de entrenamientos de fuerza en gimnasio y nutrición integrada, accesible desde la app sin depender de dispositivos externos.
+Samsung Health
+Gratuita, instalada en dispositivos Samsung y disponible en Android.
+Algunas funciones pueden requerir integración con dispositivos o servicios adicionales (como reloj Samsung).
+Descripción:
+Samsung Health es una app de salud integral que permite monitorear actividad física, hábitos de sueño, nutrición, pasos, frecuencia cardíaca y un conteo básico de calorías. También puede recopilar datos de otros dispositivos y aplicaciones conectadas.
+Diferenciador frente a Athletica:
+Samsung Health ofrece un seguimiento general de la salud y actividad física, pero no está especializada en el registro detallado de rutinas con series y pesos, ni en la gestión de planes de alimentación personalizados con un enfoque de rendimiento físico en gimnasio, como sí lo propone Athletica.
+Apple Health
+Gratis, incluida en dispositivos Apple (iPhone, Apple Watch).
+Algunas funciones dependen del uso de Apple Watch u otros sensores.
+Descripción:
+Apple Salud actúa como una plataforma central de datos de salud, permitiendo recopilar métricas de actividad física, nutrición, sueño, frecuencia cardíaca y más, desde el mismo dispositivo y apps conectadas. Integra datos de múltiples fuentes para ofrecer una visión general de la salud del usuario.
+Diferenciador frente a Athletica:
+Apple Salud se centra en monitorizar la salud general del usuario recopilando datos de diversas aplicaciones y dispositivos. Sin embargo, no está diseñada específicamente para rutinas de entrenamiento de fuerza, ni para ofrecer un registro completo de progresión de ejercicio y nutrición. Athletica ofrece una interfaz enfocada específicamente en objetivos fitness y rendimiento, integrando rutinas y alimentación sin requerir dispositivos externos ni depender de múltiples apps.
 
 ## **Sección 3. *User Story Mapping* y *Backlog* del Producto**
 
