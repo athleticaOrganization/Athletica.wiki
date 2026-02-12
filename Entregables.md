@@ -100,6 +100,11 @@
 
 <p>Los requisitos del sistema Athletica fueron priorizados mediante la técnica MoSCoW, permitiendo organizar las funcionalidades según su criticidad, valor para el usuario y viabilidad técnica, garantizando el desarrollo progresivo del producto.</p>
 
+<img width="300" height="432" alt="image" src="https://github.com/user-attachments/assets/acb7c9cf-3005-409b-a9b5-87ad878c2f8f" />
+
+<img width="300" height="432" alt="IMG_0076" src="https://github.com/user-attachments/assets/4918589a-581d-41f7-a678-e3c47e0f42e0" />
+
+
 **Must Have**
 
 **RF-01 – Registro e inicio de sesión**  
