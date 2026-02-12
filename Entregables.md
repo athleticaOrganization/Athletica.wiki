@@ -92,14 +92,15 @@
 
 **- Notificación:** Mensaje enviado al usuario desde el sistema para recordatorios, alertas o eventos relevantes relacionados con entrenamientos o hábitos.
 
-Los requisitos funcionales del sistema **Athletica** fueron priorizados mediante la técnica **MoSCoW**, permitiendo organizar las funcionalidades según su criticidad, valor para el usuario y viabilidad técnica, garantizando el desarrollo progresivo del producto.
 
 ---
 # Sección 2. Determinación de necesidades 
----
-## Funcionalidades esenciales para el funcionamiento del sistema.
+
+## 2.1 Funcionalidades esenciales para el funcionamiento del sistema.
 
 <p>Los requisitos del sistema Athletica fueron priorizados mediante la técnica MoSCoW, permitiendo organizar las funcionalidades según su criticidad, valor para el usuario y viabilidad técnica, garantizando el desarrollo progresivo del producto.</p>
+
+**Must Have**
 
 **RF-01 – Registro e inicio de sesión**  
 El sistema deberá proporcionar el registro e inicio de sesión con validación segura de credenciales, si y solo si los datos ingresados son válidos.
@@ -140,6 +141,8 @@ El sistema deberá mostrar el progreso del usuario mediante reportes detallados 
 **RF-13 – Definición de metas**  
 El sistema deberá registrar los objetivos personales con fechas y valores esperados.
 
+**Should Have**
+
 **Funcionalidades importantes pero no críticas para la primera versión.**
 
 **RF-14 – Estadísticas comparativas**  
@@ -160,6 +163,7 @@ El sistema debería permitir mensajería directa entre usuario y entrenador.
 **RF-19 – Publicación de rutinas**  
 El sistema debería permitir la publicación de rutinas con permisos configurables.
 
+**Could Have**
 
 **Funcionalidades complementarias que aportan valor adicional.**
 
@@ -184,6 +188,8 @@ El sistema podría almacenar rutinas externas en una biblioteca personal.
 **RF-26 – Gamificación**  
 El sistema podría incluir mecanismos de gamificación como niveles y retos.
 
+**Won't have**
+
 **Funcionalidades excluidas del alcance actual del proyecto.**
 
 **RF-27 – Inteligencia artificial avanzada**  
@@ -202,66 +208,66 @@ El sistema no deberá proporcionar asesoría médica profesional.
 ## **2.1 Análisis de la competencia**
 
 
-## 1. Garmin Connect
+ **1. Garmin Connect**
 
-**Empresa:** Garmin Ltd.  
-**Costo:**  
-- Aplicación gratuita.  
-- Requiere dispositivo Garmin (reloj o banda), el cual tiene costo adicional según el modelo.
+ **Empresa:** Garmin Ltd.  
+ **Costo:**  
+ - Aplicación gratuita.  
+ - Requiere dispositivo Garmin (reloj o banda), el cual tiene costo adicional según el modelo.
 
-### Descripción
-Garmin Connect es una plataforma de seguimiento de actividad física y salud que recopila datos provenientes de dispositivos Garmin, como relojes deportivos o bandas de actividad. Permite visualizar métricas avanzadas como distancia, frecuencia cardíaca, pasos, sueño y actividades específicas (carrera, ciclismo, natación, entre otras).
+ **Descripción**
+ Garmin Connect es una plataforma de seguimiento de actividad física y salud que recopila datos provenientes de dispositivos Garmin,      como relojes deportivos o bandas de actividad. Permite visualizar métricas avanzadas como distancia, frecuencia cardíaca, pasos, sueño      y actividades específicas (carrera, ciclismo, natación, entre otras).
 
-### Diferenciador frente a Athletica
-Garmin Connect se enfoca principalmente en el monitoreo de actividades deportivas generales y métricas fisiológicas, apoyándose en hardware especializado.  
+ Diferenciador frente a Athletica: 
+ Garmin Connect se enfoca principalmente en el monitoreo de actividades deportivas generales y métricas fisiológicas, apoyándose en     hardware especializado.  
 
-Athletica, en cambio, está diseñada para:
-- Seguimiento estructurado de entrenamientos de fuerza en gimnasio.
-- Registro detallado de series, repeticiones y peso.
-- Integración directa con planes de alimentación.
-- Uso independiente de dispositivos externos.
-
-
-## 2. Samsung Health
-
-**Empresa:** Samsung Electronics  
-**Costo:**  
-- Gratuita.  
-- Preinstalada en dispositivos Samsung y disponible para Android.  
-- Algunas funciones requieren dispositivos adicionales como Galaxy Watch.
-
-### Descripción
-Samsung Health es una aplicación integral de salud que permite monitorear actividad física, hábitos de sueño, pasos, frecuencia cardíaca y registro básico de nutrición. Puede integrarse con otros dispositivos y aplicaciones conectadas.
-
-### Diferenciador frente a Athletica
-Samsung Health ofrece un seguimiento general de salud y actividad física, pero:
-
-- No está especializada en el registro detallado de rutinas de fuerza con control de series y pesos.
-- No integra de forma estructurada planes personalizados entrenador–usuario.
-- No está enfocada específicamente en rendimiento físico en gimnasio.
-
-Athletica propone una solución especializada en entrenamiento de fuerza y nutrición personalizada, orientada a objetivos de rendimiento.
+  Athletica, en cambio, está diseñada para:
+  - Seguimiento estructurado de entrenamientos de fuerza en gimnasio.
+  - Registro detallado de series, repeticiones y peso.
+  - Integración directa con planes de alimentación.
+  - Uso independiente de dispositivos externos.
 
 
-## 3. Apple Salud (Apple Health)
+  **2. Samsung Health**
 
-**Empresa:** Apple Inc.  
-**Costo:**  
-- Gratuita.  
-- Incluida en dispositivos Apple (iPhone, Apple Watch).  
-- Algunas funciones dependen del uso de Apple Watch u otros sensores.
+  **Empresa:** Samsung Electronics  
+  **Costo:**  
+  - Gratuita.  
+  - Preinstalada en dispositivos Samsung y disponible para Android.  
+  - Algunas funciones requieren dispositivos adicionales como Galaxy Watch.
 
-### Descripción
-Apple Salud actúa como una plataforma centralizadora de datos de salud. Permite recopilar métricas de actividad física, sueño, nutrición, frecuencia cardíaca y otros indicadores desde múltiples aplicaciones y dispositivos conectados.
+  **Descripción**
+  Samsung Health es una aplicación integral de salud que permite monitorear actividad física, hábitos de sueño, pasos, frecuencia     cardíaca y registro básico de nutrición. Puede integrarse con otros dispositivos y aplicaciones conectadas.
 
-### Diferenciador frente a Athletica
-Apple Salud se centra en la integración y visualización de datos de salud general. Sin embargo:
+  Diferenciador frente a Athletica:
+  Samsung Health ofrece un seguimiento general de salud y actividad física, pero:
 
-- No está diseñada específicamente para la gestión estructurada de rutinas de entrenamiento de fuerza.
-- No ofrece un sistema detallado de progresión con series, repeticiones y pesos.
-- No integra de manera directa planes de alimentación personalizados enfocados en rendimiento deportivo.
+  - No está especializada en el registro detallado de rutinas de fuerza con control de series y pesos.
+  - No integra de forma estructurada planes personalizados entrenador–usuario.
+  - No está enfocada específicamente en rendimiento físico en gimnasio.
 
-Athletica, por su parte, se enfoca específicamente en objetivos fitness y rendimiento en gimnasio, integrando entrenamiento y nutrición en una sola plataforma sin depender de múltiples aplicaciones externas.
+  Athletica propone una solución especializada en entrenamiento de fuerza y nutrición personalizada, orientada a objetivos de   rendimiento.
+
+
+ **3. Apple Salud (Apple Health)**
+
+  **Empresa:** Apple Inc.  
+  **Costo:**  
+  - Gratuita.  
+  - Incluida en dispositivos Apple (iPhone, Apple Watch).  
+  - Algunas funciones dependen del uso de Apple Watch u otros sensores.
+
+   **Descripción**
+   Apple Salud actúa como una plataforma centralizadora de datos de salud. Permite recopilar métricas de actividad física, sueño,       nutrición, frecuencia cardíaca y otros indicadores desde múltiples aplicaciones y dispositivos conectados.
+
+  Diferenciador frente a Athletica: 
+  Apple Salud se centra en la integración y visualización de datos de salud general. Sin embargo:
+
+  - No está diseñada específicamente para la gestión estructurada de rutinas de entrenamiento de fuerza.
+  - No ofrece un sistema detallado de progresión con series, repeticiones y pesos.
+  - No integra de manera directa planes de alimentación personalizados enfocados en rendimiento deportivo.
+
+   Athletica, por su parte, se enfoca específicamente en objetivos fitness y rendimiento en gimnasio, integrando entrenamiento y    nutrición en una sola plataforma sin depender de múltiples aplicaciones externas.
 
 
 ### **Conclusión Comparativa**
