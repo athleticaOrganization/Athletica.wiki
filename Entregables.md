@@ -292,7 +292,7 @@ Athletica se diferencia al ofrecer una solución centrada en entrenamiento de fu
 
 ### ***Backlog***
 
-<p>Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la Wiki.</p><p>Deben ser al menos 20 historias de usuario, reunidas en épicas.</p><p>Usaremos para planeacion el metodo moscow, que cada integrante haga n requisitos para sprint 1</p>
+- Backlog del proyecto [aquí](https://github.com/users/dsalazar444/projects/3)
 
 ### **Sprint 1 *Planning***
 
@@ -454,7 +454,7 @@ Entidad que almacena las configuraciones personalizadas del usuario, como idioma
 
 
 
-**Link:** https://lucid.app/lucidchart/e07fde2e-7d4b-4882-a576-011f889e3f23/edit?viewport_loc=-727%2C120%2C4395%2C2062%2C2siqD6Z4m8hI&invitationId=inv_c6ba0b8e-a19b-4301-95b1-0c449e553ae2
+- **[Link](https://lucid.app/lucidchart/e07fde2e-7d4b-4882-a576-011f889e3f23/edit?viewport_loc=-727%2C120%2C4395%2C2062%2C2siqD6Z4m8hI&invitationId=inv_c6ba0b8e-a19b-4301-95b1-0c449e553ae2)** 
 
 
 
@@ -482,9 +482,8 @@ Aunque el sistema incluye múltiples componentes funcionales (autenticación, no
 
 <img  alt="image" src="https://github.com/user-attachments/assets/3395f79c-f361-4620-95d3-08ab31a77b28" />
 
-**Link:** https://app.creately.com/d/a6Xw27Pr9mn/edit
-
-
+- **[Link](https://app.creately.com/d/a6Xw27Pr9mn/edit
+)** 
 
 
 ## **Sección 5. Diseño de Interfaces**
