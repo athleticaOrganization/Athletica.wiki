@@ -288,7 +288,7 @@ Athletica se diferencia al ofrecer una solución centrada en entrenamiento de fu
 
 ### ***Story Mapping***
 
-<p>Realice el Story Mapping del sistema que se va a desarrollar.</p><p>Se puede realizar en páginas externas como Canva o Miro.</p>|
+- User story mapping
 
 ### ***Backlog***
 
@@ -296,8 +296,8 @@ Athletica se diferencia al ofrecer una solución centrada en entrenamiento de fu
 
 ### **Sprint 1 *Planning***
 
-<p>Detalle las historias de usuario asignadas para el **Sprint 1**.<br>Cada historia debe de incluir:</p><p>- Lista de tareas que se deben de cumplir</p><p>- Criterios de aceptación</p><p>- Estimación de esfuerzo</p><p>- Responsable</p>
-
+Para el desarrollo del proyecto registramos los requisitos funcionales en el Backlog y en los detalles de cada requisito podemos encontrar la descripción, criterios de aceptación, etiquetas sobre la épica, la dificultad usando T-Shirt size y priorización MosCoW. 
+Link del Backlog en el punto anterior 👆
 
 # **Sección 4. Diseño de la Arquitectura**
 
