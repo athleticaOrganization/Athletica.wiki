@@ -113,9 +113,6 @@ El sistema deberá proporcionar el registro e inicio de sesión con validación 
 **RF-02 – Gestión de perfil**  
 El sistema deberá permitir la creación, edición y eliminación del perfil personal con información básica y datos físicos.
 
-**RF-03 – Clasificación automática de nivel**  
-El sistema deberá proporcionar la clasificación automática del nivel de experiencia (principiante, intermedio, avanzado) con base en el historial del usuario.
-
 **RF-04 – Registro de rutinas**  
 El sistema deberá almacenar cada rutina personalizada con fecha, duración y tipo de entrenamiento.
 
