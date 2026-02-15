@@ -49,7 +49,7 @@ En la primera reunión semanal se definió la idea del proyecto, se conformó el
 En la segunda semana se creó el repositorio en GitHub para centralizar el desarrollo del proyecto. Además, se definieron las tecnologías que se utilizarán y se profundizó en la propuesta del proyecto, refinando su enfoque y valor para el cliente.
 
 ## **Week 3**
-> 🗓 **Date: 05/02/2026**
+> 🗓 **Date: 07/02/2026**
 
 En la tercera semana se realizó una sesión virtual para analizar los requerimientos del entregable, luego de la reunión sostenida con el Product Owner (PO). Durante esta sesión se revisaron los puntos clave acordados y se trabajó en la elaboración y ajuste del entregable correspondiente al Sprint 0, con el fin de cumplir con los criterios establecidos.
 
