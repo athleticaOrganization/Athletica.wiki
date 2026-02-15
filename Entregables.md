@@ -288,7 +288,8 @@ Athletica se diferencia al ofrecer una solución centrada en entrenamiento de fu
 
 ### ***Story Mapping***
 
-- User story mapping
+![User Story Mapping](https://github.com/user-attachments/assets/1d090d05-b4fc-4eb1-b4b1-bb53af197e85)
+
 
 ### ***Backlog***
 
