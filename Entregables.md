@@ -557,6 +557,22 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 | **Ejecución de Pruebas y Errores** | • Evidencia de ejecución de pruebas.<br>• Reporte de errores como bugs.<br>• Documentación de ejecución. |
 | **Conexión HU - CP - Errores**    | • Relación lógica entre HU, CP y errores.<br>• Los CP deben estar ligados a requisitos.<br>• No probar sin objetivo claro. |
 
+
+Este documento presenta el diseño y ejecución de pruebas correspondientes a las historias de usuario (HU) desarrolladas en el Sprint 1 del proyecto. Su objetivo es validar que las funcionalidades implementadas cumplen con los criterios de aceptación definidos, garantizando el correcto funcionamiento del sistema.
+
+Para cada historia de usuario se han definido criterios de aceptación que permiten establecer las condiciones que debe cumplir el sistema. A partir de estos criterios, se diseñan los casos de prueba (CP), los cuales describen escenarios específicos de validación. Las historias de usuario, junto con sus respectivos casos de prueba, se encuentran registradas en el backlog del proyecto.
+
+Adicionalmente, se incluye la ejecución de los casos de prueba, donde se registran los resultados obtenidos, el estado de cada prueba y la posible identificación de errores (bugs). Esto permite mantener una trazabilidad clara entre las historias de usuario, los casos de prueba y los resultados obtenidos.
+
+[🔗 Backlog del Proyecto](https://github.com/users/dsalazar444/projects/3)
+
+A continuación, se presenta una captura de ejemplo del backlog, donde se evidencia la relación entre las historias de usuario y los casos de prueba:
+
+<img width="1258" height="850" alt="image" src="https://github.com/user-attachments/assets/84fd8a33-71fc-4ad2-8a43-b5146ac385a3" />
+<img width="1257" height="840" alt="image" src="https://github.com/user-attachments/assets/cdfd9617-56d9-4e77-9072-99556e19026b" />
+<img width="1258" height="847" alt="image" src="https://github.com/user-attachments/assets/99e36959-6f20-42e4-8170-283976f7db2f" />
+
+
 ---
 
 </details>
