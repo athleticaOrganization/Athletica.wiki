@@ -568,9 +568,9 @@ Adicionalmente, se incluye la ejecución de los casos de prueba, donde se regist
 
 A continuación, se presenta una captura de ejemplo del backlog, donde se evidencia la relación entre las historias de usuario y los casos de prueba:
 
-<img width="1258" height="850" alt="image" src="https://github.com/user-attachments/assets/84fd8a33-71fc-4ad2-8a43-b5146ac385a3" />
-<img width="1257" height="840" alt="image" src="https://github.com/user-attachments/assets/cdfd9617-56d9-4e77-9072-99556e19026b" />
-<img width="1258" height="847" alt="image" src="https://github.com/user-attachments/assets/99e36959-6f20-42e4-8170-283976f7db2f" />
+<img alt="image" src="https://github.com/user-attachments/assets/84fd8a33-71fc-4ad2-8a43-b5146ac385a3" />
+<img alt="image" src="https://github.com/user-attachments/assets/cdfd9617-56d9-4e77-9072-99556e19026b" />
+<img alt="image" src="https://github.com/user-attachments/assets/99e36959-6f20-42e4-8170-283976f7db2f" />
 
 
 ---
