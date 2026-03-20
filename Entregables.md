@@ -517,7 +517,7 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 
 
 <details>
-<summary> 🌟 Entregable 1 </summary>
+<summary> 🌟 Entregable 2 </summary>
 
 # Caso de Negocio – Sprint 1
 
