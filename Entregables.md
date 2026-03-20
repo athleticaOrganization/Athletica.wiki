@@ -514,3 +514,49 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 
 
 </details>
+
+
+<details>
+<summary> 🌟 Entregable 1 </summary>
+
+# Caso de Negocio – Sprint 1
+
+## Sección 1. Descripción del Negocio (Juan Pablo)
+
+| **Categoría**              | **Detalle** |
+|--------------------------|-------------|
+| **Descripción del Negocio** | • Breve descripción del negocio para el que están trabajando. |
+| **Misión y Visión**         | • Dirección para el negocio a largo plazo.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
+
+---
+
+## Sección 2. Análisis del Mercado (Daniela)
+
+| **Categoría**                | **Detalle** |
+|-----------------------------|-------------|
+| **Investigación de mercado** | • Profundidad y amplitud de la investigación.<br>• ¿Se muestran fuentes fiables y actualizadas? |
+| **Segmentación del Mercado** | • Claridad en la segmentación del mercado.<br>• ¿Se identifican segmentos específicos y sus necesidades? |
+| **Clientes Objetivo**        | • Comprensión profunda de los clientes objetivo.<br>• ¿Se muestran insights relevantes sobre sus comportamientos y preferencias? |
+
+---
+
+## Sección 3. Producto o Servicio (Laura)
+
+| **Categoría**                     | **Detalle** |
+|----------------------------------|-------------|
+| **Descripción del Producto / Servicio** | • Claridad en la descripción de características y funcionalidades.<br>• ¿Se muestra cómo el producto / servicio resuelve el problema del cliente? |
+| **Propuesta de Valor**            | • Claridad en la propuesta de valor.<br>• ¿Se destacan los beneficios clave para el cliente? |
+
+---
+
+## Sección 4. Casos de Pruebas Funcionales (Alejo y Salomé)
+
+| **Categoría**                     | **Detalle** |
+|----------------------------------|-------------|
+| **Casos de Pruebas (CP)**         | • Las historias de usuario (HU) del Sprint 1 tienen criterios de aceptación y CP funcional asociados.<br>• Los CP se insertan asociados a las historias de usuario.<br>• Ejemplo: “Dada la situación xxxxx, cuándo ocurre xxxxx debe pasar xxxxx”. |
+| **Ejecución de Pruebas y Errores** | • Evidencia de ejecución de pruebas.<br>• Reporte de errores como bugs.<br>• Documentación de ejecución. |
+| **Conexión HU - CP - Errores**    | • Relación lógica entre HU, CP y errores.<br>• Los CP deben estar ligados a requisitos.<br>• No probar sin objetivo claro. |
+
+---
+
+</details>
