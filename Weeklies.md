@@ -56,6 +56,53 @@ En la tercera semana se realizó una sesión virtual para analizar los requerimi
 
 ![WhatsApp Image 2026-02-07 at 3 35 15 PM](https://github.com/user-attachments/assets/01340732-2d2a-41c1-9dcf-0b294c82f582)
 
+## **Week 4- Sprint Review**
+> 🗓 **Date: 09/02/2026**
+
+### Objetivo de la revisión
+
+Presentar al docente y Product Owner los avances del Sprint 0 y validar que el enfoque del proyecto esté alineado con las necesidades del usuario.
+
+### Resultados presentados
+
+Definición del concepto del sistema (app fitness con personalización de rutinas).
+
+Identificación de tipos de usuario (principiante, intermedio, avanzado / entrenador).
+
+Propuesta del modelo híbrido (cuestionarios + rutinas predefinidas + interacción con entrenador).
+
+Estructura inicial del backlog del producto.
+
+Tecnologías seleccionadas para el desarrollo.
+
+
+# **Sprint 1**
+
+## **Week 5**
+> 🗓 **Date: 16/02/2026**
+
+No se realizaron avances significativos debido a la espera del documento guía para el siguiente sprint. El equipo aprovechó la semana para organizar el trabajo previo y revisar detalles del proyecto.
+
+## **Week 6**
+> 🗓 **Date: 23/02/2026**
+
+Se recibió el documento del nuevo sprint, se realizó su revisión en equipo y se organizaron las tareas. Con base en esto, se dio inicio al desarrollo de las actividades correspondientes.
+
+
+## **Week 7**
+> 🗓 **Date: 02/03/2026**
+
+<img alt="image" src="https://github.com/user-attachments/assets/7bafbb0f-15e7-400c-91da-ca1780c28ad3" />
+
+
+## **Week 8**
+> 🗓 **Date: 10/03/2026**
+
+## **Week 9**
+> 🗓 **Date: 21/03/2026**
+
+<img alt="image" src="https://github.com/user-attachments/assets/a80b9f3a-bf0d-4ac2-a349-a61ff3ceef33" />
+
 
 
 
