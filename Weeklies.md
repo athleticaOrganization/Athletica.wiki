@@ -94,14 +94,24 @@ Se recibió el documento del nuevo sprint, se realizó su revisión en equipo y 
 
 <img alt="image" src="https://github.com/user-attachments/assets/7bafbb0f-15e7-400c-91da-ca1780c28ad3" />
 
+Se realizó una reunión virtual para revisar y validar el backlog del Sprint 1, analizando historias de usuario y criterios de aceptación, con el fin de asegurar su correcta alineación con los objetivos del sprint.
+
 
 ## **Week 8**
 > 🗓 **Date: 10/03/2026**
+
+Se realizó una asesoría con el profesor, en la que se aclararon dudas y se ajustaron ideas del proyecto, permitiendo al equipo continuar con mayor claridad en el desarrollo del Sprint 1.
 
 ## **Week 9**
 > 🗓 **Date: 21/03/2026**
 
 <img alt="image" src="https://github.com/user-attachments/assets/a80b9f3a-bf0d-4ac2-a349-a61ff3ceef33" />
+
+Durante esta semana el equipo sostuvo una reunión con el Product Owner con el objetivo de validar el prototipo desarrollado hasta el momento.
+
+En esta sesión se presentó la propuesta del sistema y sus funcionalidades principales, incluyendo el modelo de entrenador con gestión de grupos, el sistema de rachas y el seguimiento del progreso de los usuarios.
+
+La validación con el Product Owner confirmó que el prototipo cumple con las expectativas, permitiendo al equipo continuar el desarrollo con confianza en la dirección del proyecto.
 
 
 
