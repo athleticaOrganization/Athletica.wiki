@@ -533,7 +533,7 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 ## Sección 2. Análisis del Mercado
 ---
 
-## 1. Investigación de Mercado
+## 2.1. Investigación de Mercado
 
 ### Tamaño y crecimiento del mercado global de apps de fitness
 
@@ -568,7 +568,7 @@ Fuente: Virtuagym ES — Tendencias ACSM 2026: https://business.virtuagym.com/es
 
 ---
 
-## 2. Segmentación del Mercado
+## 2.2. Segmentación del Mercado
 
 El mercado de Athletica se puede segmentar en tres dimensiones clave:
 
@@ -603,7 +603,7 @@ Fuente: Market Growth Reports — Fitness App Market: https://www.marketgrowthre
 
 ---
 
-## 3. Clientes Objetivo
+## 2.3. Clientes Objetivo
 
 Athletica tiene cuatro perfiles de cliente objetivo bien definidos:
 
