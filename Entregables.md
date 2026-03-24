@@ -525,8 +525,8 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 
 | **Categoría**              | **Detalle** |
 |--------------------------|-------------|
-| **Descripción del Negocio** | • Breve descripción del negocio para el que están trabajando. |
-| **Misión y Visión**         | • Dirección para el negocio a largo plazo.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
+| **Descripción del Negocio** | • Athletica es una aplicación móvil orientada al fitness y bienestar físico que busca centralizar en una sola plataforma las herramientas necesarias para que los usuarios gestionen su proceso de entrenamiento y salud. La aplicación está dirigida tanto a personas que entrenan de forma independiente como a entrenadores personales que desean gestionar el progreso de múltiples clientes. |
+| **Misión y Visión**   Mision: Brindar una plataforma digital integral que permita a las personas mejorar su condición física mediante herramientas accesibles, personalizadas y fáciles de usar, facilitando el seguimiento de su progreso y promoviendo hábitos saludables sostenibles en el tiempo. Vision: Convertirse en una de las principales plataformas de fitness digital en mercados de habla hispana, destacándose por su capacidad de integrar entrenamiento, nutrición y gestión de usuarios en un solo ecosistema, así como por su enfoque en la relación entre entrenadores y deportistas, impulsando comunidades activas y comprometidas con el bienestar físico.      | • Dirección para el negocio a largo plazo.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
 
 ---
 ## Sección 2. Análisis del Mercado
