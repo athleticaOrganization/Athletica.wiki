@@ -529,20 +529,19 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 | **Misión y Visión**         | • Dirección para el negocio a largo plazo.<br>• Coherencia con la solución propuesta.<br>• Claridad con la propuesta de valor. |
 
 ---
-
 ## Sección 2. Análisis del Mercado
 ---
 
-## 2.1. Investigación de Mercado
+### 2.1. Investigación de Mercado
 
-### Tamaño y crecimiento del mercado global de apps de fitness
+#### Tamaño y crecimiento del mercado global de apps de fitness
 
 El mercado global de apps de fitness fue valorado en USD 12.91 mil millones en 2025, con una proyección de crecimiento a una tasa compuesta anual (CAGR) del 13.5% de 2026 a 2034. El segmento de mayor tracción es el de ejercicio y pérdida de peso, pero el de seguimiento de actividad es el de crecimiento más acelerado, impulsado por la IA, dispositivos wearables y servicios de entrenamiento online.
 
 Fuente: Grand View Research — Global Fitness App Market
 https://www.grandviewresearch.com/horizon/outlook/fitness-app-market/spain
 
-### Mercado en España (mercado principal de Athletica)
+#### Mercado en España (mercado principal de Athletica)
 
 El mercado de apps de fitness en España generó USD 224.1 millones en 2024 y se proyecta alcanzar USD 761.4 millones para 2033, con una CAGR del 14.4%. El segmento dominante es ejercicio y pérdida de peso con el 61.89% del mercado, mientras que el seguimiento de actividad es el de mayor velocidad de crecimiento.
 
@@ -552,7 +551,7 @@ Fuentes:
 - Market Data Forecast — Spain Fitness App Market: https://www.marketdataforecast.com/market-reports/fitness-app-market
 - Wifitalents — Spain Fitness Industry Statistics: https://wifitalents.com/spain-fitness-industry-statistics/
 
-### Mercado en Latinoamérica (mercado secundario)
+#### Mercado en Latinoamérica (mercado secundario)
 
 El mercado de apps de fitness en Latinoamérica fue valorado en USD 0.67 mil millones en 2024 y se espera alcanzar USD 6.13 mil millones para 2033, con una CAGR del 27.88%. Este crecimiento es impulsado por la penetración móvil, cambios de estilo de vida y una creciente cultura del fitness urbano. Según la Encuesta de Consumidores de Fitness de América Latina 2024 (HFA + ABC Fitness, 3.699 encuestados), el 61% de los consumidores latinoamericanos hace ejercicio varias veces por semana y el 78% al menos varias veces al mes.
 
@@ -560,7 +559,7 @@ Fuentes:
 - Market Data Forecast — LatAm Fitness App: https://www.marketdataforecast.com/market-reports/latin-america-fitness-app-market
 - Health & Fitness Association — LatAm 2024 Survey: https://es.healthandfitness.org/improve-your-club/industry-news/latin-americans-embrace-fitness-facilities-as-key-to-active-lifestyles/
 
-### Tendencia clave: las apps son parte del entrenamiento cotidiano
+#### Tendencia clave: las apps son parte del entrenamiento cotidiano
 
 Según el ranking ACSM 2026, las apps de fitness ocupan el puesto número 4 entre las tendencias del sector, consolidándose dentro del top 5 como herramientas que los usuarios ya no ven como un complemento opcional, sino como parte real de su rutina diaria.
 
@@ -568,11 +567,11 @@ Fuente: Virtuagym ES — Tendencias ACSM 2026: https://business.virtuagym.com/es
 
 ---
 
-## 2.2. Segmentación del Mercado
+### 2.2. Segmentación del Mercado
 
 El mercado de Athletica se puede segmentar en tres dimensiones clave:
 
-### Por tipo de usuario / rol
+#### Por tipo de usuario / rol
 
 | Segmento | Descripción | Relevancia para Athletica |
 |---|---|---|
@@ -583,19 +582,19 @@ El mercado de Athletica se puede segmentar en tres dimensiones clave:
 
 Nota conceptual: el segmento de deportistas supervisados es clave porque su adopción de Athletica no es autónoma — depende de que su entrenador use la plataforma. Esto crea un efecto de arrastre: cada entrenador que adopta Athletica incorpora consigo a todos sus clientes supervisados, multiplicando la base de usuarios de forma orgánica.
 
-### Por rango etario
+#### Por rango etario
 
 Los consumidores de entre 18 y 34 años representan el 67% de los usuarios de apps de fitness a nivel global, lo que convierte a millennials y Gen Z en el segmento demográfico central de Athletica. En México, más del 50% de los usuarios de apps de fitness tienen menos de 35 años (Statista, 2023).
 
 Fuente: Statista — Usuarios fitness apps México por edad: https://es.statista.com/estadisticas/1177511/usuarios-fitness-apps-wearables-mexico-edad/
 
-### Por comportamiento de uso
+#### Por comportamiento de uso
 
 Según RunRepeat, el 35% de los usuarios de fitness apps las utilizan diariamente y el 40% varias veces por semana, lo que indica alta frecuencia de uso potencial para una app de seguimiento de entrenamientos.
 
 Fuente: El Nacional — Fitness Apps y hábitos de ejercicio: https://www.elnacional.com/2025/01/las-fitness-apps-han-modificado-la-relacion-de-las-personas-con-el-ejercicio/
 
-### Por plataforma
+#### Por plataforma
 
 Android domina en volumen de descargas (aproximadamente 47%), especialmente en economías emergentes y mercados de precio sensible, mientras que iOS lidera en ingresos (aproximadamente 52%), siendo el formato predominante en mercados premium. Para España y Latinoamérica hispanohablante, una estrategia multiplataforma es indispensable.
 
@@ -603,13 +602,13 @@ Fuente: Market Growth Reports — Fitness App Market: https://www.marketgrowthre
 
 ---
 
-## 2.3. Clientes Objetivo
+### 2.3. Clientes Objetivo
 
 Athletica tiene cuatro perfiles de cliente objetivo bien definidos:
 
 ---
 
-### Perfil 1 — El Deportista Independiente (18–34 años)
+**Perfil 1 — El Deportista Independiente (18–34 años)**
 
 Asiste al gimnasio 3–5 veces por semana con objetivos concretos (hipertrofia, resistencia, pérdida de peso). Actualmente registra sus entrenamientos en notas o cuadernos sin estructura analítica. El 55% de los jóvenes españoles de 18 a 24 años sigue a influencers de fitness en redes sociales, lo que indica alta receptividad a plataformas digitales y funciones de comunidad. Su motivación principal es ver progreso cuantificable y compararse con otros. Encaja directamente con la función de rutinas compartidas y estadísticas visuales de Athletica.
 
@@ -617,7 +616,7 @@ Fuente: Wifitalents — Spain Fitness Industry Statistics: https://wifitalents.c
 
 ---
 
-### Perfil 2 — El Entrenador Personal
+**Perfil 2 — El Entrenador Personal**
 
 Gestiona entre 5 y 20 clientes simultáneamente, con dificultad para consolidar el progreso de cada uno. En España los entrenadores personales cobran un promedio de 25 a 50 euros por hora en sesiones freelance, y el entrenamiento remoto ya representa el 8% de sus ingresos totales. La consolidación del sector (Basic-Fit adquirió 47 clubes RSG en España en 2024) está empujando a los entrenadores independientes hacia plataformas digitales o modelos de afiliación. Su necesidad clave es una herramienta centralizada para monitorear métricas de sus clientes en tiempo real. Athletica responde directamente a este dolor con su módulo de gestión de grupos.
 
@@ -627,7 +626,7 @@ Fuentes:
 
 ---
 
-### Perfil 3 — El Usuario Casual de Fitness
+**Perfil 3 — El Usuario Casual de Fitness**
 
 Entrena de forma irregular o apenas está iniciando, con alta tasa de abandono en los primeros 3 meses. Latinoamérica tiene una población joven familiarizada con apps y redes sociales, especialmente receptiva a funciones de gamificación y comunidad en apps de fitness. Busca una curva de aprendizaje baja y motivación externa. La función de rutinas prearmadas y compartidas de Athletica es su principal gancho de retención. Las apps de fitness funcionan especialmente bien como apoyo entre sesiones, como recordatorios que refuerzan el hábito y herramientas para registrar avances, siendo su uso más común en perfiles jóvenes y urbanos.
 
@@ -635,7 +634,7 @@ Fuente: Marketing para Gimnasios — Tendencias Fitness 2026: https://marketingp
 
 ---
 
-### Perfil 4 — El Deportista Supervisado (17–45 años)
+**Perfil 4 — El Deportista Supervisado (17–45 años)**
 
 Está bajo la guía de un entrenador personal; sigue rutinas asignadas y espera retroalimentación estructurada sobre su progreso. A diferencia del deportista independiente, no diseña su propio plan — su rol es ejecutar, registrar y recibir feedback.
 
@@ -651,13 +650,13 @@ Fuentes:
 
 ---
 
-### Relación entre Perfil 2 y Perfil 4
+**Relación entre Perfil 2 y Perfil 4**
 
 Los perfiles del entrenador personal y el deportista supervisado son interdependientes dentro de Athletica. El entrenador es el nodo de captación y el deportista supervisado es el usuario retenido por esa red. Adquirir un entrenador equivale potencialmente a adquirir entre 5 y 20 usuarios adicionales de forma simultánea, lo que convierte al entrenador personal en el segmento de mayor apalancamiento estratégico para el crecimiento de la plataforma.
 
 ---
 
-### Insight general sobre comportamiento y preferencias
+**Insight general sobre comportamiento y preferencias**
 
 En España, el 21% de los usuarios de gimnasio ya utilizan apps de fitness en sus smartphones (dato 2023), y el sector observa un consumidor más consciente, diversificado y tecnológicamente integrado. Esto indica que el mercado está en fase de adopción temprana-avanzada, ideal para el ingreso de Athletica con una propuesta diferenciada por comunidad y herramientas para entrenadores.
 
