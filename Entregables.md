@@ -530,8 +530,7 @@ Podríamos omitir algunas funcionalidades para un usuario entrenador y para este
 
 ---
 
-## Investigación de Mercado, Segmentación y Clientes Objetivo — Athletica
-
+## Sección 2. Análisis del Mercado
 ---
 
 ## 1. Investigación de Mercado
@@ -663,14 +662,6 @@ Los perfiles del entrenador personal y el deportista supervisado son interdepend
 En España, el 21% de los usuarios de gimnasio ya utilizan apps de fitness en sus smartphones (dato 2023), y el sector observa un consumidor más consciente, diversificado y tecnológicamente integrado. Esto indica que el mercado está en fase de adopción temprana-avanzada, ideal para el ingreso de Athletica con una propuesta diferenciada por comunidad y herramientas para entrenadores.
 
 Fuente: Wifitalents — Spain Fitness Industry Statistics: https://wifitalents.com/spain-fitness-industry-statistics/
-
-## Sección 2. Análisis del Mercado (Daniela)
-
-| **Categoría**                | **Detalle** |
-|-----------------------------|-------------|
-| **Investigación de mercado** | • Profundidad y amplitud de la investigación.<br>• ¿Se muestran fuentes fiables y actualizadas? |
-| **Segmentación del Mercado** | • Claridad en la segmentación del mercado.<br>• ¿Se identifican segmentos específicos y sus necesidades? |
-| **Clientes Objetivo**        | • Comprensión profunda de los clientes objetivo.<br>• ¿Se muestran insights relevantes sobre sus comportamientos y preferencias? |
 
 ---
 
