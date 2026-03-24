@@ -696,6 +696,7 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 <img alt="image" src="https://github.com/user-attachments/assets/84fd8a33-71fc-4ad2-8a43-b5146ac385a3" />
 <img alt="image" src="https://github.com/user-attachments/assets/cdfd9617-56d9-4e77-9072-99556e19026b" />
 <img alt="image" src="https://github.com/user-attachments/assets/99e36959-6f20-42e4-8170-283976f7db2f" />
+<img width="884" height="658" alt="image" src="https://github.com/user-attachments/assets/4e63aaf3-9d50-490a-94ea-ea146d60f284" />
 
 
 ---
