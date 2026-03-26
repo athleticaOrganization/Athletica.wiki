@@ -4,7 +4,7 @@ Hola! Bienvenid@ a la wiki de Athletica 🏋🏼‍♂️
  
 **ENTREGABLES**
 
-* [Entregable 1](Entregable-1)
+* 🌟 [Entregable 1](Entregable-1)
 
 
-* [Entregable 2](Entregable-2)
+* 🌟 [Entregable 2](Entregable-2)
