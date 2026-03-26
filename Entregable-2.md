@@ -1,6 +1,5 @@
 
-<details>
-<summary> 🌟 Entregable 2 </summary>
+# 🌟 Entregable 2 
 
 # Caso de Negocio – Sprint 1
 
