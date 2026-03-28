@@ -190,6 +190,10 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 <img  alt="image" src="https://github.com/user-attachments/assets/504b8b92-2df6-4835-a8cd-5c95e5edc1e4" />
 <img alt="image" src="https://github.com/user-attachments/assets/4bb2e9a4-13f0-4bba-a202-09522289cff9" />
 <img  alt="image" src="https://github.com/user-attachments/assets/285ed834-7f64-4003-a613-9969733882e4" />
+<img  alt="image" src="https://github.com/user-attachments/assets/b0f49eca-5f8e-4fab-a201-98783b7f62a8" />
+<img  alt="image" src="https://github.com/user-attachments/assets/e45d0b24-508c-4fbd-9857-820d7e6162d9" />
+<img  alt="image" src="https://github.com/user-attachments/assets/2b30c21d-25d6-433c-8f1a-d32a70e28004" />
+
 
 
 
@@ -208,8 +212,10 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 <img  alt="image" src="https://github.com/user-attachments/assets/06458120-7c7e-4cf0-974b-7146d4e033ad" />
 
 # Reporte de bugs
-<img width="925" height="163" alt="image" src="https://github.com/user-attachments/assets/67c1fc8a-0c0f-4939-abf2-f8049f279076" />
-<img width="930" height="390" alt="image" src="https://github.com/user-attachments/assets/0952260b-24b1-4fc9-9d18-cf1a732b2776" />
+<img  alt="image" src="https://github.com/user-attachments/assets/43c5a4c2-fdcf-46c2-b75e-2b912a4d6624" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/27bf1d8d-d25f-4864-bbc7-41b46d9b3f62" />
+<img  alt="image" src="https://github.com/user-attachments/assets/48cfcf4d-c5ae-453d-a693-877028f9c1e3" />
 
 
 ---
