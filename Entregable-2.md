@@ -3,7 +3,7 @@
 
 # Caso de Negocio – Sprint 1
 
-## Sección 1. Descripción del Negocio
+# Sección 1. Descripción del Negocio
 
 | **Categoría**              | **Detalle** |
 |--------------------------|-------------|
@@ -11,7 +11,7 @@
 | **Misión y Visión**       | • A largo plazo, Athletica busca consolidarse como una plataforma integral de bienestar físico en mercados de habla hispana, iniciando en España y expandiéndose progresivamente a Latinoamérica. La solución propuesta es coherente con esta dirección, ya que integra en un solo ecosistema funcionalidades clave como gestión de rutinas, seguimiento del progreso y registro de alimentación, respondiendo a la necesidad actual de centralización en el sector fitness.<br>la propuesta de valor es clara al ofrecer una experiencia accesible, personalizada y unificada que elimina la dependencia de múltiples herramientas externas, permitiendo tanto a deportistas como a entrenadores gestionar y optimizar su rendimiento desde una sola plataforma. En el futuro, Athletica busca fortalecer esta propuesta mediante la incorporación de analítica avanzada, inteligencia artificial y conexión con dispositivos wearables, aumentando el nivel de personalización y el valor entregado al usuario. |
 
 ---
-## Sección 2. Análisis del Mercado
+# Sección 2. Análisis del Mercado
 ---
 
 ### 2.1. Investigación de Mercado
@@ -146,17 +146,18 @@ Fuente: Wifitalents — Spain Fitness Industry Statistics: https://wifitalents.c
 
 ---
 
-## Sección 3. Producto o Servicio 
+# Sección 3. Producto o Servicio 
 
 | **Categoría**                     | **Detalle** |
 |----------------------------------|-------------|
 | **Descripción del Producto / Servicio** | Athletica es una aplicación móvil, la cual esta orientada al desarrollo de hábitos saludables y el bienestar físico, la principal función es acompañar a los usuarios en sus procesos de mejorar su condición física de una manera personalizada y accesible. El objetivo es integrar en un soo entorno herramientas que normalmente hay que buscarla en diferentes sitios como lo son planes de entrenamiento, seguimiento del progreso, seguimiento de alimentación, etc. <br> El sistema permite a los usuarios registrarse y crear un perfil detallado donde ingresan información relevante como edad, peso, altura, nivel de actividad física, género y objetivos personales (por ejemplo, pérdida de peso, aumento de masa muscular o mantenimiento). A partir de estos datos, Athletica puede ofrecer recomendaciones y planes de entrenamiento adaptados a las características de cada usuario.<br> Entre sus funcionalidades principales se encuentran:<br>•	Gestión de usuarios: registro, inicio de sesión y autenticación segura.<br> •Perfil personalizado: almacenamiento y actualización de datos físicos y objetivos.<br> •Generación de rutinas: creación de planes de entrenamiento ajustados al nivel y metas del usuario.<br> •Seguimiento del progreso: registro de cambios físicos (peso, medidas, rendimiento) a lo largo del tiempo.<br> •Visualización de contenido fitness: acceso a ejercicios, rutinas guiadas e información relevante.<br> •Interacción con el sistema: posibilidad de recibir recomendaciones dinámicas según el avance del usuario.<br> Athletica busca resolver una problemática común: muchas personas desean mejorar su salud física, pero no cuentan con el conocimiento, la guía o el acompañamiento necesario para hacerlo de forma efectiva. Además, los entrenadores personales o programas especializados suelen ser costosos o poco accesibles.<br> En este sentido, la plataforma actúa como un asistente digital que orienta al usuario en cada etapa de su proceso, reduciendo la incertidumbre y facilitando la toma de decisiones relacionadas con el ejercicio físico. De esta manera, Athletica no solo proporciona información, sino que también acompaña activamente al usuario en su evolución.|
 | **Propuesta de Valor**            | • La propuesta de valor de Athletica se basa en ofrecer una experiencia fitness integral, personalizada y accesible, que permita a los usuarios alcanzar sus objetivos físicos sin necesidad de recurrir a múltiples herramientas o servicios externos. <br> Uno de los principales beneficios es la centralización de funcionalidades, ya que el usuario puede gestionar todo su proceso de entrenamiento desde un solo lugar: desde la planificación hasta el seguimiento del progreso. Esto elimina la necesidad de utilizar varias aplicaciones <br>• Además, Athletica ofrece:<br> •Accesibilidad: la plataforma puede utilizarse desde cualquier dispositivo con conexión a internet, permitiendo al usuario entrenar en cualquier momento y lugar.<br> •Acompañamiento constante: mediante el seguimiento del progreso y recomendaciones continuas, el usuario se mantiene motivado y enfocado en sus objetivos.<br> •	Ahorro económico: reduce la dependencia de entrenadores personales o programas costosos, ofreciendo una alternativa más asequible.<br> •	Facilidad de uso: su diseño intuitivo permite que personas sin experiencia previa en fitness puedan utilizarla sin dificultad.<br> •	Motivación y disciplina: al visualizar avances y cumplir metas, el usuario desarrolla hábitos más consistentes.
- |
+ 
 
 ---
 
-## Sección 4. Casos de Pruebas Funcionales
+# Sección 4. Casos de Pruebas Funcionales
+---
 
 | **Categoría**                     | **Detalle** |
 |----------------------------------|-------------|
@@ -180,7 +181,7 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 <img  alt="image" src="https://github.com/user-attachments/assets/8c07f0a4-0e07-44ea-9385-7c1fbc3a3443" />
 <img  alt="image" src="https://github.com/user-attachments/assets/903959aa-f775-4c6f-abd3-4726987aa440" />
 
-# Caso de prueba manual:
+## Caso de prueba manual:
 
 ### Caso de prueba 1: Usuario registrado correctamente ✅
 <img  alt="image" src="https://github.com/user-attachments/assets/ece4920d-dafc-45f4-a52f-4d1432f59a62" />
@@ -219,5 +220,58 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 
 
 ---
+
+# Calidad del Software 
+---
+
+## 1. Estándares de Nombramiento
+
+El proyecto sigue estándares reconocidos por la comunidad para cada lenguaje, facilitando la legibilidad y el mantenimiento a largo plazo.
+
+### Backend (Python / Django)
+Se sigue estrictamente el estándar **PEP 8**.
+- **Variables y Funciones**: `snake_case` (ej. `get_user_profile`, `total_weight`).
+- **Clases y Modelos**: `PascalCase` (ej. `AthleteProfile`, `RegisterSerializer`).
+- **Constantes**: `UPPER_SNAKE_CASE` (ej. `SECRET_KEY`, `GENDER_CHOICES`).
+- **Referencia**: [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)
+
+### Frontend (Dart / Flutter)
+Se sigue el estándar **Effective Dart**.
+- **Variables y Funciones**: `camelCase` (ej. `fetchRoutines`, `userName`).
+- **Clases y Tipos**: `PascalCase` (ej. `RoutineModel`, `ProfileScreen`).
+- **Archivos**: `snake_case` (ej. `main_screen.dart`, `auth_repository.dart`).
+- **Referencia**: [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style)
+
+## 2. Análisis Estático de Código
+
+Utilizamos herramientas automatizadas para enforzar los estándares de nombramiento y detectar errores lógicos o de estilo de forma temprana.
+
+### Backend: Ruff
+**Justificación**: 
+Ruff es una herramienta "todo en uno" extremadamente rápida que reemplaza e integra la funcionalidad de Flake8, Isort y Black. Permite unificar el linting y el formateo en un solo paso.
+
+- **Configuración**: Definida en [backend/ruff.toml](file:///c:/Users/Salome/Documents/Athletica/Athletica/backend/ruff.toml).
+- **Reglas Seleccionadas**:
+  - `E`, `F`, `W`: Errores y advertencias de estilo estándar (pycodestyle, pyflakes).
+  - `I`: Organización automática de imports (isort).
+  - `DJ`: Reglas específicas para optimizar el código de Django.
+- **Formateador**: Ruff actúa como formateador automático utilizando un estilo compatible con Black (comillas dobles, indentación de espacios).
+
+### Frontend: Dart Analyzer
+**Justificación**:
+Es la herramienta oficial de Flutter para el análisis estático. Garantiza que el código cumpla con las mejores prácticas recomendadas por el equipo de Google.
+
+- **Configuración**: Definida en [frontend/analysis_options.yaml](file:///c:/Users/Salome/Documents/Athletica/Athletica/frontend/analysis_options.yaml).
+- **Reglas Seleccionadas**: Se utiliza el paquete `flutter_lints` para activar las reglas recomendadas por defecto.
+
+---
+
+## 3. Beneficios Adicionales
+
+- **Enforzamiento de Estándares**: Ambas herramientas detectan y advierten si un nombre de variable o clase no sigue la convención (ej. `snake_case` en Python).
+- **Corrección Automática**: 
+  - En el backend, ejecutar `ruff check --fix` o `ruff format` corrige automáticamente errores estéticos y de orden de imports.
+  - En el frontend, `dart format .` asegura que todo el código siga la guía de estilo de Dart.
+
 
 </details>
