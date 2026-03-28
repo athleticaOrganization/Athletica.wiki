@@ -320,9 +320,9 @@ Valida la consistencia de la interfaz de usuario y la lógica del cliente móvil
 
 
 ---
-<img width="800" height="185" alt="image" src="https://github.com/user-attachments/assets/a8a0be7f-40cc-45de-b8a8-1a22bbc45c4b" />
+<img  alt="image" src="https://github.com/user-attachments/assets/a8a0be7f-40cc-45de-b8a8-1a22bbc45c4b" />
 
-<img width="1115" height="428" alt="image" src="https://github.com/user-attachments/assets/9d3112b2-7853-45ef-87fe-0e6c7d11a0b9" />
+<img  alt="image" src="https://github.com/user-attachments/assets/9d3112b2-7853-45ef-87fe-0e6c7d11a0b9" />
 
 
 ## Herramientas de Seguridad y Calidad
@@ -361,5 +361,9 @@ Función: Identifica posibles bugs, inconsistencias de estilo y violaciones de l
 Propósito: Validación de UI y Estado.
 Función: Simula la interacción del usuario con los widgets (como el Login) para asegurar que la aplicación sea funcional antes de compilar el APK/IPA.
 
+Adcionalmente:
+
+* GitHub Secrets: Las credenciales sensibles (como SAFETY_API_KEY) se inyectan dinámicamente, protegiendo la privacidad del equipo.
+* SARIF Upload: Los reportes de seguridad pueden ser visualizados directamente en la pestaña "Security" de GitHub para un triaje rápido de vulnerabilidades.
 
 </details>
