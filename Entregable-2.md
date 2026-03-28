@@ -297,23 +297,69 @@ Hemos seleccionado GitHub Flow como base para el desarrollo de Athletica debido 
 
 ## Pipeline de integración continua (CI)
 
-El proyecto cuenta con un pipeline automatizado mediante **GitHub Actions** definido en [.github/workflows/ci.yml]
+El proyecto cuenta con un pipeline automatizado mediante **GitHub Actions** definido en [Pipeline (CI)](https://github.com/dsalazar444/Athletica/blob/main/.github/workflows/ci.yml)
 
-### Flujo Automático
-Cada vez que se realiza un `push` o se abre un `pull_request` a las ramas principales (`main`, `master`, `dev`, `develop`), se ejecutan las siguientes tareas:
+El pipeline se activa automáticamente ante:
 
-- **Backend (Python)**:
-  - `ruff check`: Verifica estándares y errores.
+* Push a las ramas main y dev.
+* Pull Requests hacia estas mismas ramas.
 
-- **Frontend (Flutter)**:
-  - `flutter analyze`: Verifica cumplimiento de linting.
-  - `dart format --set-exit-if-changed`: Asegura consistencia estética.
+Está dividido en dos trabajos principales ejecutados en paralelo:
+### 1. Backend Quality (Django + Python)
+Este job asegura que el núcleo de la aplicación sea robusto y cumpla con los estándares de la industria.
+
+* Entorno: Ubuntu Latest, Python 3.12.
+* Base de Datos: SQLite (In-memory) para minimizar latencia y eliminar dependencias de infraestructura externa durante los tests.
+
+### 2. Frontend Quality (Flutter + Dart)
+Valida la consistencia de la interfaz de usuario y la lógica del cliente móvil.
+
+* Entorno: Ubuntu Latest, Flutter Stable.
+
+
 
 
 ---
-<img  alt="image" src="https://github.com/user-attachments/assets/b898bf38-0655-4627-9ef8-5ee209232e51" />
+<img width="800" height="185" alt="image" src="https://github.com/user-attachments/assets/a8a0be7f-40cc-45de-b8a8-1a22bbc45c4b" />
+
+<img width="1115" height="428" alt="image" src="https://github.com/user-attachments/assets/9d3112b2-7853-45ef-87fe-0e6c7d11a0b9" />
 
 
+## Herramientas de Seguridad y Calidad
+Hemos implementado un enfoque de "Security-as-Code" con las siguientes herramientas:
+
+### Backend
+* Ruff (Linter & Formatter):
+
+Propósito: El linter más rápido del ecosistema Python. Reemplaza a Flake8 e Isort.
+Función: Verifica el cumplimiento de PEP 8, detecta errores lógicos y gestiona automáticamente los imports.
+
+* Bandit (SAST - Static Analysis Security Testing):
+
+Propósito: Escaneo de seguridad del código fuente.
+Función: Detecta vulnerabilidades comunes como inyecciones SQL, contraseñas harcodeadas, uso de funciones peligrosas (eval, exec) y malas configuraciones de red.
+
+* Safety (Software Composition Analysis - SCA):
+
+Propósito: Análisis de la cadena de suministro (vulnerabilidades en librerías).
+Función: Compara las dependencias de requirements.txt con una base de datos global de vulnerabilidades conocidas (CVE). Requiere una API Key para uso profesional en CI.
+
+* Django Tests:
+
+Propósito: Validación de lógica de negocio.
+Función: Ejecuta las suites de pruebas de Nutrición y Rutinas, asegurando que los endpoints devuelvan la información correcta y respeten los niveles de acceso.
+
+## Frontend
+
+* Flutter Analyze:
+
+Propósito: Linter oficial de Flutter.
+Función: Identifica posibles bugs, inconsistencias de estilo y violaciones de las mejores prácticas de Dart.
+
+* Flutter Test / Widget Test:
+
+Propósito: Validación de UI y Estado.
+Función: Simula la interacción del usuario con los widgets (como el Login) para asegurar que la aplicación sea funcional antes de compilar el APK/IPA.
 
 
 </details>
