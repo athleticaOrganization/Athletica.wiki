@@ -175,10 +175,38 @@ Adicionalmente, se incluye la ejecución de los casos de prueba, donde se regist
 
 A continuación, se presenta una captura de ejemplo del backlog, donde se evidencia la relación entre las historias de usuario y los casos de prueba:
 
-<img alt="image" src="https://github.com/user-attachments/assets/84fd8a33-71fc-4ad2-8a43-b5146ac385a3" />
-<img alt="image" src="https://github.com/user-attachments/assets/cdfd9617-56d9-4e77-9072-99556e19026b" />
-<img alt="image" src="https://github.com/user-attachments/assets/99e36959-6f20-42e4-8170-283976f7db2f" />
-<img width="884" height="658" alt="image" src="https://github.com/user-attachments/assets/4e63aaf3-9d50-490a-94ea-ea146d60f284" />
+<img width="1261" height="723" alt="image" src="https://github.com/user-attachments/assets/a2d098cd-c309-4e48-8f5c-76f6c6cc91b5" />
+<img width="1282" height="680" alt="image" src="https://github.com/user-attachments/assets/c667e60e-3045-4825-9927-62574a0e6052" />
+<img width="1275" height="598" alt="image" src="https://github.com/user-attachments/assets/8c07f0a4-0e07-44ea-9385-7c1fbc3a3443" />
+<img width="1277" height="544" alt="image" src="https://github.com/user-attachments/assets/903959aa-f775-4c6f-abd3-4726987aa440" />
+
+# Caso de prueba manual:
+
+### Caso de prueba 1: Usuario registrado correctamente ✅
+<img width="1217" height="846" alt="image" src="https://github.com/user-attachments/assets/ece4920d-dafc-45f4-a52f-4d1432f59a62" />
+<img width="1197" height="828" alt="image" src="https://github.com/user-attachments/assets/224e65bd-ae79-48c0-9089-014beb52dfb8" />
+<img width="1198" height="845" alt="image" src="https://github.com/user-attachments/assets/4ce73c2b-b47a-413b-a468-a07eb3e85f2a" />
+<img width="1231" height="851" alt="image" src="https://github.com/user-attachments/assets/9435dcd2-359b-46ec-a092-7fbf888cbadb" />
+<img width="1220" height="851" alt="image" src="https://github.com/user-attachments/assets/504b8b92-2df6-4835-a8cd-5c95e5edc1e4" />
+<img width="1202" height="850" alt="image" src="https://github.com/user-attachments/assets/4bb2e9a4-13f0-4bba-a202-09522289cff9" />
+<img width="1220" height="853" alt="image" src="https://github.com/user-attachments/assets/285ed834-7f64-4003-a613-9969733882e4" />
+
+
+
+
+
+### Caso de prueba 2: Mostrar error de correo inválido ✅
+<img width="1214" height="853" alt="image" src="https://github.com/user-attachments/assets/a0cb7a53-8549-4df3-a9a8-d997f474f273" />
+<img width="1211" height="845" alt="image" src="https://github.com/user-attachments/assets/e008d658-f229-4648-9c61-52a1fa9c7264" />
+
+
+### Caso de prueba 3: Mostrar error de contraseña ✅
+<img width="1218" height="911" alt="image" src="https://github.com/user-attachments/assets/074c255c-b257-48d9-871c-ca4bfeefd9b5" />
+
+
+### Caso de prueba 4: Mostrar mensaje de campos obligatorios ✅
+<img width="1192" height="898" alt="image" src="https://github.com/user-attachments/assets/06458120-7c7e-4cf0-974b-7146d4e033ad" />
+
 
 
 ---
