@@ -295,7 +295,24 @@ Hemos seleccionado GitHub Flow como base para el desarrollo de Athletica debido 
 
 
 
-## Pipeline de integración continua
+## Pipeline de integración continua (CI)
+
+El proyecto cuenta con un pipeline automatizado mediante **GitHub Actions** definido en [.github/workflows/ci.yml]
+
+### Flujo Automático
+Cada vez que se realiza un `push` o se abre un `pull_request` a las ramas principales (`main`, `master`, `dev`, `develop`), se ejecutan las siguientes tareas:
+
+- **Backend (Python)**:
+  - `ruff check`: Verifica estándares y errores.
+
+- **Frontend (Flutter)**:
+  - `flutter analyze`: Verifica cumplimiento de linting.
+  - `dart format --set-exit-if-changed`: Asegura consistencia estética.
+
+
+---
+<img  alt="image" src="https://github.com/user-attachments/assets/b898bf38-0655-4627-9ef8-5ee209232e51" />
+
 
 
 
