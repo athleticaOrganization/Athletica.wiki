@@ -212,7 +212,7 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 ### Caso de prueba 4: Mostrar mensaje de campos obligatorios ✅
 <img  alt="image" src="https://github.com/user-attachments/assets/06458120-7c7e-4cf0-974b-7146d4e033ad" />
 
-# Reporte de bugs
+## Reporte de bugs
 <img  alt="image" src="https://github.com/user-attachments/assets/43c5a4c2-fdcf-46c2-b75e-2b912a4d6624" />
 
 <img  alt="image" src="https://github.com/user-attachments/assets/27bf1d8d-d25f-4864-bbc7-41b46d9b3f62" />
@@ -295,6 +295,7 @@ Hemos seleccionado GitHub Flow como base para el desarrollo de Athletica debido 
 
 
 
+## Pipeline de integración continua
 
 
 
