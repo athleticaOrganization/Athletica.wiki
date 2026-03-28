@@ -207,6 +207,9 @@ A continuación, se presenta una captura de ejemplo del backlog, donde se eviden
 ### Caso de prueba 4: Mostrar mensaje de campos obligatorios ✅
 <img  alt="image" src="https://github.com/user-attachments/assets/06458120-7c7e-4cf0-974b-7146d4e033ad" />
 
+# Reporte de bugs
+<img width="925" height="163" alt="image" src="https://github.com/user-attachments/assets/67c1fc8a-0c0f-4939-abf2-f8049f279076" />
+<img width="930" height="390" alt="image" src="https://github.com/user-attachments/assets/0952260b-24b1-4fc9-9d18-cf1a732b2776" />
 
 
 ---
