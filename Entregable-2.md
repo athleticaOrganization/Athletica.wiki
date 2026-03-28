@@ -273,5 +273,29 @@ Es la herramienta oficial de Flutter para el análisis estático. Garantiza que 
   - En el backend, ejecutar `ruff check --fix` o `ruff format` corrige automáticamente errores estéticos y de orden de imports.
   - En el frontend, `dart format .` asegura que todo el código siga la guía de estilo de Dart.
 
+## Branching Strategy
+<img alt="image" src="https://github.com/user-attachments/assets/202c1fb8-74da-45b3-9804-8036fe00888a" />
+<img alt="image" src="https://github.com/user-attachments/assets/347290c1-73bf-4708-a177-c7d56119f555" />
+
+Hemos seleccionado GitHub Flow como base para el desarrollo de Athletica debido a la necesidad de integración continua y despliegue ágil. Esta estrategia se justifica por:
+
+- Ramas de Característica (Feature Branches): Como se observa en nuestra lista de ramas (auth-register, exercise-history, feat/exercise-tracking), cada funcionalidad nueva se desarrolla de forma aislada. Esto evita romper el código estable en main o dev.
+
+- Pull Requests (PRs) como Punto de Verificación: Nuestra historia de commits muestra múltiples Merge Pull Requests (ej. PR #35, PR #34). Esto garantiza que el código sea revisado por otro compañero antes de integrarse, asegurando la calidad y el cumplimiento de estándares como el formateo de Dart y el linter de Ruff que implementamos.
+
+- Rama de Integración (dev): Mantenemos una rama dev que actúa como buffer para consolidar cambios antes de que lleguen a la rama principal main.
+
+
+| Rama    | Propósito |
+|---------|----------|
+| main    | Código de producción, siempre estable y listo para despliegue. |
+| dev     | Integración de todas las funcionalidades terminadas para pruebas generales. |
+| feat/*  | Desarrollo de nuevas características (ej. feat/exercise-tracking). |
+| fix/*   | Corrección de bugs detectados. |
+
+
+
+
+
 
 </details>
