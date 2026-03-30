@@ -364,6 +364,6 @@ Función: Simula la interacción del usuario con los widgets (como el Login) par
 Adcionalmente:
 
 * GitHub Secrets: Las credenciales sensibles (como SAFETY_API_KEY) se inyectan dinámicamente, protegiendo la privacidad del equipo.
-* SARIF Upload: Los reportes de seguridad pueden ser visualizados directamente en la pestaña "Security" de GitHub para un triaje rápido de vulnerabilidades.
+
 
 </details>
