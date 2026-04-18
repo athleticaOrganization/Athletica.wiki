@@ -140,6 +140,7 @@ Presentar al docente y Product Owner los avances del Sprint 1 y validar que el e
 
 Evaluar los resultados del Sprint 1, demostrando la integración funcional entre el frontend (Flutter) y el backend (Django/Docker), y validar la persistencia de datos en el sistema.
 
+# **Sprint 2**
 
 ## **Week 11**
 > 🗓 **Date: 07/04/2026**
