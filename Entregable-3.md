@@ -1,11 +1,11 @@
 # 🌟 Entregable 3
 
 
-## 1. Segunda Versión del Caso de Negocio
+# 1. Segunda Versión del Caso de Negocio
 [cite_start]Actualizar la Wiki según el "Esquema del Caso de Negocio" enfocándose en las siguientes secciones[cite: 27, 28]:
 
-### 2. Finanzas
-#### 2.1. Presupuesto Pre-Operación
+# 2. Finanzas
+## 2.1. Presupuesto Pre-Operación
 [cite_start]Costo de desarrollar el producto antes de salir al mercado[cite: 34].
 
 | RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
@@ -19,16 +19,18 @@
 | **TOTAL** | | | | |
 [cite_start]*Fuente: [cite: 33]*
 
-#### 2.2. Presupuesto de Operación
+## 2.2. Presupuesto de Operación
 [cite_start]Costos de distribución, venta y uso una vez lanzado el producto[cite: 37].
 
 * [cite_start]**Costos Fijos:** Independientes del volumen de clientes (valor mensual)[cite: 39, 40].
 * [cite_start]**Costos Variables:** Asociados a la cantidad de productos o clientes[cite: 43, 44].
 
-### 3. Riesgos
-#### 3.1. Inventario de Riesgos
+# 3. Riesgos
+## 3.1. Inventario de Riesgos
 
 Identifique los posibles riesgos asociados al desarrollo y operación del proyecto,
+
+Se realizó un análisis de riesgos basado en la identificación de amenazas técnicas, operativas, legales y de negocio que podrían afectar el desarrollo y operación del sistema. Cada riesgo fue evaluado en términos de probabilidad e impacto para determinar su nivel de criticidad
 
 | Categoría   | ID  | Riesgo                          | Descripción                                                                 | Impacto Potencial                                      |
 |------------|-----|---------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------|
@@ -51,16 +53,39 @@ Identifique los posibles riesgos asociados al desarrollo y operación del proyec
 
 Ubíquelos en la matriz de probabilidad e impacto.
 
+
 <img alt="image" src="https://github.com/user-attachments/assets/af2bd65b-f0fc-4b2f-a07b-5cd7586698ba" />
 
+Para la evaluación objetiva de los riesgos, se definieron escalas numéricas en ambos ejes de la matriz:
 
-#### 3.3. Matriz RACI
+| Tipo        | 1            | 2              | 3        | 4             | 5            |
+|------------|--------------|----------------|----------|---------------|--------------|
+| Probabilidad | Raro         | Poco probable  | Posible  | Muy probable  | Seguro       |
+| Impacto      | Despreciable | Marginal       | Moderado | Crítico       | Catastrófico |
+
+Entonces el riesgo es R=P*I
+
+### Clasificación del Riesgo
+
+El resultado numérico obtenido se traduce en niveles cualitativos según los siguientes rangos:
+
+| Rango (R) | Nivel de Riesgo |
+|----------|----------------|
+| 1 – 4    | Mínimo         |
+| 5 – 8    | Bajo           |
+| 9 – 12   | Moderado       |
+| 13 – 16  | Alto           |
+| 17 – 25  | Extremo        |
+
+
+
+## 3.3. Matriz RACI
 | Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
 | :--- | :---: | :---: | :---: | :---: |
 | 1. Identificar riesgos | A | R | C | I |
 [cite_start]*Fuente: [cite: 57]*
 
-#### 3.4. Estrategias de Mitigación
+## 3.4. Estrategias de Mitigación
 [cite_start]Plantear al menos una estrategia de mitigación o contención por cada riesgo identificado[cite: 58, 59].
 
 ---
