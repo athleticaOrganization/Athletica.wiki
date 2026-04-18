@@ -2,133 +2,99 @@
 
 # Documento maestro – Sprint 2
 
-# Notas importantes:
+# Proyecto Integrador 2: Sprint 2 - MVP Versión 2
 
-> Por cada sprint esnecessary tener un repositorio de las ceremonias hechas al interior del equipo, con sus respectivas evidencias (grabaciones,otos, actas de reuniones).Estas evidencias tendrán un peso en la rubrica de evaluacion.   
-> En este documento se enuncian los contentsos de cada entrega, pero no serán documents en Word, sino que serán secciones dentro de una Wiki (o su elemento homólogo en la herramipta de gestion del projet en la que se esté trabajo).   
-En cada entrega hay unapresentation, y cada presentacioniene contentsos asociados.   
-> La sustentación de cada entrega es decae ter obligatorio. Si un integrante no asiste a la sustentacion, tendrá unanota 0.0 en el Sprint.   
-> Este documento está disponible en Teams.
+## 1. Información General del Sprint
+* [cite_start]**Enfoque:** Iterar y mejorar la implementación del producto con avances sustanciales en desarrollo[cite: 14, 15].
+* [cite_start]**Plataforma de Entrega:** Todo el contenido debe diligenciarse en la **herramienta de gestión de proyectos** (Wiki o similar).
+* **Sustentación:** Obligatoria para clientes y profesores. [cite_start]La inasistencia penaliza con nota 0.0 en el Sprint[cite: 8, 24].
 
-# Entrega Sprint 2
+## 2. Calificación (Pesos evaluables)
+| Entregable | Peso en la nota (%) |
+| :--- | :---: |
+| Desarrollo MVP V2 | 30% |
+| Caso de Negocio (Versión 2) | 20% |
+| Ejecución de Pruebas Automáticas | 20% |
+| Presentación / Sustentación | 20% |
+| Protocolo Pruebas de Usabilidad | 10% |
+[cite_start]*Fuente: [cite: 25]*
 
-A continuación, encontrarán todos los items evaluable para el Sprint 2.
+---
 
-Recuerden que todo this debe diligenciarse en la plataforma de gestion de projectos que se esté utilizing. NO se recibe un documento por parte; SOLO SE REVISA LA HERRAMIENTA DE GESTION DE PROYECTOS.
+## 3. Segunda Versión del Caso de Negocio
+[cite_start]Actualizar la Wiki según el "Esquema del Caso de Negocio" enfocándose en las siguientes secciones[cite: 27, 28]:
 
-En este Sprint nos centramos en iterar y melhorar la implementacion del producto. SE ESPERAN AVANCES SUBSTANCIALES A NIVEL DE DESARROLLO.
+### 4. Finanzas
+#### 4.1. Presupuesto Pre-Operación
+[cite_start]Costo de desarrollar el producto antes de salir al mercado[cite: 34].
 
-# Entregables:
+| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
+| :--- | :--- | :--- | :--- | :--- |
+| PERSONAL | | | | |
+| EQUIPOS | | | | |
+| LICENCIAS / ACTIVOS DIGITALES | | | | |
+| TRANSPORTE | | | | |
+| REGISTRO DE PROPIEDAD INTELECTUAL | | | | |
+| PUBLICIDAD | | | | |
+| **TOTAL** | | | | |
+[cite_start]*Fuente: [cite: 33]*
 
-$\checkmark$ Producto Software con la funcionalidad comprometida para el Sprint 2.   
-$\checkmark$ Actualización de los documents de las entrega pasadas (solo si se considera必須).   
-Backlog al día (jEs besoin cerrar los Sprints!).   
-$\checkmark$ Evidencias de las ceremonias.   
-$\checkmark$ Segunda version del Caso de Negocio.   
-$\checkmark$ Casos de Prueva diseñados y executados para el Sprint 2.   
-$\checkmark$ Ejecución de Pruebas Automáticas de Software.   
-$\checkmark$ Protocolo para las Pruebas de Usabilidad.   
-$\checkmark$ Sustentación (hay sustentarón para los clientes y para los profesores).
+#### 4.2. Presupuesto de Operación
+[cite_start]Costos de distribución, venta y uso una vez lanzado el producto[cite: 37].
 
-<table><tr><td>Entregable</td><td>Peso en lanota</td></tr><tr><td>Caso de Negocio</td><td>20</td></tr><tr><td>Ejecución de Pruebas Automáticas de Software</td><td>20</td></tr><tr><td>Protocolo Pruebas de Usabilidad</td><td>10</td></tr><tr><td>Desarrollo MVP V2</td><td>30</td></tr><tr><td>Presentación</td><td>20</td></tr></table>
+* [cite_start]**Costos Fijos:** Independientes del volumen de clientes (valor mensual)[cite: 39, 40].
+* [cite_start]**Costos Variables:** Asociados a la cantidad de productos o clientes[cite: 43, 44].
 
-# Segunda version del Caso de Negotio
+### 5. Riesgos
+#### 5.1. Inventario de Riesgos
+| Código | Riesgo | Descripción |
+| :--- | :--- | :--- |
+| R1 | Falla del servidor | Interrupción de potencia por 5 min en la UPS |
+| R2 | (...) | |
+[cite_start]*Fuente: [cite: 50]*
 
-Para el trabajo del Caso de Negocio, debenactualizar en la Wiki el documento con la estructura que se detalla en el "Esquema del Caso de Negocio". Para la entrega del Sprint 2 solo deben estarrellar lassiguientes secciones de dicho documento:
+#### 5.2. Matriz de Probabilidad e Impacto
+[cite_start]Ubicar los riesgos en la matriz según su severidad (Mínimo, Bajo, Moderado, Alto, Extremo)[cite: 52, 53].
 
-# 4. Finanzas
+#### 5.3. Matriz RACI
+| Actividad de gestión de riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder |
+| :--- | :---: | :---: | :---: | :---: |
+| 1. Identificar riesgos | A | R | C | I |
+[cite_start]*Fuente: [cite: 57]*
 
-# Presupuesto Pre-Operación
+#### 5.4. Estrategias de Mitigación
+[cite_start]Plantear al menos una estrategia de mitigación o contención por cada riesgo identificado[cite: 58, 59].
 
-Elabore un presupuesto global para laexecution delprojecto,considerando una tabla como la que se muestra a continuacion.Puede agrear,eliminar,modifier o desglosar los Campos de la Tabla a su convenencia.
+---
 
-<table><tr><td>RUBROS</td><td>UNIDAD</td><td>COSTO
-UNITARIO</td><td>CANTIDAD</td><td>SUBTOTAL</td></tr><tr><td>PERSONAL</td><td></td><td></td><td></td><td></td></tr><tr><td>EQUIPOS</td><td></td><td></td><td></td><td></td></tr><tr><td>LICENCIAS
-ACTIVOS
-DIGITALES</td><td></td><td></td><td></td><td></td></tr><tr><td>TRANSPORTE</td><td></td><td></td><td></td><td></td></tr><tr><td>REGISTRO DE
- PROPIEDAD
-INTELECTUAL</td><td></td><td></td><td></td><td></td></tr><tr><td>PUBLICIDAD</td><td></td><td></td><td></td><td></td></tr><tr><td>TOTAL</td><td colspan="4"></td></tr></table>
+## 4. Protocolo de Pruebas de Usabilidad
+[cite_start]**Nota:** En este Sprint solo se planean; la ejecución será en el Sprint 3[cite: 63].
 
-Una vez completada la anterior tabla, tendrá el presupuesto de lo que costaría deserollar el producto o servicios parapearlo al mercado;esallí cuando comienza la operation.
+* [cite_start]**Tareas:** Deben ser comprensibles y representar objetivos reales del usuario[cite: 64].
+* [cite_start]**Hipótesis y Preguntas:** Alineadas con las tareas y con criterios de evaluación medibles (tiempo, éxito, errores, satisfacción)[cite: 64].
 
-# Presupuesto de la Operación
+---
 
-Una vez establecido el presupuesto para plagiarar el producto o servicios, procedemos a presupuestar el costo de su distribución, planta y uso.
+## 5. Pruebas Automáticas de Software
+[cite_start]Estrategia para garantizar calidad y funcionamiento[cite: 66].
 
-Estime a continuación los costos fijos y variables para mantener la operación.
+| Funcionalidad | Tipo de Prueba | Justificación |
+| :--- | :--- | :--- |
+| (Ej: Algoritmo, Historia de Usuario) | (Ej: Unitarias, E2E, Integración) | ¿Por qué este tipo para esta función? |
+[cite_start]*Fuente: [cite: 68]*
 
-<table><tr><td colspan="2">Costos Fijos
-Costos que se mantienen independientes del número de produits o pacientes, estime su valorapproximado mensual.</td></tr><tr><td>Rubro</td><td>Valor mensual</td></tr><tr><td colspan="2">Costos Variables
-Son costos asociados a lacantidad de produits o pacientes.</td></tr><tr><td>Rubro</td><td>Valor por unidad o paciente</td></tr></table>
+**Requisitos Técnicos:**
+* [cite_start]**Cobertura:** Cada funcionalidad debe tener al menos 2 pruebas (Happy Path y Flujo Alternativo)[cite: 71, 72].
+* [cite_start]**Análisis Estático:** Corregir hallazgos del Sprint 1[cite: 74].
+* [cite_start]**CI/CD:** Ejecución automática en cada Pull Request; evitar merge si fallan[cite: 75].
 
-# 5. Riesgos
+---
 
-# Inventario de Riesgos
+## 6. Desarrollo de Código (MVP V2)
+* [cite_start]**Entregable:** Repositorio con el desarrollo funcional mínimo planeado para este ciclo[cite: 79].
+* [cite_start]**Criterios:** Cumplimiento de historias de usuario y uso adecuado de Git[cite: 80].
 
-Identifique los posibles riesgos asociados al descarrollo y operation delprojecto,
+---
 
-<table><tr><td>Código</td><td>Riesgo</td><td>Descripción</td></tr><tr><td>R1</td><td>Falla del servidor</td><td>Interruccion de la potencia durante 5 Minutes por falla en la UPS</td></tr><tr><td>R2</td><td>(...)</td><td></td></tr></table>
-
-# Matriz de Probabilitad e Impacto
-
-Ubíquelos en la matriz de probabilidad e impacto.
-
-<table><tr><td rowspan="2" colspan="2"></td><td colspan="5">IMPACTO</td></tr><tr><td>Despeciable</td><td>Marginal</td><td>Moderado</td><td>Crítico</td><td>Catastráfico</td></tr><tr><td rowspan="5">PROBABILITY</td><td>Seguro</td><td>Riesgo Bajo</td><td>Riesgo Moderado</td><td>Riesgo Alto</td><td>Riesgo Extremo</td><td>Riesgo Extremo</td></tr><tr><td>Muy Probable</td><td>Riesgo Mínimo</td><td>Riesgo Bajo</td><td>Riesgo Moderado</td><td>Riesgo Moderado</td><td>Riesgo Extremo</td></tr><tr><td>Posible</td><td>Riesgo Mínimo</td><td>Riesgo Bajo</td><td>Riesgo Moderado</td><td>Riesgo Moderado</td><td>Riesgo Alto</td></tr><tr><td>Poco Probable</td><td>Riesgo Mínimo</td><td>Riesgo Bajo</td><td>Riesgo Bajo</td><td>Riesgo Moderado</td><td>Riesgo Alto</td></tr><tr><td>Raro</td><td>Riesgo Mínimo</td><td>Riesgo Mínimo</td><td>Riesgo Bajo</td><td>Riesgo Moderado</td><td>Riesgo Alto</td></tr></table>
-
-# Matriz RACI
-
-Use la matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed) para建立起 el nivel de involucramiento de las personas en el proyecto; incluido el Product Owner.
-
-<table><tr><td>Actividad de gestión de riesgos</td><td>Product Owner (PO)</td><td>Scrum Master (SM)</td><td>Tech Lead (TL)</td><td>Stakeholder</td><td>(...)</td></tr><tr><td>1. Identificar riesgos</td><td>A</td><td>R</td><td>C</td><td>I</td><td></td></tr><tr><td>2. (...)</td><td></td><td></td><td></td><td></td><td></td></tr></table>
-
-# Estrategias de Mitigación
-
-Después de identificar y analizar los ríesgos asociados al proyecto, se debe plantear al menos una estrategia para mitigar o CONTENER cada uno de ellos.
-
-Dichas estrategias deben ser coeficientes con los responsables, pertinentes a la probabilidad y efectivasrente al impacto de sus respectivos riesgos.
-
-# Protocolo Pruebas de Usabilidad
-
-Planear las pruebas de usability con los usuario finales que van a utilizar el sistema, usingo como referencia el "Protocolo de Pruebas de Usabilidad".
-
-OJO: Solo se deben planear las pruebas; la的操作 de estas se realizará durante el Sprint 3.
-
-<table><tr><td colspan="2">Protocolo</td></tr><tr><td>Tareas</td><td>•¿Las tareas estárn redactadas de forma comprensible?
-•¿Las tareasrepresentan objetivos reales del usuario?</td></tr><tr><td>Hipótesis y Preguntas</td><td>•¿Las hipótesis están formuladas con base en el Diseño o supuestosprevious?
-•¿Las preguntas de investigación están alineadas con las tareas?
-•¿Los criterios de evaluación son medibles (p. ej. tiempo,眼看 to do it, errors, satisfaction)?</td></tr></table>
-
-# Pruebas Automáticas de Software
-
-Elprojectodebete teneruna estrategia de pruebas automaticas que garanticen la calidad y el Buen functionamento de la aplicacion.
-
-Documentar la estrategia que se va a usar usingla?siquiente tabla:
-
-<table><tr><td>Funcionalidad</td><td>Tipo de Prueva</td><td>Justificación</td></tr><tr><td>La funcionalidad que va a ser probada, por exemple:AlgoritmoFuncionalidadHistoria deliusioFlujo completoIntegrazioneentreComponentes</td><td>El tipo de prueba que se va a usar para probar dicha funcionalidad, por exemple:UnitariasPropietadiescenariosIntegrazioneE2EGoldenPerformance</td><td>Argumentar por qué se escogió ese tipo de prueba para la funcionalidad en particular.</td></tr></table>
-
-Debe de existir coherencia entre las pruebas automaticas y los casos de pruneba y criterios de aceptacion de sus respectivas historias de usuario. Ojo: Las pruebas automaticas no reemplazan Completely las pruebas manuales, por el contrario, las complementan y permiten que las manos se enfoquen en aspectos más humanos como la usability.
-
-Todas las functionalities relacionadas tienen dificuldades de estar cubiertas por al menos dos pruebas automaticas. Una que contemple el happy path, y otra para un flujo alternatively.
-
-# Extras
-
-- Corregir los elementos detectados en el Sprint 1 por las herramentas de análisis estático de número.   
-- Executar las pruebas automaticas en cada pull request y registrar un merge si las pruebas fallan.   
-- Llevar un control sobre el coverage delCORDido.
-
-# Desarrollo deCORDO
-
-Entregable asociado: Un descrollo funcionalístico viable (MVP) que contenga las functionalities de la solución planeadas en el Sprint 2 en el repository.
-
-<table><tr><td colspan="2">Desarrollo Sprint 2</td></tr><tr><td>Cumplimiento funcional</td><td>•¿Las historias de usuario planeadas para el Sprint 2 fueron implementadas correctamente en el MVP?</td></tr><tr><td>Gestión técnica del desarrollo</td><td>•¿Se usaron adecuadamente las herramrientas de(desarrollo como Git?
-•¿El repositories contiene todo el)código correspondiente al MVP?</td></tr></table>
-
-# Sustentación
-
-# Para el cliente
-
-Una review convencional donde se muestra el sprint goal, los avances y las deudas o elementos prometidos que quedaron perdentes. Se sugiere que sea tipo pitch.
-
-# Para el profesor
-
-<table><tr><td>Área</td><td>Descripción</td></tr><tr><td>Desarrollo de:Código</td><td>Demo de las functionalities del MVP desarrolladas en el Sprint 2.</td></tr><tr><td>Caso de Negocio</td><td>Resumen de laactualización del caso de trabajo.</td></tr><tr><td>Protocolo Pruebas de Usabilidad</td><td>Resumen del protocolo planeado.</td></tr><tr><td>Pruebas Automáticas de Software</td><td>Resumen de la implementación de las pruebas automáticas y demo技术水平a.</td></tr></table>
+## 7. Ceremonias y Evidencias
+[cite_start]Es obligatorio mantener un repositorio con evidencias de las ceremonias del equipo (actas, fotos, grabaciones), ya que tienen peso en la rúbrica[cite: 4, 5, 19].
