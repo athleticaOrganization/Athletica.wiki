@@ -23,6 +23,25 @@ El Product Owner propuso un enfoque centrado en el usuario, empezando por evalua
 
 <img src="https://github.com/user-attachments/assets/8df4b7d3-98e2-48d1-af71-c2ae0b5d739f" alt="Foto" width="400">
 
+## **📌 Reunión con el PO- Sprint 2**
+> 🗓 **Date: 21/03/2026**
+
+
+### **Resumen de la reunión**
+
+Durante esta semana el equipo sostuvo una reunión con el Product Owner con el objetivo de validar el prototipo desarrollado hasta el momento.
+
+En esta sesión se presentó la propuesta del sistema y sus funcionalidades principales, incluyendo el modelo de entrenador con gestión de grupos, el sistema de rachas y el seguimiento del progreso de los usuarios.
+
+La validación con el Product Owner confirmó que el prototipo cumple con las expectativas, permitiendo al equipo continuar el desarrollo con confianza en la dirección del proyecto.
+
+
+### ***Evidencia*** 
+
+<img alt="image" src="https://github.com/user-attachments/assets/a80b9f3a-bf0d-4ac2-a349-a61ff3ceef33" />
+
+
+
 
 </div>
 
@@ -112,6 +131,35 @@ Durante esta semana el equipo sostuvo una reunión con el Product Owner con el o
 En esta sesión se presentó la propuesta del sistema y sus funcionalidades principales, incluyendo el modelo de entrenador con gestión de grupos, el sistema de rachas y el seguimiento del progreso de los usuarios.
 
 La validación con el Product Owner confirmó que el prototipo cumple con las expectativas, permitiendo al equipo continuar el desarrollo con confianza en la dirección del proyecto.
+
+
+## **Week 10 - Sprint Review**
+> 🗓 **Date: 30/03/2026**
+
+Presentar al docente y Product Owner los avances del Sprint 1 y validar que el enfoque del proyecto esté alineado con las necesidades del usuario.
+
+Evaluar los resultados del Sprint 1, demostrando la integración funcional entre el frontend (Flutter) y el backend (Django/Docker), y validar la persistencia de datos en el sistema.
+
+
+## **Week 11**
+> 🗓 **Date: 07/04/2026**
+
+En esta sesión, el equipo realizó la asignación de tareas para el Sprint 2. Tras consolidar la conectividad base en el sprint anterior, nos enfocamos en distribuir las funcionalidades del núcleo de la aplicación (Core Business Logic) y la infraestructura necesaria para garantizar la calidad del código.
+
+
+## **Week 12**
+> 🗓 **Date: 14/04/2026**
+
+El enfoque principal de esta semana fue la documentación técnica, actualizando el backlog y definiendo los requerimientos para el desarrollo de la lógica de negocio.
+
+
+## **Week 13**
+> 🗓 **Date: 21/03/2026**
+
+Semana dedicada al desarrollo técnico, aplicación de sugerencias del sprint anterior y la implementación del perfil entrenador.
+
+
+
 
 
 
