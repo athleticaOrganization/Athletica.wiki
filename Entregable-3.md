@@ -99,19 +99,54 @@ El resultado numérico obtenido se traduce en niveles cualitativos según los si
 ---
 
 ## 5. Pruebas Automáticas de Software
-[cite_start]Estrategia para garantizar calidad y funcionamiento[cite: 66].
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-| :--- | :--- | :--- |
-| (Ej: Algoritmo, Historia de Usuario) | (Ej: Unitarias, E2E, Integración) | ¿Por qué este tipo para esta función? |
-[cite_start]*Fuente: [cite: 68]*
+Estrategia para garantizar calidad y funcionamiento
 
 **Requisitos Técnicos:**
-* [cite_start]**Cobertura:** Cada funcionalidad debe tener al menos 2 pruebas (Happy Path y Flujo Alternativo)[cite: 71, 72].
-* [cite_start]**Análisis Estático:** Corregir hallazgos del Sprint 1[cite: 74].
-* [cite_start]**CI/CD:** Ejecución automática en cada Pull Request; evitar merge si fallan[cite: 75].
+* **Cobertura:** Cada funcionalidad debe tener al menos 2 pruebas (Happy Path y Flujo Alternativo).
+* **Análisis Estático:** Corregir hallazgos del Sprint 1.
+* **CI/CD:** Ejecución automática en cada Pull Request; evitar merge si fallan.
+
+
+l proyecto implementa una estrategia de pruebas automáticas enfocada principalmente en pruebas de integración y pruebas de flujo completo (E2E de backend), con el objetivo de validar el correcto funcionamiento de los endpoints, la lógica de negocio y la persistencia de datos en base de datos.
+
+Las pruebas automáticas complementan las pruebas manuales, permitiendo validar aspectos funcionales críticos del sistema, mientras que las pruebas manuales se enfocan en usabilidad y experiencia de usuario.
 
 ---
+
+### 📋 Funcionalidad: Registro de ejercicios
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Agregar ejercicio a una rutina (CP1, CA1, CA4)** | Integración | Se valida que el endpoint de creación de sesión funcione correctamente y que el ejercicio quede asociado a la rutina correspondiente, involucrando modelos, serializers y base de datos. |
+| **Registrar series, repeticiones y peso (CP3, CA3, CA5)** | Integración | Se prueba el endpoint de registro de sets, verificando que los datos ingresados (repeticiones, peso, número de serie) sean procesados correctamente y almacenados en la base de datos. |
+| **Flujo completo: crear sesión + registrar ejercicio (CP1, CP3, CP5)** | E2E (backend) | Se simula el flujo completo del usuario, desde la creación de una sesión hasta el registro de ejercicios, validando la interacción entre múltiples componentes del sistema. |
+| **Validación de datos inválidos (flujo alternativo, CA3)** | Integración | Se comprueba que el sistema rechaza datos inválidos (por ejemplo, repeticiones negativas), garantizando la correcta validación a nivel de modelo o serializer. |
+| **Persistencia de datos en base de datos (CP5, CA5)** | Integración | Se verifica directamente en la base de datos que los datos registrados se almacenan correctamente, asegurando la integridad de la información. |
+| **Eliminar ejercicio de una rutina (CP2, CA2)** | Integración | Se valida que al eliminar un ejercicio mediante el endpoint correspondiente, este se elimine correctamente de la base de datos y deje de estar asociado a la rutina. |
+
+
+### 📋 Funcionalidad: Asignación de Rutinas por Entrenador
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Asignar rutina a un atleta individual (CA: asignación básica)** | Integración | Se valida mediante el endpoint `/api/routines/{id}/assign/` que un entrenador pueda asignar correctamente una rutina a un atleta y que esta quede registrada en la base de datos. |
+| **Flujo completo de asignación de rutina (happy path)** | E2E (backend) | Se simula el flujo completo desde la autenticación del entrenador hasta la asignación de la rutina, verificando la interacción entre autenticación, lógica de negocio y persistencia. |
+| **Reemplazo de rutina activa (CA: una sola rutina activa)** | Integración | Se verifica que al asignar una nueva rutina, la anterior se desasigne automáticamente, garantizando la regla de negocio de una única rutina activa por atleta. |
+| **Restricción de permisos (flujo alternativo)** | Integración | Se valida que un usuario con rol de atleta no pueda asignar rutinas, asegurando el control de acceso mediante respuesta HTTP 403. |
+| **Consulta de rutina activa de un atleta (CA: visualización)** | Integración | Se prueba el endpoint `/api/routines/athlete/{id}/active/` para verificar que el sistema retorne correctamente la rutina asignada a un atleta. |
+
+
+---
+
+### ✅ Cobertura de Pruebas
+
+Cada funcionalidad está cubierta por al menos dos tipos de pruebas:
+
+- ✔ **Happy Path**: flujo normal donde el sistema funciona correctamente.
+- ❌ **Flujo Alternativo**: validación de errores o datos inválidos.
+
+Esto garantiza que el sistema no solo funcione en condiciones ideales, sino que también maneje adecuadamente casos de error.
+
 
 ## 6. Desarrollo de Código (MVP V2)
 * [cite_start]**Entregable:** Repositorio con el desarrollo funcional mínimo planeado para este ciclo[cite: 79].
