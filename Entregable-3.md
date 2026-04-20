@@ -122,7 +122,6 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Flujo completo: crear sesión + registrar ejercicio (CP1, CP3, CP5)** | E2E (backend) | Se simula el flujo completo del usuario, desde la creación de una sesión hasta el registro de ejercicios, validando la interacción entre múltiples componentes del sistema. |
 | **Validación de datos inválidos (flujo alternativo, CA3)** | Integración | Se comprueba que el sistema rechaza datos inválidos (por ejemplo, repeticiones negativas), garantizando la correcta validación a nivel de modelo o serializer. |
 | **Persistencia de datos en base de datos (CP5, CA5)** | Integración | Se verifica directamente en la base de datos que los datos registrados se almacenan correctamente, asegurando la integridad de la información. |
-| **Eliminar ejercicio de una rutina (CP2, CA2)** | Integración | Se valida que al eliminar un ejercicio mediante el endpoint correspondiente, este se elimine correctamente de la base de datos y deje de estar asociado a la rutina. |
 
 
 ### 📋 Funcionalidad: Asignación de Rutinas por Entrenador
