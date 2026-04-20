@@ -122,6 +122,7 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Flujo completo: crear sesión + registrar ejercicio (CP1, CP3, CP5)** | E2E (backend) | Se simula el flujo completo del usuario, desde la creación de una sesión hasta el registro de ejercicios, validando la interacción entre múltiples componentes del sistema. |
 | **Validación de datos inválidos (flujo alternativo, CA3)** | Integración | Se comprueba que el sistema rechaza datos inválidos (por ejemplo, repeticiones negativas), garantizando la correcta validación a nivel de modelo o serializer. |
 | **Persistencia de datos en base de datos (CP5, CA5)** | Integración | Se verifica directamente en la base de datos que los datos registrados se almacenan correctamente, asegurando la integridad de la información. |
+| **Eliminar ejercicio de una rutina (CP2, CA2)** | Integración | Se valida que al eliminar un ejercicio mediante el endpoint correspondiente, este se elimine correctamente de la base de datos y deje de estar asociado a la rutina. |
 
 
 ### 📋 Funcionalidad: Asignación de Rutinas por Entrenador
@@ -133,6 +134,8 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Reemplazo de rutina activa (CA: una sola rutina activa)** | Integración | Se verifica que al asignar una nueva rutina, la anterior se desasigne automáticamente, garantizando la regla de negocio de una única rutina activa por atleta. |
 | **Restricción de permisos (flujo alternativo)** | Integración | Se valida que un usuario con rol de atleta no pueda asignar rutinas, asegurando el control de acceso mediante respuesta HTTP 403. |
 | **Consulta de rutina activa de un atleta (CA: visualización)** | Integración | Se prueba el endpoint `/api/routines/athlete/{id}/active/` para verificar que el sistema retorne correctamente la rutina asignada a un atleta. |
+| **Asignación sin rutinas creadas (flujo alternativo)** | Integración | Se valida que cuando un entrenador no tiene rutinas disponibles, el sistema responda correctamente (por ejemplo, con error 400 o 404), evitando la asignación y garantizando que el backend maneje adecuadamente el estado vacío antes de realizar la operación. |
+
 
 
 ---
