@@ -226,6 +226,21 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Consulta de rutina activa de un atleta (CA: visualización)** | Integración | Se prueba el endpoint `/api/routines/athlete/{id}/active/` para verificar que el sistema retorne correctamente la rutina asignada a un atleta. |
 | **Asignación sin rutinas creadas (flujo alternativo)** | Integración | Se valida que cuando un entrenador no tiene rutinas disponibles, el sistema responda correctamente (por ejemplo, con error 400 o 404), evitando la asignación y garantizando que el backend maneje adecuadamente el estado vacío antes de realizar la operación. |
 
+### Funcionalidad: Crear rutina
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| **Crear rutina válida con título único** (happy path) | Integración | Se valida que el backend permita crear una rutina correctamente con datos válidos, verificando la interacción entre serializers, modelos y base de datos. |
+| Crear rutina asignada a atletas válidos (happy path) | Integración | Se comprueba que la asignación de rutinas a usuarios con rol "athlete" funcione correctamente y se persista en la base de datos. |
+| Crear rutina sin autenticación | Integración | Se verifica que el sistema rechace solicitudes no autenticadas, validando mecanismos de seguridad (auth middleware). |
+| **Crear rutina con título duplicado (mismo usuario)** (alternative path) | Integración | Se asegura que el sistema imponga restricciones de unicidad, evitando duplicados a nivel de modelo o base de datos. |
+| Crear rutina con ejercicios con mismo order | Integración | Se valida que el sistema detecte conflictos en el orden de los ejercicios dentro de la rutina, garantizando consistencia lógica. |
+| Crear rutina con order inválido (0 o negativo) | Unitarias | Se comprueba que la validación de campos numéricos se realice correctamente a nivel de serializer o modelo. |
+| Crear rutina con external_id no numérico | Unitarias | Se valida que los identificadores de ejercicios provenientes de APIs externas cumplan con el formato esperado antes de ser procesados. |
+| Crear rutina con external_id inexistente en BD | Integración | Se verifica que el sistema valide la existencia de los ejercicios en la base de datos antes de asociarlos a la rutina. |
+| Asignar rutina a usuario con rol inválido (no athlete) | Integración | Se comprueba que las reglas de negocio sobre roles de usuario se apliquen correctamente al momento de asignar rutinas. |
+
+
 ### 📋 Funcionalidad: Registrar entrenamientos
 
 | Funcionalidad | Tipo de Prueba | Justificación |
