@@ -226,7 +226,14 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Consulta de rutina activa de un atleta (CA: visualización)** | Integración | Se prueba el endpoint `/api/routines/athlete/{id}/active/` para verificar que el sistema retorne correctamente la rutina asignada a un atleta. |
 | **Asignación sin rutinas creadas (flujo alternativo)** | Integración | Se valida que cuando un entrenador no tiene rutinas disponibles, el sistema responda correctamente (por ejemplo, con error 400 o 404), evitando la asignación y garantizando que el backend maneje adecuadamente el estado vacío antes de realizar la operación. |
 
+### 📋 Funcionalidad: Registrar entrenamientos
 
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| Iniciar entrenamiento desde rutina (CA1, CA2) | Integración | Se valida la correcta comunicación entre backend, base de datos y lógica de negocio al recuperar la rutina del usuario con sus ejercicios y series asociadas. |
+| Registro de repeticiones y peso por serie (CA3, CA5) | Integración | Se comprueba que los datos ingresados por el usuario se procesen correctamente y se almacenen mediante el endpoint del backend. |
+| Validación de datos inválidos (CA5) | Integración | Se asegura que el sistema rechace valores inválidos como repeticiones negativas o pesos no numéricos, aplicando reglas del backend. |
+| Guardado completo del entrenamiento (CA6) | E2E | Se simula el flujo completo del usuario desde la selección de rutina hasta el guardado final del entrenamiento, validando la integración de todos los componentes del sistema. |
 
 ---
 
