@@ -7,6 +7,8 @@
 # 2. Finanzas
 ## 2.1. Presupuesto Pre-Operación (mensual)
 
+*TRM referencia: 1 USD = $4.100 COP (abril 2026).*
+
 [cite_start]Costo de desarrollar el producto antes de salir al mercado[cite: 34].
 
 Rubro | Unidad | Costo unitario (USD) | Cantidad | Subtotal (USD) | Subtotal (COP)
