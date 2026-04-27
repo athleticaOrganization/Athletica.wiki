@@ -5,25 +5,113 @@
 [cite_start]Actualizar la Wiki según el "Esquema del Caso de Negocio" enfocándose en las siguientes secciones[cite: 27, 28]:
 
 # 2. Finanzas
-## 2.1. Presupuesto Pre-Operación
+## 2.1. Presupuesto Pre-Operación (mensual)
+
 [cite_start]Costo de desarrollar el producto antes de salir al mercado[cite: 34].
 
-| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
-| :--- | :--- | :--- | :--- | :--- |
-| PERSONAL | | | | |
-| EQUIPOS | | | | |
-| LICENCIAS / ACTIVOS DIGITALES | | | | |
-| TRANSPORTE | | | | |
-| REGISTRO DE PROPIEDAD INTELECTUAL | | | | |
-| PUBLICIDAD | | | | |
-| **TOTAL** | | | | |
-[cite_start]*Fuente: [cite: 33]*
+Rubro | Unidad | Costo unitario (USD) | Cantidad | Subtotal (USD) | Subtotal (COP)
+-- | -- | -- | -- | -- | --
+PERSONAL |   |   |   |   |  
+Desarrollador backend (Django) | mes/persona | $1.000 | 1 | $1.000 | $4.100.000
+Desarrollador frontend (Flutter) | mes/persona | $1.200 | 1 | $1.200 | $4.920.000
+Diseñador UX/UI | mes/persona | $900 | 1 | $900 | $3.690.000
+QA / Tester | mes/persona | $900 | 1 | $900 | $3.690.000
+EQUIPOS |   |   |   |   |  
+Computadores de desarrollo | equipo | $1.200 | 4 | $4.800 | $19.680.000
+Smartphones de prueba (Android + iOS) | dispositivo | $350 | 3 | $1.050 | $4.305.000
+LICENCIAS Y ACTIVOS DIGITALES |   |   |   |   |  
+API ejercicios — API Ninjas (Exercises) | plan/año | $480 | 1 | $480 | $1.968.000
+API alimentos — Edamam Nutrition | plan/año | $499 | 1 | $499 | $2.045.900
+Firebase (Auth + FCM + Firestore) | plan/año | $0 | 1 | $0 | $0
+Hosting backend — Railway / Render | plan/año | $240 | 1 | $240 | $984.000
+PostgreSQL gestionado (Supabase) | plan/año | $0 | 1 | $0 | $0
+Dominio web (athletica.app) | año | $20 | 1 | $20 | $82.000
+Certificado SSL (Let's Encrypt) | año | $0 | 1 | $0 | $0
+Cuenta desarrollador Google Play | registro único | $25 | 1 | $25 | $102.500
+Cuenta desarrollador Apple App Store | año | $99 | 1 | $99 | $405.900
+GitHub Teams (repositorio privado) | plan/año | $48 | 1 | $48 | $196.800
+Figma (diseño UI) | plan/año | $180 | 0 | $0 | $0
+TRANSPORTE |   |   |   |   |  
+Desplazamientos internos (reuniones, demos) | mes | $50 | 4 | $200 | $820.000
+REGISTRO DE PROPIEDAD INTELECTUAL |   |   |   |   |  
+Registro de marca 'Athletica' (SIGA Colombia) | trámite | $147 | 1 | $147 | $602.700
+PUBLICIDAD (PRE-LANZAMIENTO) |   |   |   |   |  
+Landing page + campañas Meta Ads beta | mes | $150 | 2 | $300 | $1.230.000
+Creación de contenido redes sociales | mes | $100 | 2 | $200 | $820.000
+TOTAL PRE-OPERACIÓN |   |   |   | $12.108 | $49.642.800
 
 ## 2.2. Presupuesto de Operación
 [cite_start]Costos de distribución, venta y uso una vez lanzado el producto[cite: 37].
 
 * [cite_start]**Costos Fijos:** Independientes del volumen de clientes (valor mensual)[cite: 39, 40].
 * [cite_start]**Costos Variables:** Asociados a la cantidad de productos o clientes[cite: 43, 44].
+
+### 2.2.1 Costos Fijos
+
+| Rubro                            | Unidad      | Costo unitario (USD) | Cantidad | Subtotal (USD) |  Subtotal (COP) |
+| -------------------------------- | ----------- | -------------------: | -------: | -------------: | --------------: |
+| **PERSONAL**                     |             |                      |          |                |                 |
+| Desarrollador backend (Django)   | mes/persona |               $1.000 |        1 |         $1.000 |      $4.100.000 |
+| Desarrollador frontend (Flutter) | mes/persona |               $1.200 |        1 |         $1.200 |      $4.920.000 |
+| Desarrollador UI (UX/UI)         | mes/persona |                 $900 |        1 |           $900 |      $3.690.000 |
+| QA / Tester                      | mes/persona |                 $900 |        1 |           $900 |      $3.690.000 |
+| **INFRAESTRUCTURA**              |             |                      |          |                |                 |
+| Hosting backend (Railway/Render) | mes         |                  $20 |        1 |            $20 |         $82.000 |
+| PostgreSQL (Supabase Pro)        | mes         |                  $25 |        1 |            $25 |        $102.500 |
+| Dominio web                      | mes         |                $1,67 |        1 |          $1,67 |          $6.847 |
+| Apple App Store                  | mes         |                $8,25 |        1 |          $8,25 |         $33.825 |
+| **LICENCIAS Y SERVICIOS**        |             |                      |          |                |                 |
+| API Ninjas (Exercises)           | mes         |                  $40 |        1 |            $40 |        $164.000 |
+| Edamam Nutrition API             | mes         |               $41,58 |        1 |         $41,58 |        $170.478 |
+| GitHub Teams                     | mes         |                   $4 |        1 |             $4 |         $16.400 |
+| **NOTIFICACIONES**               |             |                      |          |                |                 |
+| Firebase Cloud Messaging (FCM)   | mes         |                   $0 |        1 |             $0 |              $0 |
+| **PUBLICIDAD**                   |             |                      |          |                |                 |
+| Ads (Meta/Google)                | mes         |                 $150 |        1 |           $150 |        $615.000 |
+| Gestión redes                    | mes         |                 $100 |        1 |           $100 |        $410.000 |
+| **TOTAL**                        |             |                      |          |  **$4.390,50** | **$17.000.050** |
+
+---
+
+### 2.2.2 Costos Variables
+
+| Rubro                               | Unidad      | Costo unitario (USD) | Cantidad | Subtotal (USD) | Subtotal (COP) |
+| ----------------------------------- | ----------- | -------------------: | -------: | -------------: | -------------: |
+| Soporte al usuario                  | usuario/mes |                $0,50 |        n |        $0,50·n |       $2.050·n |
+| Almacenamiento adicional (Supabase) | GB/mes      |               $0,021 |        n |       $0,021·n |        $86,1·n |
+| Costos de transacción (pagos)       | transacción |                $0,30 |        n |        $0,30·n |       $1.230·n |
+| Escalado infraestructura backend    | usuario/mes |           $0,02–0,10 |        n |  (0,02–0,10)·n |     (82–410)·n |
+
+#### Fuentes
+#### Salarios (Personal)
+
+* Talently. (2026). *Backend developer salary in Colombia*. [https://talently.tech/en/tools/colombia/salary/developer/back-end-developer](https://talently.tech/en/tools/colombia/salary/developer/back-end-developer)
+* World Salaries. (2026). *Average software developer salary in Colombia*. [https://worldsalaries.com/average-software-developer-salary-in-colombia/](https://worldsalaries.com/average-software-developer-salary-in-colombia/)
+
+#### Infraestructura y servicios (costos fijos y variables)
+
+* Supabase. (2026). *Pricing*. [https://supabase.com/pricing](https://supabase.com/pricing)
+* Railway. (2026). *Pricing*. [https://railway.app/pricing](https://railway.app/pricing)
+
+#### Notificaciones (FCM)
+
+* Google. (2026). *Firebase Cloud Messaging*. [https://firebase.google.com/docs/cloud-messaging](https://firebase.google.com/docs/cloud-messaging)
+* Google. (2026). *Firebase pricing*. [https://firebase.google.com/pricing](https://firebase.google.com/pricing)
+
+####  APIs externas
+
+* API Ninjas. (2026). *Exercises API pricing*. [https://api-ninjas.com/pricing](https://api-ninjas.com/pricing)
+* Edamam. (2026). *Nutrition API*. [https://developer.edamam.com](https://developer.edamam.com)
+
+#### Distribución de apps y dominios
+
+* Google. (2026). *Google Play Console fees*. [https://play.google.com/console](https://play.google.com/console)
+* Apple. (2026). *Apple Developer Program*. [https://developer.apple.com/programs/](https://developer.apple.com/programs/)
+
+#### Publicidad y marketing
+
+* Meta. (2026). *Ads pricing overview*. [https://www.facebook.com/business/ads/pricing](https://www.facebook.com/business/ads/pricing)
+* Google. (2026). *Google Ads*. [https://ads.google.com](https://ads.google.com)
 
 # 3. Riesgos
 ## 3.1. Inventario de Riesgos
