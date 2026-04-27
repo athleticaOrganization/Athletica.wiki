@@ -231,9 +231,9 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |---|---|---|
 | Iniciar entrenamiento desde rutina (CA1, CA2) | Integración | Se valida la correcta comunicación entre backend, base de datos y lógica de negocio al recuperar la rutina del usuario con sus ejercicios y series asociadas. |
-| Registro de repeticiones y peso por serie (CA3, CA5) | Integración | Se comprueba que los datos ingresados por el usuario se procesen correctamente y se almacenen mediante el endpoint del backend. |
-| Validación de datos inválidos (CA5, flujo alternativo) | Integración | Se asegura que el sistema rechace valores inválidos como repeticiones negativas o pesos no numéricos, aplicando reglas del backend. |
-| Guardado completo del entrenamiento (CA6, happy path) | E2E | Se simula el flujo completo del usuario desde la selección de rutina hasta el guardado final del entrenamiento, validando la integración de todos los componentes del sistema. |
+| **Registro de repeticiones y peso por serie** (happy path backend) (CA3, CA5) | Integración | Se comprueba que los datos ingresados por el usuario se procesen correctamente y se almacenen mediante el endpoint del backend. |
+| **Validación de datos inválidos** (alternative path backend) (CA5) | Integración | Se asegura que el sistema rechace valores inválidos como repeticiones o pesos negativas, aplicando reglas del backend. |
+| Guardado completo del entrenamiento (CA6) | E2E | Se simula el flujo completo del usuario desde la selección de rutina hasta el guardado final del entrenamiento, validando la integración de todos los componentes del sistema. |
 
 ---
 
