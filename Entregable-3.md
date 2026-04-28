@@ -176,7 +176,22 @@ El resultado numérico obtenido se traduce en niveles cualitativos según los si
 [cite_start]*Fuente: [cite: 57]*
 
 ## 3.4. Estrategias de Mitigación
-[cite_start]Plantear al menos una estrategia de mitigación o contención por cada riesgo identificado[cite: 58, 59].
+| Categoría   | ID  | Riesgo                          | Descripción                                                                 | Impacto Potencial                                      |
+|------------|-----|---------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------|
+| Seguridad  | R1  | Brecha de Ciberseguridad        | Acceso no autorizado a datos biométricos y personales.                      Cifrar todos los datos sensibles en tránsito (HTTPS/TLS) y en reposo (AES-256). Implementar autenticación con JWT de expiración corta + refresh tokens, hasheo de contraseñas con bcrypt o argon2, y rate limiting en los endpoints. Aplicar el principio de mínimo privilegio en la base de datos y realizar revisiones de seguridad (análisis estático, escaneo de dependencias) antes de cada release.                  |
+| Técnico    | R2  | Falla de Infraestructura        | Caída del hosting o base de datos.                                          | App inoperativa; pérdida de sesiones activas.           |
+| Legal      | R3  | Incumplimiento Normativo        | No cumplir con Ley de Protección de Datos (GDPR/Habeas Data).               | Multas legales y cierre de la plataforma.               |
+| Operativo  | R4  | Recomendaciones de IA Erróneas  | IA sugiere cargas peligrosas para el usuario.                               | Lesiones físicas; demandas por negligencia.             |
+| Negocio    | R5  | Baja Adopción de Entrenadores   | Los entrenadores prefieren seguir con Excel/WhatsApp.                       | Crecimiento estancado; falla del modelo de red.         |
+| Financiero | R6  | Costos Excedidos de APIs        | El uso de OpenAI/Firebase supera el presupuesto del MVP.                    | Insostenibilidad económica del proyecto.                |
+| Usabilidad | R7  | Abandono en Onboarding          | El registro es muy largo y el usuario se rinde.                             | Baja tasa de conversión de descargas a usuarios activos.|
+| Humano     | R8  | Rotación del Equipo             | Salida de un desarrollador clave del proyecto.                              | Retrasos críticos en entregas de Sprints.               |
+| Técnico    | R9  | Fragmentación de Android        | Fallos visuales en dispositivos de gama baja o pantallas pequeñas.          | Mala percepción de calidad en gran parte del mercado.   |
+| Datos      | R10 | Inconsistencia de Sincronización| Datos no guardados por pérdida de internet en el gimnasio.                  | Pérdida de confianza del usuario en su progreso.        |
+| Competencia| R11 | Reacción de Competidores        | Apps líderes lanzan funciones similares gratis.                             | Reducción de la propuesta de valor diferenciada.        |
+| Técnico    | R12 | Obsolescencia de Librerías      | Dependencias de Flutter/Dart dejan de recibir soporte.                      | Vulnerabilidades de seguridad y fallos futuros.         |
+| Datos      | R13 | Pérdida de Integridad BD        | Corrupción de registros por fallos de lógica.                               | Reportes de progreso incorrectos o vacíos.              |
+| Operativo  | R14 | Falsas Métricas de Progreso     | El usuario ingresa datos falsos que afectan estadísticas.                   | Desmotivación por falta de resultados reales.           |
 
 ---
 
