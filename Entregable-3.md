@@ -206,10 +206,93 @@ La matriz RACI define el nivel de involucramiento de cada rol en las actividades
 ---
 
 ## 4. Protocolo de Pruebas de Usabilidad
-[cite_start]**Nota:** En este Sprint solo se planean; la ejecución será en el Sprint 3[cite: 63].
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px Arial; color: #1a1a1a; min-height: 12.0px"><br></p>
 
-* [cite_start]**Tareas:** Deben ser comprensibles y representar objetivos reales del usuario[cite: 64].
-* [cite_start]**Hipótesis y Preguntas:** Alineadas con las tareas y con criterios de evaluación medibles (tiempo, éxito, errores, satisfacción)[cite: 64].
+| # | Tarea                  | Justificación de comprensibilidad                                                                 | Comprensible                                      | Objetivo real                                                                 |
+|---|------------------------|---------------------------------------------------------------------------------------------------|--------------------------------------------------|-------------------------------------------------------------------------------|
+| 1 | Crear un perfil        | Lenguaje cotidiano (“crea tu perfil”). No menciona pantallas, campos ni botones. Cualquier usuario nuevo entiende la meta. | Sí: vocabulario universal, sin jerga técnica.     | Sí: el onboarding es el primer paso crítico del ciclo de uso.                |
+| 2 | Registrar sesión       | Usa terminología deportiva familiar (series, reps, cargas) sin referir flujos de la UI. El contexto del escenario es 100% real. | Sí: cualquier deportista entiende el enunciado.   | Sí: registrar la sesión es la acción más frecuente del usuario.              |
+| 3 | Crear una rutina       | El escenario provee días y tipo de rutina sin decir “haz clic en crear”. El participante debe descubrir cómo hacerlo. | Sí: objetivo claro sin pistas de navegación.      | Sí: crear rutinas propias es funcionalidad central de Athletica.             |
+| 4 | Iniciar un entrenamiento | El verbo “comiénzala” orienta sin guiar el flujo. El participante sabe qué quiere hacer pero debe encontrar el camino. | Sí: lenguaje directo y comprensible.              | Sí: iniciar una sesión guiada es el caso de uso principal.                   |
+| 5 | Registrar comidas      | El escenario provee datos concretos (alimentos y cantidades) sin guiar la navegación dentro del módulo. | Sí: contexto diario y natural.                    | Sí: el seguimiento nutricional es funcionalidad central de Athletica.        |
+| 6 | Gestionar grupos       | Usa terminología del rol (deportistas, rutina) sin revelar el nombre del panel ni cómo acceder. | Sí: redactado desde la perspectiva del entrenador.| Sí: gestión grupal es el diferenciador clave del segmento Entrenador.        |
+| 7 | Ver rachas             | La tarea pide “revisar la constancia” sin mencionar gráficas, secciones ni menús. Obliga a explorar. | Sí: “rachas” es un término cotidiano comprensible.| Sí: visualizar el progreso motiva la retención y el uso continuo.            |
+
+## Tarea 1 — Crear un perfil
+**Hipótesis**  
+Creemos que el flujo de creación de perfil es lo suficientemente guiado (nombre, foto, objetivo, nivel) para que el usuario lo complete en menos de 5 minutos sin asistencia, porque diseñamos cada paso del onboarding con una sola decisión por pantalla.
+
+**Supuesto de diseño**  
+Se asume que el usuario está dispuesto a completar el perfil inicial antes de explorar la app, y que los campos solicitados le resultan familiares y no invasivos.
+
+**Pregunta de investigación**  
+¿El flujo de creación de perfil es intuitivo y se completa sin fricciones ni abandono en el primer uso?
+
+
+## Tarea 2 — Registrar una sesión de entrenamiento
+**Hipótesis**  
+Creemos que el flujo de registro por pasos (ejercicio → series → carga) permite completar el registro en menos de 8 minutos sin asistencia, porque cada pantalla tiene una sola acción principal y los campos más usados están visibles sin desplazarse.
+
+**Supuesto de diseño**  
+Se asume que los usuarios reconocen los términos 'serie', 'repetición' y 'carga' sin necesidad de definición previa en la interfaz.
+
+**Pregunta de investigación**  
+¿El flujo de registro de sesión es suficientemente intuitivo para completarse sin instrucciones adicionales del moderador?
+
+
+## Tarea 3 — Crear una rutina
+**Hipótesis**  
+Creemos que la creación de rutinas se completa en menos de 7 minutos porque el flujo permite agregar ejercicios por búsqueda rápida y asignar días desde una vista de calendario simplificada.
+
+**Supuesto de diseño**  
+Se asume que el usuario distingue entre 'rutina' (plan reutilizable) y 'sesión' (registro de lo ya hecho), aunque ambos conceptos coexisten en la app.
+
+**Pregunta de investigación**  
+¿El proceso de creación de una rutina es claro y se completa sin confusión respecto a la diferencia con el registro de sesión?
+
+
+## Tarea 4 — Iniciar un entrenamiento
+**Hipótesis**  
+Creemos que los usuarios podrán iniciar un entrenamiento desde una rutina guardada en menos de 4 minutos, porque el acceso a 'mis rutinas' está en la pantalla principal y el botón de inicio es el elemento visual dominante.
+
+**Supuesto de diseño**  
+Se asume que el usuario ya creó o guardó al menos una rutina previamente (esta tarea es continuación natural de la Tarea 3).
+
+**Pregunta de investigación**  
+¿El punto de entrada para iniciar un entrenamiento es fácilmente descubrible desde la pantalla principal sin búsqueda?
+
+
+## Tarea 5 — Registrar las comidas del día
+**Hipótesis**  
+Creemos que la búsqueda de alimentos es el principal punto de fricción en el módulo de nutrición, porque la base de datos requiere nombres exactos y el prototipo actual no cuenta con autocompletado robusto ni sugerencias recientes.
+
+**Supuesto de diseño**  
+Se asume que los usuarios conocen los nombres comunes de los alimentos pero pueden tener dificultad con denominaciones genéricas o variantes de la base de datos.
+
+**Pregunta de investigación**  
+¿En qué paso del registro de comidas se genera mayor confusión, abandono o error por parte del usuario?
+
+
+## Tarea 6 — Gestionar grupos de entrenamiento
+**Hipótesis**  
+Creemos que los entrenadores necesitarán más de 2 pasos para navegar entre deportistas en el panel grupal, generando fricción, porque el diseño actual no cuenta con un selector rápido y obliga a regresar al listado principal en cada cambio.
+
+**Supuesto de diseño**  
+Se asume que los entrenadores priorizan acceder rápidamente a la ficha individual de cada deportista sobre ver una vista comparativa del grupo completo.
+
+**Pregunta de investigación**  
+¿El panel grupal permite a los entrenadores revisar métricas y editar rutinas de forma eficiente y sin frustración?
+
+
+## Tarea 7 — Visualizar las rachas de entrenamiento
+**Hipótesis**  
+Creemos que los usuarios comprenden la visualización de rachas a primera vista porque usamos convenciones visuales reconocibles (calendario coloreado, racha en días), sin embargo esperamos que la interpretación del cálculo de la racha genere dudas en al menos el 40% de los participantes.
+
+**Supuesto de diseño**  
+Se asume que el concepto de 'racha' (días consecutivos entrenados) es familiar para el usuario, similar a como funciona en otras apps de hábitos.
+
+**Pregunta de investigación**  
+¿Los usuarios interpretan correctamente qué representa su racha y cómo se calcula, sin necesidad de explicación adicional?
 
 ---
 
@@ -222,7 +305,7 @@ Estrategia para garantizar calidad y funcionamiento
 * **CI/CD:** Ejecución automática en cada Pull Request; evitar merge si fallan.
 
 
-l proyecto implementa una estrategia de pruebas automáticas enfocada principalmente en pruebas de integración y pruebas de flujo completo (E2E de backend), con el objetivo de validar el correcto funcionamiento de los endpoints, la lógica de negocio y la persistencia de datos en base de datos.
+El proyecto implementa una estrategia de pruebas automáticas enfocada principalmente en pruebas de integración y pruebas de flujo completo (E2E de backend), con el objetivo de validar el correcto funcionamiento de los endpoints, la lógica de negocio y la persistencia de datos en base de datos.
 
 Las pruebas automáticas complementan las pruebas manuales, permitiendo validar aspectos funcionales críticos del sistema, mientras que las pruebas manuales se enfocan en usabilidad y experiencia de usuario.
 
