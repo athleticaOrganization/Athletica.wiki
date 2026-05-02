@@ -159,6 +159,12 @@ El enfoque principal de esta semana fue la documentación técnica, actualizando
 
 Semana dedicada al desarrollo técnico, aplicación de sugerencias del sprint anterior y la implementación del perfil entrenador.
 
+## **Week 14**
+> 🗓 **Date: 28/03/2026**
+
+Esta semana se centró en la integración de Sonarqube para analizar la deuda técnica, la finalización de la documentación estratégica y la preparación de la presentación del proyecto Athletica.
+
+
 
 
 
