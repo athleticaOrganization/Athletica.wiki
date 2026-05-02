@@ -367,6 +367,53 @@ Cada funcionalidad está cubierta por al menos dos tipos de pruebas:
 - ✔ **Happy Path**: flujo normal donde el sistema funciona correctamente.
 - ❌ **Flujo Alternativo**: validación de errores o datos inválidos.
 
+
+### Deuda técnica
+
+
+
+<img  alt="image" src="https://github.com/user-attachments/assets/0f96b600-0204-4243-a187-efdcd503bf23" />
+<img  alt="image" src="https://github.com/user-attachments/assets/43a72ba6-d78f-4b48-8750-6e43fce92c17" />
+<img  alt="image" src="https://github.com/user-attachments/assets/c241337e-6b2f-4a45-ad28-0f2b57ba5878" />
+<img  alt="image" src="https://github.com/user-attachments/assets/72b2a102-8618-42a9-bf6b-6bf234edc701" />
+
+
+
+
+El estado actual del proyecto Athletica presenta un balance positivo en términos de arquitectura y estabilidad, aunque identifica áreas críticas de intervención para asegurar la escalabilidad y seguridad del sistema.
+
+* Mantenibilidad y Calidad de Código
+El proyecto mantiene una calificación de Mantenibilidad A, lo que indica una base de código sólida. Sin embargo, se reportan 4,691 issues técnicos acumulados.
+
+Deuda Identificada: Existe una alta densidad de "Code Smells" (pequeñas inconsistencias de formato y estilo).
+
+Mitigación: Se ha observado una reducción del 0.4% en el último mes, evidenciando un esfuerzo de refactorización activa mediante el uso de herramientas de linting como Ruff.
+
+* Fiabilidad (Reliability)
+La fiabilidad del sistema es alta, con una calificación de A.
+
+Estado: Solo se identifica 1 issue abierto de severidad media. Esto sugiere que el riesgo de fallos inesperados en la lógica de producción es mínimo.
+
+* Seguridad y Riesgos (Security Hotspots)
+Este es el punto con mayor deuda técnica acumulada, presentando una calificación de E en la revisión de seguridad.
+
+Puntos Críticos: Se han detectado 8 Security Hotspots pendientes de revisión manual (100% "To Review").
+
+Observación: Aunque la calificación de seguridad general es A (cero vulnerabilidades críticas de ejecución), la calificación de revisión E indica que el equipo debe validar manualmente el manejo de credenciales y permisos para evitar riesgos potenciales.
+
+* Pruebas y Cobertura (Testing)
+La cobertura de código actual es del 78.4%.
+
+Progreso: Se destaca un incremento exponencial de la cobertura del 166.7% en los últimos 30 días, acercándose al estándar de oro de la industria (80%).
+
+Deuda Residual: Un 21.6% del código (aproximadamente 1.3k líneas) carece de pruebas automatizadas, lo que representa la deuda técnica principal en el área de aseguramiento de calidad (QA).
+
+* Duplicación
+La duplicación de código se mantiene en un nivel  bajo del 1.1%.
+
+Interpretación: Esto demuestra una aplicación de los principios DRY (Don't Repeat Yourself) y una arquitectura modular bien definida, lo que reduce significativamente el costo de mantenimiento futuro.
+
+
 Esto garantiza que el sistema no solo funcione en condiciones ideales, sino que también maneje adecuadamente casos de error.
 
 
