@@ -2,14 +2,14 @@
 
 
 # 1. Segunda Versión del Caso de Negocio
-[cite_start]Actualizar la Wiki según el "Esquema del Caso de Negocio" enfocándose en las siguientes secciones[cite: 27, 28]:
+Actualizar la Wiki según el "Esquema del Caso de Negocio" enfocándose en las siguientes secciones
 
 # 2. Finanzas
 ## 2.1. Presupuesto Pre-Operación (mensual)
 
 *TRM referencia: 1 USD = $4.100 COP (abril 2026).*
 
-[cite_start]Costo de desarrollar el producto antes de salir al mercado[cite: 34].
+Costo de desarrollar el producto antes de salir al mercado
 
 Rubro | Unidad | Costo unitario (USD) | Cantidad | Subtotal (USD) | Subtotal (COP)
 -- | -- | -- | -- | -- | --
@@ -43,10 +43,10 @@ Creación de contenido redes sociales | mes | $100 | 2 | $200 | $820.000
 TOTAL PRE-OPERACIÓN |   |   |   | $12.108 | $49.642.800
 
 ## 2.2. Presupuesto de Operación
-[cite_start]Costos de distribución, venta y uso una vez lanzado el producto[cite: 37].
+Costos de distribución, venta y uso una vez lanzado el producto
 
-* [cite_start]**Costos Fijos:** Independientes del volumen de clientes (valor mensual)[cite: 39, 40].
-* [cite_start]**Costos Variables:** Asociados a la cantidad de productos o clientes[cite: 43, 44].
+* **Costos Fijos:** Independientes del volumen de clientes (valor mensual)
+* **Costos Variables:** Asociados a la cantidad de productos o clientes
 
 ### 2.2.1 Costos Fijos
 
@@ -418,10 +418,11 @@ Esto garantiza que el sistema no solo funcione en condiciones ideales, sino que 
 
 
 ## 6. Desarrollo de Código (MVP V2)
-* [cite_start]**Entregable:** Repositorio con el desarrollo funcional mínimo planeado para este ciclo[cite: 79].
-* [cite_start]**Criterios:** Cumplimiento de historias de usuario y uso adecuado de Git[cite: 80].
+[Rama Principal](https://github.com/athleticaOrganization/Athletica)
+[Backlog](https://github.com/orgs/athleticaOrganization/projects/5)
 
 ---
 
 ## 7. Ceremonias y Evidencias
-[cite_start]Es obligatorio mantener un repositorio con evidencias de las ceremonias del equipo (actas, fotos, grabaciones), ya que tienen peso en la rúbrica[cite: 4, 5, 19].
+Es obligatorio mantener un repositorio con evidencias de las ceremonias del equipo (actas, fotos, grabaciones), ya que tienen peso en la rúbrica
+[Weeklies](https://github.com/athleticaOrganization/Athletica/wiki/Weeklies)
