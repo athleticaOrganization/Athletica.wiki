@@ -311,7 +311,7 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 
 ---
 
-### 📋 Funcionalidad: Registro de ejercicios
+### 📋 Funcionalidad: Registro de ejercicios - HU 7
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -323,7 +323,7 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Eliminar ejercicio de una rutina (CP2, CA2)** | Integración | Se valida que al eliminar un ejercicio mediante el endpoint correspondiente, este se elimine correctamente de la base de datos y deje de estar asociado a la rutina. |
 
 
-### 📋 Funcionalidad: Asignación de Rutinas por Entrenador
+### 📋 Funcionalidad: Asignación de Rutinas por Entrenador - HU 6
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -334,7 +334,7 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Consulta de rutina activa de un atleta (CA: visualización)** | Integración | Se prueba el endpoint `/api/routines/athlete/{id}/active/` para verificar que el sistema retorne correctamente la rutina asignada a un atleta. |
 | **Asignación sin rutinas creadas (flujo alternativo)** | Integración | Se valida que cuando un entrenador no tiene rutinas disponibles, el sistema responda correctamente (por ejemplo, con error 400 o 404), evitando la asignación y garantizando que el backend maneje adecuadamente el estado vacío antes de realizar la operación. |
 
-### Funcionalidad: Crear rutina
+### Funcionalidad: Crear rutina - HU 5
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |---|---|---|
@@ -349,7 +349,7 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | Asignar rutina a usuario con rol inválido (no athlete) | Integración | Se comprueba que las reglas de negocio sobre roles de usuario se apliquen correctamente al momento de asignar rutinas. |
 
 
-### 📋 Funcionalidad: Registrar entrenamientos
+### 📋 Funcionalidad: Registrar entrenamientos - HU 56
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |---|---|---|
@@ -357,6 +357,62 @@ Las pruebas automáticas complementan las pruebas manuales, permitiendo validar 
 | **Registro de repeticiones y peso por serie** (happy path backend) (CA3, CA5) | Integración | Se comprueba que los datos ingresados por el usuario se procesen correctamente y se almacenen mediante el endpoint del backend. |
 | **Validación de datos inválidos** (alternative path backend) (CA5) | Integración | Se asegura que el sistema rechace valores inválidos como repeticiones o pesos negativas, aplicando reglas del backend. |
 | Guardado completo del entrenamiento (CA6) | E2E | Se simula el flujo completo del usuario desde la selección de rutina hasta el guardado final del entrenamiento, validando la integración de todos los componentes del sistema. |
+
+
+### 📋 Funcionalidad: Consulta de Historial de Entrenamientos - HU 23
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Filtrado por rango de fechas (CP1)** | Integración | Se valida que el endpoint `/api/sessions/history/` retorne únicamente las sesiones dentro del rango `start_date` y `end_date` especificado. |
+| **Privacidad de datos (CP2)** | Integración | Se verifica que un atleta no pueda acceder al historial de otros usuarios, garantizando la seguridad y aislamiento de la información. |
+| **Orden cronológico descendente** | Integración | Se comprueba que los resultados se entreguen de la sesión más reciente a la más antigua para facilitar la visualización al usuario. |
+| **Paginación de resultados** | Integración | Se valida que el sistema maneje correctamente grandes volúmenes de datos mediante parámetros de página y tamaño, optimizando el rendimiento. |
+| **Manejo de parámetros inválidos** | Integración | Se asegura que el backend responda con error 400 si las fechas tienen un formato incorrecto o si faltan parámetros obligatorios. |
+
+### 📋 Funcionalidad: Creación y Gestión de Grupos de Entrenamiento - HU 40
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Crear grupo con nombre (Happy Path)** | Integración | Se valida que un entrenador pueda crear un grupo exitosamente y que este quede asociado a su perfil en la base de datos. |
+| **Añadir miembros al grupo (CA2)** | Integración | Se comprueba que el endpoint permita vincular múltiples atletas a un grupo existente mediante sus IDs. |
+| **Restricción de rol (Atleta no crea grupos)** | Integración | Se verifica que si un usuario con rol de atleta intenta crear un grupo, el sistema responda con 403 Forbidden. |
+| **Listar grupos propios del coach (CA5)** | Integración | Se asegura que un entrenador solo vea los grupos que él mismo ha creado y no los de otros entrenadores. |
+| **Editar información del grupo** | Integración | Se valida que el entrenador pueda modificar el nombre o los miembros del grupo, persistiendo los cambios correctamente. |
+
+### 📋 Funcionalidad: Inicio de Sesión (Autenticación) - HU 2 Y 3
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Login con credenciales válidas** | Integración | Se valida que al enviar usuario y contraseña correctos, el sistema retorne los tokens JWT (Access y Refresh) y la información básica del usuario. |
+| **Login con credenciales inválidas** | Integración | Se comprueba que el sistema rechace el acceso con error 401 si la contraseña o el usuario son incorrectos. |
+| **Refresco de Token** | Integración | Se verifica que el endpoint de refresh funcione correctamente, permitiendo obtener un nuevo access token sin necesidad de loguearse de nuevo. |
+| **Acceso a rutas protegidas** | Integración | Se asegura que el middleware de autenticación bloquee peticiones sin un token válido o expirado. |
+
+### 📋 Funcionalidad: Gestión de Perfil - HU 19
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Visualización de datos de perfil** | Integración | Se valida que el sistema retorne correctamente la información del atleta (edad, peso, altura, meta) desde el endpoint de configuración. |
+| **Actualización de peso con log automático** | Integración | Se comprueba que al actualizar el peso en el perfil, se cree automáticamente una entrada en el historial de pesos (`WeightLog`). |
+| **Cambio de meta de entrenamiento** | Integración | Se verifica que al cambiar la meta (ej. ganar músculo), la meta anterior se marque como inactiva y la nueva se guarde correctamente. |
+| **Validación de tipos de datos** | Unitarias | Se asegura que el sistema rechace valores no numéricos en campos como edad o altura mediante validaciones en el serializer. |
+
+### 📋 Funcionalidad: Registro y Asignación de Alimentación - HU 12 Y 13
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Registrar comida diaria (CP1, CP2)** | Integración | Se valida que el atleta pueda guardar qué comió, las calorías y los macronutrientes, asociándolo a una fecha específica. |
+| **Creación de plan nutricional (Coach)** | Integración | Se comprueba que un entrenador pueda diseñar un plan (calorías objetivo, macros) para sus atletas. |
+| **Asignar plan a múltiples atletas** | Integración | Se verifica que un plan nutricional pueda ser vinculado a una lista de atletas y que estos puedan visualizarlo. |
+| **Filtrado de comidas por fecha** | Integración | Se asegura que el atleta pueda consultar lo que comió en un día específico para llevar su control nutricional. |
+
+### 📋 Funcionalidad: Visualización de Racha de Entrenamiento (Streak) - HU 30
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| **Cálculo de días consecutivos** | Unitarias/Lógica | Se valida que el algoritmo de racha cuente correctamente los días seguidos con sesiones de entrenamiento registradas. |
+| **Recuperación de sesiones para calendario** | Integración | Se comprueba que el endpoint devuelva todas las sesiones de un mes específico para marcar los días activos en la interfaz. |
+| **Reinicio de racha** | Unitarias | Se asegura que si hay un vacío de días sin entrenar, la racha se reinicie a cero según las reglas de negocio. |
 
 ---
 
