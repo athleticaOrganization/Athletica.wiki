@@ -173,7 +173,7 @@ Los formularios del entrenador requieren más contextualización y explicación 
 # 3. Manual de Usuario
 📘 Manual de Usuario – Athletica
 
-Diseñamos esta guía rápida para que conozcas a fondo el funcionamiento de la aplicación. Aquí encontrarás el paso a paso detallado para navegar por la interfaz, gestionar entrenamientos y aprovechar al máximo cada sección de la plataforma.
+Diseñamos esta guía para que conozcas a fondo el funcionamiento de la aplicación. Aquí encontrarás el paso a paso detallado para navegar por la interfaz, gestionar entrenamientos y aprovechar al máximo cada sección de la plataforma.
 
 [https://drive.google.com/file/d/1U8v6QFIdGtbo_RlaUXf-2BT0kJY_HIgV/view?usp=sharing](https://drive.google.com/file/d/1U8v6QFIdGtbo_RlaUXf-2BT0kJY_HIgV/view?usp=sharing)
 
