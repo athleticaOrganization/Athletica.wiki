@@ -13,7 +13,7 @@ Sí, el análisis demuestra viabilidad de forma sólida, especificamente:
 La arquitectura está basada en Flutter/Dart para el frontend, Django REST Framework para el backend y PostgreSQL para la persistencia, sobre un diseño cliente-servidor de tres capas bien definido. La viabilidad técnica se sostiene además en evidencia de entrega funcional real:
 
 - El pipeline de CI/CD con GitHub Actions ejecuta dos jobs en paralelo —backend quality con Python 3.12 y frontend quality con Flutter stable— activándose automáticamente ante push o Pull Request a `main` y `dev`.
-- Se implementaron herramientas de seguridad y calidad: Ruff y Bandit para el backend (linting, formateo y análisis estático de seguridad), Safety para análisis de vulnerabilidades en dependencias, y Dart Analyzer con `flutter_lints` para el frontend.
+- Se implementaron herramientas de seguridad y calidad: Ruff y Bandit para el backend (linting, formateo y análisis estático de seguridad), Safety para análisis de vulnerabilidades en dependencias, y Dart Analyzer para el frontend.
 - Las pruebas automáticas de integración y E2E de backend cubren funcionalidades como registro de ejercicios y asignación de rutinas por entrenador, con al menos un happy path y un flujo alternativo por funcionalidad.
 
 **Viabilidad operativa:**
