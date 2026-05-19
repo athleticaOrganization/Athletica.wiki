@@ -1,5 +1,12 @@
 # 1. Tercera versión (final) del Caso de Negocio
 
+
+| **Categoría**              | **Detalle** |
+|--------------------------|-------------|
+| **Viabilidad técnica** | La arquitectura basada en Flutter/Dart, Django REST Framework y PostgreSQL demuestra una base técnica sólida y escalable. Además, la implementación de CI/CD con GitHub Actions, herramientas de calidad y seguridad (Ruff, Bandit, Safety, Dart Analyzer) y pruebas automatizadas de integración y E2E evidencian buenas prácticas de desarrollo y una entrega funcional verificable. |
+| **Viabilidad operativa** | El crecimiento proyectado del mercado fitness tanto en España como en Latinoamérica demuestra una oportunidad real de negocio. Además, la estrategia enfocada en entrenadores personales como multiplicadores de usuarios, junto con el análisis estructurado de riesgos y las pruebas de usabilidad realizadas, evidencian un proyecto con visión operativa, capacidad de mejora continua y potencial de escalabilidad. |
+
+
 # 2. Resultados Pruebas de Usabilidad
 
 Se aplicaron las 6 tareas definidas en el Protocolo del Sprint 2 , con los escenarios en lenguaje natural y sin revelar nombres de botones ni flujos. Las sesiones se realizaron con participantes del público objetivo definido: atletas y Entrenadores.
