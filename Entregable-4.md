@@ -1,10 +1,33 @@
 # 1. Tercera versión (final) del Caso de Negocio
 
 
-| **Categoría**              | **Detalle** |
-|--------------------------|-------------|
-| **Viabilidad técnica** | La arquitectura basada en Flutter/Dart, Django REST Framework y PostgreSQL demuestra una base técnica sólida y escalable. Además, la implementación de CI/CD con GitHub Actions, herramientas de calidad y seguridad (Ruff, Bandit, Safety, Dart Analyzer) y pruebas automatizadas de integración y E2E evidencian buenas prácticas de desarrollo y una entrega funcional verificable. |
-| **Viabilidad operativa** | El crecimiento proyectado del mercado fitness tanto en España como en Latinoamérica demuestra una oportunidad real de negocio. Además, la estrategia enfocada en entrenadores personales como multiplicadores de usuarios, junto con el análisis estructurado de riesgos y las pruebas de usabilidad realizadas, evidencian un proyecto con visión operativa, capacidad de mejora continua y potencial de escalabilidad. |
+## Sección 6. Viabilidad del Proyecto
+
+### Análisis
+**¿El análisis demuestra si el proyecto es viable técnica y operativamente según la información presentada?**
+
+Sí, el análisis demuestra viabilidad de forma sólida, aunque con algunos elementos que aún están en desarrollo (el Entregable 4 fue editado el 18 de mayo de 2026).
+
+**Viabilidad técnica:**
+
+La arquitectura está basada en Flutter/Dart para el frontend, Django REST Framework para el backend y PostgreSQL para la persistencia, sobre un diseño cliente-servidor de tres capas bien definido. La viabilidad técnica se sostiene además en evidencia de entrega funcional real:
+
+- El pipeline de CI/CD con GitHub Actions ejecuta dos jobs en paralelo —backend quality con Python 3.12 y frontend quality con Flutter stable— activándose automáticamente ante push o Pull Request a `main` y `dev`.
+- Se implementaron herramientas de seguridad y calidad: Ruff y Bandit para el backend (linting, formateo y análisis estático de seguridad), Safety para análisis de vulnerabilidades en dependencias, y Dart Analyzer con `flutter_lints` para el frontend.
+- Las pruebas automáticas de integración y E2E de backend cubren funcionalidades como registro de ejercicios y asignación de rutinas por entrenador, con al menos un happy path y un flujo alternativo por funcionalidad.
+
+**Viabilidad operativa:**
+
+El mercado de apps de fitness en España —mercado principal de Athletica— fue valorado en USD 224.1 millones en 2024, con proyección a USD 761.4 millones para 2033 (CAGR 14.4%). El mercado latinoamericano, mercado secundario, se proyecta desde USD 0.67 mil millones a USD 6.13 mil millones para 2033 (CAGR 27.88%). Hay mercado real y creciente.
+
+La estrategia operativa tiene además un mecanismo de apalancamiento claro: adquirir un entrenador personal equivale a adquirir entre 5 y 20 usuarios adicionales simultáneamente, convirtiendo al entrenador en el segmento de mayor palanca de crecimiento.
+
+El análisis de riesgos identificó 14 riesgos categorizados (seguridad, técnico, legal, operativo, negocio, financiero, usabilidad, humano, datos, competencia), cada uno evaluado por probabilidad e impacto (R = P × I), con clasificación en niveles de mínimo a extremo. Esto evidencia un análisis operativo consciente.
+
+Las pruebas de usabilidad del Entregable 4 aportan además evidencia empírica: tareas como crear un perfil, crear una rutina y visualizar rachas fueron completadas sin fricción, mientras que módulos de nutrición y gestión de grupos del coach presentaron problemas estructurales ya identificados y priorizados en historias de usuario para el siguiente sprint. Esto muestra un ciclo de mejora continua activo.
+
+---
+
 
 
 # 2. Resultados Pruebas de Usabilidad
