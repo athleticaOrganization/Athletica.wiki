@@ -6,7 +6,7 @@
 ### Análisis
 **¿El análisis demuestra si el proyecto es viable técnica y operativamente según la información presentada?**
 
-Sí, el análisis demuestra viabilidad de forma sólida, aunque con algunos elementos que aún están en desarrollo (el Entregable 4 fue editado el 18 de mayo de 2026).
+Sí, el análisis demuestra viabilidad de forma sólida, especificamente:
 
 **Viabilidad técnica:**
 
