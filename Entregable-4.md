@@ -32,7 +32,7 @@ Las pruebas de usabilidad del Entregable 4 aportan además evidencia empírica: 
 
 # 2. Resultados Pruebas de Usabilidad
 
-Se aplicaron las 6 tareas definidas en el Protocolo del Sprint 2 , con los escenarios en lenguaje natural y sin revelar nombres de botones ni flujos. Las sesiones se realizaron con participantes del público objetivo definido: atletas y Entrenadores.
+Se aplicaron las 6 tareas principales definidas en el Protocolo del Sprint 2 , con los escenarios en lenguaje natural y sin revelar nombres de botones ni flujos. Las sesiones se realizaron con participantes del público objetivo definido: atletas y Entrenadores.
 
 Al finalizar las tareas se aplicó la entrevista de cierre , recopilando observaciones sobre dificultades encontradas, confusiones con la interfaz y sugerencias de los participantes.
 
@@ -64,7 +64,7 @@ Hipótesis: La creación de rutinas se completa en menos de 7 minutos gracias a 
 
 Resultado: Parcialmente completada. El flujo inicial fue correcto, pero el botón para añadir ejercicios a la rutina no fue encontrado por algunos participantes, lo que interrumpió la tarea. Sin embargo, quienes lograron identificar la acción percibieron el flujo como intuitivo y fácil de completar.
 
-## Tarea 5 — Registrar las comidas del día (Tiempo promedio: 1:10 min)
+## Tarea 4 — Registrar las comidas del día (Tiempo promedio: 1:10 min)
 
 El campo solo muestra “nombre del alimento”. El participante no encontró cómo agregar más de un alimento en la misma entrada.
 
@@ -78,7 +78,7 @@ Hipótesis: La búsqueda de alimentos es el principal punto de fricción porque 
 
 Resultado: Parcialmente confirmada, pero incompleta. La fricción real fue más profunda: el formulario no permite múltiples alimentos, los campos de porción y calorías no son visibles y los principiantes no tienen el conocimiento. El problema no es solo la búsqueda, sino la arquitectura completa del módulo. Además, los participantes esperan funcionalidades más automatizadas como sugerencias o bibliotecas de alimentos.
 
-## Tarea 6 — Gestionar grupos de entrenamiento (Tiempo promedio: 5 min)
+## Tarea 5 — Gestionar grupos de entrenamiento (Tiempo promedio: 5 min)
 
 La sección de búsqueda de atletas o grupos solo muestra rutinas creadas por usuarios, no atletas ni grupos. El coach esperaba un directorio de personas, no de contenido.
 
@@ -96,7 +96,7 @@ Hipótesis: Los entrenadores necesitarán más de 2 pasos para navegar entre dep
 
 Resultado: Confirmada. El problema fue más grave de lo anticipado: el coach no pudo crear un grupo, la búsqueda mostraba contenido incorrecto (rutinas en vez de atletas) y las repeticiones individuales no eran visibles. La hipótesis se acercó a los problemas estructurales del módulo.
 
-## Tarea 7 — Visualizar las rachas de entrenamiento (Tiempo promedio: 30 s)
+## Tarea 6 — Visualizar las rachas de entrenamiento (Tiempo promedio: -30 s)
 
 La tarea fue ejecutada correctamente por los participantes sin fricción, errores críticos ni necesidad de intervención del moderador.
 
@@ -122,7 +122,7 @@ Resultado: Parcialmente confirmada. Aunque el flujo es intuitivo y fácil de enc
 
 Los participantes encontraron fácilmente la opción de editar perfil y no presentaron dificultades al modificar la información.
 
-Sin embargo, mencionaron que el formulario debería mostrar más claramente toda la información base previamente ingresada para facilitar la edición. También se sugirió ampliar la cantidad de datos visibles dentro del perfil, especialmente para cuentas de entrenador, incluyendo información adicional como el género y otros datos personales relevantes.
+Sin embargo, mencionaron que el formulario debería mostrar más claramente toda la información base previamente ingresada para facilitar la edición. También se sugirió ampliar la cantidad de datos visibles dentro del perfil, especialmente para cuentas de entrenador, incluyendo información adicional como el género y otros datos personales relevantes para los atletas.
 
 Hipótesis: Los usuarios podrán modificar la información de su perfil sin asistencia gracias a la accesibilidad del módulo de configuración.
 
@@ -158,6 +158,7 @@ Los usuarios valoraron positivamente los flujos de onboarding, edición de perfi
 Aunque la visualización de rachas fue entendida correctamente, los participantes consideran que algunos elementos estadísticos podrían simplificarse o agruparse mejor visualmente.
 
 Los formularios del entrenador requieren más contextualización y explicación sobre los datos esperados, especialmente en módulos relacionados con nutrición y configuración de planes.
+
 ## Historias de usuario para Sprint 4
 
 |HU | Historia de usuario | Descripción del rediseño | Tarea afectada | Complejidad
