@@ -4,13 +4,6 @@
 # 1. Segunda Versión del Caso de Negocio
 Actualizar la Wiki según el "Esquema del Caso de Negocio" enfocándose en las siguientes secciones
 
-| Sección 6. Viabilidad del proyecto |
-|---|---|
-| **Viabilidad técnica** | La arquitectura basada en Flutter/Dart, Django REST Framework y PostgreSQL demuestra una base técnica sólida y escalable. Además, la implementación de CI/CD con GitHub Actions, herramientas de calidad y seguridad (Ruff, Bandit, Safety, Dart Analyzer) y pruebas automatizadas de integración y E2E evidencian buenas prácticas de desarrollo y una entrega funcional verificable. |
-| **Viabilidad operativa** | El crecimiento proyectado del mercado fitness tanto en España como en Latinoamérica demuestra una oportunidad real de negocio. Además, la estrategia enfocada en entrenadores personales como multiplicadores de usuarios, junto con el análisis estructurado de riesgos y las pruebas de usabilidad realizadas, evidencian un proyecto con visión operativa, capacidad de mejora continua y potencial de escalabilidad. |
-| Conclusión ||
-
-
 # 2. Finanzas
 ## 2.1. Presupuesto Pre-Operación (mensual)
 
