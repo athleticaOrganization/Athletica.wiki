@@ -180,24 +180,643 @@ Diseñamos esta guía para que conozcas a fondo el funcionamiento de la aplicaci
 
 # 4. Despliegue de la Aplicación
 
-# 5. Desarrollo de código
+# Pruebas del proyecto Athletica
 
-Entregable asociado: Un desarrollo funcional mínimo viable (MVP) que contenga
-las funcionalidades de la solución planeadas en el Sprint 3 en el repositorio.
+Este documento describe las pruebas automatizadas que existen actualmente en el proyecto, que tipo de pruebas son y para que sirve cada grupo.
 
-Desarrollo Sprint 3
+## Resumen general
 
-Cumplimiento
-funcional
+El proyecto tiene pruebas en dos partes principales:
 
-● ¿Las historias de usuario planeadas para el Sprint 3 fueron
-implementadas correctamente en el MVP?
+- Backend: Django + Django REST Framework, ejecutado principalmente con `pytest` y tambien con clases `TestCase` de Django.
+- Frontend: Flutter, ejecutado con `flutter test`.
 
-Gestión
-técnica del
-desarrollo
+Cantidad aproximada de pruebas encontradas:
 
-● ¿Se usaron adecuadamente las herramientas de desarrollo
-como Git?
-● ¿El repositorio contiene todo el código correspondiente al
-MVP?
+- Backend: 101 pruebas.
+- Frontend: 17 pruebas.
+- Total: 118 pruebas.
+
+## Configuracion de pruebas
+
+### Backend
+
+Archivo de configuracion: `backend/pytest.ini`
+
+```ini
+[pytest]
+DJANGO_SETTINGS_MODULE = backend.settings
+python_files = tests.py test_*.py *_test.py
+```
+
+Esto indica que:
+
+- Las pruebas usan la configuracion Django definida en `backend.settings`.
+- Pytest descubre archivos llamados `tests.py`, archivos que empiezan por `test_` y archivos que terminan en `_test.py`.
+- Por eso se ejecutan tanto pruebas ubicadas en `backend/tests/` como pruebas dentro de apps, por ejemplo `users/tests.py` y `nutrition/tests.py`.
+
+Comando sugerido para ejecutar todas las pruebas del backend:
+
+```bash
+cd backend
+pytest
+```
+
+### Frontend
+
+Las pruebas del frontend estan en:
+
+- `frontend/test/widget_test.dart`
+- `frontend/test/reminders_test.dart`
+
+Comando sugerido:
+
+```bash
+cd frontend
+flutter test
+```
+
+## Tipos de pruebas presentes
+
+### 1. Pruebas unitarias
+
+Validan piezas pequenas de logica sin recorrer todo el sistema.
+
+Ejemplos:
+
+- Serializacion y deserializacion de `ReminderModel` en Flutter.
+- Manejo de fechas, recurrencia, zona horaria y valores por defecto en el modelo de recordatorios.
+- Fallback del servicio de recomendaciones de IA cuando la API externa falla.
+
+Sirven para verificar que funciones, modelos o servicios aislados se comporten correctamente.
+
+### 2. Pruebas de integracion
+
+Validan que varias capas trabajen juntas: endpoints, serializers, modelos y base de datos de prueba.
+
+Ejemplos:
+
+- Crear metas desde `/api/athlete/goals/`.
+- Registrar comidas desde `/api/nutrition/meals/`.
+- Crear sesiones de entrenamiento desde `/api/sessions/`.
+- Registrar series desde `/api/sets/`.
+- Crear grupos de entrenamiento desde `/api/groups/`.
+
+Sirven para comprobar que el backend responde bien cuando se usa como API real.
+
+### 3. Pruebas de API
+
+Son una forma especifica de prueba de integracion. Usan `APIClient` de Django REST Framework para hacer peticiones HTTP simuladas.
+
+Validan:
+
+- Codigos de respuesta, como `200`, `201`, `204`, `400`, `401`, `403` y `404`.
+- Permisos por rol, por ejemplo atleta vs coach.
+- Respuestas JSON.
+- Filtros por usuario autenticado.
+- Persistencia en base de datos.
+
+### 4. Pruebas de autorizacion y permisos
+
+Validan que un usuario no pueda acceder o modificar informacion que no le corresponde.
+
+Ejemplos:
+
+- Un atleta no puede ver recordatorios de otro atleta.
+- Un atleta no puede editar metas de otro atleta.
+- Un coach no puede editar grupos de otro coach.
+- Un atleta no puede crear grupos ni asignar rutinas.
+- Un coach distinto no puede asignar planes de nutricion ajenos.
+
+Sirven para proteger la privacidad y la seguridad de la aplicacion.
+
+### 5. Pruebas end-to-end parciales
+
+No son E2E de navegador completo, pero si recorren flujos completos de backend usando varios endpoints.
+
+Ejemplos:
+
+- Login de coach, creacion de rutina, asignacion a atleta y consulta de rutina activa.
+- Creacion de sesion de entrenamiento y registro de series.
+
+Sirven para validar que un flujo de usuario importante funciona de principio a fin dentro de la API.
+
+### 6. Pruebas de widget en Flutter
+
+Validan que una parte visual de Flutter se renderice correctamente.
+
+Ejemplo:
+
+- La app `WorkoutApp` debe mostrar la pantalla de login por defecto con textos como `BIENVENIDO` y `Usuario o Email`.
+
+Sirven para asegurar que la interfaz inicial cargue sin romperse.
+
+## Pruebas del backend
+
+## Recordatorios
+
+Archivo: `backend/tests/test_reminders.py`
+
+Cantidad: 27 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Persistencia.
+- Autorizacion.
+
+Estas pruebas cubren la funcionalidad de recordatorios de entrenamiento y nutricion.
+
+### Casos cubiertos
+
+- Crear recordatorio de entrenamiento con fecha y hora futura.
+- Crear recordatorio de alimentacion.
+- Crear recordatorios con recurrencia:
+  - Sin recurrencia.
+  - Diaria.
+  - Semanal.
+  - Mensual.
+- Validar que no se pueda crear un recordatorio sin `activity_type`.
+- Validar que no se pueda crear un recordatorio sin `remind_at`.
+- Validar que no se pueda crear un recordatorio con fecha pasada.
+- Listar recordatorios propios del atleta autenticado.
+- Retornar lista vacia cuando el atleta no tiene recordatorios.
+- Evitar que un atleta vea recordatorios de otro atleta.
+- Editar:
+  - Hora del recordatorio.
+  - Tipo de actividad.
+  - Recurrencia.
+  - Zona horaria.
+- Eliminar un recordatorio propio.
+- Evitar eliminar recordatorios de otro atleta.
+- Obtener recordatorios vencidos desde `/api/reminders/due/`.
+- Excluir recordatorios ya notificados.
+- Excluir recordatorios inactivos.
+- Excluir recordatorios futuros.
+- Marcar recordatorios vencidos como notificados usando `notified_at`.
+- Verificar persistencia en base de datos.
+- Verificar independencia entre recordatorios de usuarios distintos.
+- Bloquear creacion y listado para usuarios no autenticados.
+- Verificar que un coach no vea recordatorios de atletas si no le pertenecen.
+
+### Para que sirven
+
+Garantizan que el sistema de recordatorios funcione como una agenda segura por usuario, que respete fechas futuras, recurrencias, zonas horarias y estados de notificacion.
+
+## Metas de atleta
+
+Archivo: `backend/tests/test_goals.py`
+
+Cantidad: 11 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Autorizacion.
+
+Estas pruebas cubren el CRUD de metas del atleta.
+
+### Casos cubiertos
+
+- Crear una meta con todos los campos:
+  - Tipo de meta.
+  - Descripcion.
+  - Valor objetivo.
+  - Valor actual.
+  - Fecha limite.
+- Rechazar creacion de meta sin `goal_type`.
+- Listar metas propias.
+- Retornar lista vacia cuando no hay metas.
+- Consultar el detalle de una meta.
+- Retornar `404` si la meta no existe.
+- Editar una meta propia.
+- Evitar editar metas de otro atleta.
+- Eliminar una meta propia.
+- Retornar `404` al eliminar una meta inexistente.
+- Evitar eliminar metas de otro atleta.
+
+### Para que sirven
+
+Validan que cada atleta pueda gestionar sus objetivos personales y que las metas no sean visibles ni modificables por otros usuarios.
+
+## Grupos de entrenamiento
+
+Archivo: `backend/tests/test_groups.py`
+
+Cantidad: 10 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Permisos por rol.
+
+Estas pruebas cubren la gestion de grupos por parte de entrenadores.
+
+### Casos cubiertos
+
+- Coach crea un grupo con nombre valido.
+- Rechazar creacion de grupo sin nombre.
+- Coach agrega atletas a un grupo existente.
+- Retornar `404` al agregar atletas a un grupo inexistente.
+- Coach consulta miembros de su grupo.
+- Grupo sin miembros retorna lista vacia.
+- Coach edita el nombre de su grupo.
+- Coach no puede editar grupos de otro coach.
+- Coach lista solo sus propios grupos.
+- Atleta no puede crear grupos.
+
+### Para que sirven
+
+Garantizan que la administracion de grupos sea exclusiva del coach propietario y que un atleta no pueda acceder a acciones administrativas.
+
+## Dashboard de grupos
+
+Archivo: `backend/tests/test_group_dashboard.py`
+
+Cantidad: 11 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Agregacion de datos.
+- Permisos.
+
+Estas pruebas validan el tablero que ve un coach sobre los atletas de un grupo.
+
+### Casos cubiertos
+
+- Coach puede ver el dashboard de su grupo.
+- Grupo inexistente retorna `404`.
+- El dashboard muestra el ultimo peso registrado del atleta.
+- Atleta sin pesos muestra `latest_weight` en `null`.
+- Tendencia de peso:
+  - Baja.
+  - Sube.
+  - Estable.
+  - Sin datos.
+- Mostrar meta activa del atleta.
+- Atleta sin meta activa muestra `active_goal` en `null`.
+- Otro coach no puede ver el dashboard de un grupo ajeno.
+- Un atleta no puede ver el dashboard de grupo.
+
+### Para que sirven
+
+Comprueban que el coach pueda consultar informacion resumida y confiable de su grupo sin exponer datos a usuarios no autorizados.
+
+## Estadisticas comparativas
+
+Archivo: `backend/tests/test_comparative_stats.py`
+
+Cantidad: 2 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- Calculo de metricas.
+- API.
+
+### Casos cubiertos
+
+- Estadisticas mensuales:
+  - Compara entrenamientos del periodo actual contra el anterior.
+  - Calcula porcentaje de cambio.
+  - Compara promedio de peso.
+  - Usa registros de comida para calorias.
+- Estadisticas trimestrales:
+  - Verifica que la respuesta incluya `workouts`, `calories_daily_avg` y `weight_avg`.
+
+### Para que sirven
+
+Validan que el endpoint de estadisticas consolide correctamente datos de entrenamientos, peso y nutricion para mostrar progreso.
+
+## Recomendaciones de IA
+
+Archivo: `backend/tests/test_ai_recommendations.py`
+
+Cantidad: 3 pruebas.
+
+Tipo principal:
+
+- API.
+- Unitaria con mocks.
+- Manejo de errores.
+
+### Casos cubiertos
+
+- Endpoint de recomendaciones responde correctamente cuando el servicio de IA entrega ejercicios recomendados.
+- Si el usuario no tiene perfil de atleta, retorna `400`.
+- Si el modelo externo de IA falla, el servicio usa recomendaciones de respaldo en vez de romper el flujo.
+
+### Para que sirven
+
+Protegen la funcionalidad de recomendaciones para que funcione incluso si el proveedor externo falla o si faltan datos del atleta.
+
+## Configuracion de perfil
+
+Archivo: `backend/users/tests.py`
+
+Cantidad: 4 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Persistencia.
+- Validacion.
+
+### Casos cubiertos
+
+- Obtener configuracion de perfil para atleta.
+- Actualizar datos del atleta:
+  - Nombre.
+  - Edad.
+  - Altura.
+  - Peso.
+  - Objetivo de entrenamiento.
+- Verificar que el cambio de peso cree un `WeightLog`.
+- Verificar que el objetivo actualizado cree o active una meta.
+- Actualizar configuracion de perfil para coach.
+- Validar tipos incorrectos, por ejemplo `age` como texto.
+
+### Para que sirven
+
+Aseguran que la pantalla de configuracion de perfil lea y guarde datos correctamente segun el rol del usuario.
+
+## Nutricion: registros de comida
+
+Archivo: `backend/nutrition/tests.py`
+
+Clase: `MealRecordTestCase`
+
+Cantidad: 7 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Persistencia.
+- Filtros.
+- Autorizacion por usuario.
+
+### Casos cubiertos
+
+- Registrar comida asociada a una fecha.
+- Registrar tipo de comida, porcion y calorias.
+- Verificar que el registro se guarde en base de datos.
+- Listar registros de alimentacion.
+- Filtrar registros por fecha exacta.
+- Asegurar que un atleta solo vea sus propios registros.
+- Filtrar registros por rango con `start_date` y `end_date`.
+
+### Para que sirven
+
+Validan el registro diario de alimentacion y evitan que un atleta vea informacion nutricional de otros usuarios.
+
+## Nutricion: planes alimenticios
+
+Archivo: `backend/nutrition/tests.py`
+
+Clase: `NutritionPlanTestCase`
+
+Cantidad: 6 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Permisos por rol.
+- Autorizacion por propietario.
+
+### Casos cubiertos
+
+- Coach puede crear un plan nutricional.
+- Atleta no puede crear planes nutricionales.
+- Coach puede asignar un plan a un atleta.
+- Otro coach no puede asignar un plan que no le pertenece.
+- Coach puede actualizar un plan.
+- Coach puede eliminar un plan.
+
+### Para que sirven
+
+Garantizan que los planes de nutricion sean gestionados por entrenadores y que no se puedan modificar planes ajenos.
+
+## Rutinas: creacion
+
+Archivo: `backend/tests/routine/create_routine_test.py`
+
+Cantidad: 2 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Persistencia.
+
+### Casos cubiertos
+
+- Crear una rutina con datos validos y un ejercicio existente.
+- Verificar que la rutina quede asignada al usuario creador.
+- Verificar que se cree la relacion `RoutineExercise`.
+- Evitar que el mismo usuario cree dos rutinas con el mismo titulo.
+
+### Para que sirven
+
+Validan la creacion correcta de rutinas y previenen duplicados por usuario.
+
+## Rutinas: registro y gestion de ejercicios
+
+Archivo: `backend/tests/routine/exercise_registration_test.py`
+
+Cantidad: 4 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Persistencia.
+- Flujo parcial end-to-end.
+
+### Casos cubiertos
+
+- Agregar un ejercicio a una rutina.
+- Crear una sesion de entrenamiento.
+- Registrar series, repeticiones y peso.
+- Verificar que las series se guarden en `SetLog`.
+- Rechazar datos invalidos, como repeticiones negativas.
+- Eliminar un ejercicio de una rutina.
+
+### Para que sirven
+
+Comprueban que el usuario pueda construir una rutina, iniciar entrenamiento y registrar el trabajo realizado.
+
+## Rutinas: registro de entrenamiento
+
+Archivo: `backend/tests/routine/register_training_test.py`
+
+Cantidad: 2 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Validacion.
+
+### Casos cubiertos
+
+- Registrar una sesion y una serie con repeticiones y peso positivos.
+- Rechazar repeticiones negativas.
+- Rechazar peso negativo.
+
+### Para que sirven
+
+Protegen la calidad de los datos del entrenamiento, evitando registros fisicamente invalidos.
+
+## Rutinas: asignacion a atletas
+
+Archivo: `backend/tests/routine/routine_assignment_test.py`
+
+Cantidad: 8 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Permisos por rol.
+- Flujo end-to-end parcial.
+
+### Casos cubiertos
+
+- Coach asigna una rutina a un atleta.
+- Al asignar una nueva rutina activa, reemplaza la anterior.
+- Atleta no puede asignar rutinas.
+- Consultar la rutina activa de un atleta.
+- Coach sin rutinas obtiene lista vacia.
+- Asignar desde rutina inexistente retorna `404`.
+- Coach sin rutinas no puede asignar.
+- Flujo completo:
+  - Login del coach.
+  - Creacion de rutina.
+  - Asignacion al atleta.
+  - Consulta como atleta de la rutina activa.
+
+### Para que sirven
+
+Validan uno de los flujos principales del sistema: que un coach pueda preparar y asignar una rutina, y que el atleta pueda verla como rutina activa.
+
+## Rutinas: historial de entrenamientos
+
+Archivo: `backend/tests/routine/workout_history_test.py`
+
+Cantidad: 4 pruebas.
+
+Tipo principal:
+
+- Integracion.
+- API.
+- Filtros.
+- Paginacion.
+- Autorizacion por usuario.
+
+### Casos cubiertos
+
+- Filtrar historial por rango de fechas.
+- Ordenar resultados por fecha descendente.
+- No retornar sesiones de otros usuarios.
+- Soportar parametros de paginacion `page` y `page_size`.
+- Retornar `400` cuando faltan fechas o las fechas son invalidas.
+
+### Para que sirven
+
+Garantizan que el historial de entrenamientos sea consultable por fecha, paginado y privado por usuario.
+
+## Frontend
+
+## Widget principal
+
+Archivo: `frontend/test/widget_test.dart`
+
+Cantidad: 1 prueba.
+
+Tipo principal:
+
+- Widget test.
+- Renderizado basico de UI.
+
+### Caso cubierto
+
+- Renderiza `WorkoutApp`.
+- Usa `SharedPreferences.setMockInitialValues({})` para evitar dependencias reales de persistencia.
+- Verifica que aparezca la pantalla de login por defecto con:
+  - `BIENVENIDO`.
+  - `Usuario o Email`.
+
+### Para que sirve
+
+Comprueba que la aplicacion Flutter arranque y muestre la pantalla inicial esperada sin fallar por almacenamiento local.
+
+## Modelo de recordatorios en Flutter
+
+Archivo: `frontend/test/reminders_test.dart`
+
+Cantidad: 16 pruebas.
+
+Tipo principal:
+
+- Unitarias.
+- Modelo/serializacion.
+- Casos borde.
+
+### Casos cubiertos
+
+- `ReminderModel.fromJson` crea una instancia desde JSON.
+- Convierte fechas UTC a hora local.
+- Maneja `notified_at` cuando viene informado.
+- Usa `recurrence = none` por defecto cuando no llega ese campo.
+- Usa `timezone = UTC` por defecto cuando no llega ese campo.
+- `ReminderModel.toJson` serializa correctamente.
+- Convierte hora local a UTC al serializar.
+- Compara valores equivalentes entre dos recordatorios.
+- Soporta tipos de actividad:
+  - `training`.
+  - `nutrition`.
+- Soporta recurrencias:
+  - `none`.
+  - `daily`.
+  - `weekly`.
+  - `biweekly`.
+  - `monthly`.
+- Maneja formatos comunes de zona horaria:
+  - `UTC`.
+  - `America/Bogota`.
+  - `America/New_York`.
+  - `Europe/London`.
+  - `Asia/Tokyo`.
+- Verifica el campo `is_active`.
+- Diferencia recordatorios con y sin `notified_at`.
+- Maneja fechas de ano bisiesto.
+- Preserva precision de hora y minuto.
+- Prueba ida y vuelta de serializacion.
+
+### Para que sirven
+
+Garantizan que el frontend entienda correctamente los recordatorios que llegan del backend y que envie fechas, recurrencias y zonas horarias en el formato esperado.
+
+## Cobertura funcional por modulo
+
+| Modulo | Archivos de prueba | Tipo predominante | Que valida |
+| --- | --- | --- | --- |
+| Recordatorios | `backend/tests/test_reminders.py`, `frontend/test/reminders_test.dart` | API, integracion, unitarias | Crear, listar, editar, eliminar, notificar y serializar recordatorios |
+| Metas | `backend/tests/test_goals.py` | API, integracion | CRUD de metas y privacidad por atleta |
+| Grupos | `backend/tests/test_groups.py` | API, permisos | Creacion, edicion, miembros y propiedad del coach |
+| Dashboard de grupos | `backend/tests/test_group_dashboard.py` | API, agregacion | Pesos, tendencias, metas activas y permisos |
+| Estadisticas | `backend/tests/test_comparative_stats.py` | Integracion, calculos | Comparativas mensuales y trimestrales |
+| IA | `backend/tests/test_ai_recommendations.py` | API, mocks | Recomendaciones y fallback ante error externo |
+| Perfil | `backend/users/tests.py` | API, persistencia | Obtener y actualizar configuracion de perfil |
+| Nutricion | `backend/nutrition/tests.py` | API, permisos, filtros | Comidas y planes nutricionales |
+| Rutinas | `backend/tests/routine/*.py` | API, integracion, E2E parcial | Creacion, asignacion, sesiones, series e historial |
+| UI Flutter | `frontend/test/widget_test.dart` | Widget test | Renderizado inicial de pantalla de login |
+
