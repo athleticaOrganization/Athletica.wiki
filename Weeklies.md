@@ -164,6 +164,10 @@ Semana dedicada al desarrollo técnico, aplicación de sugerencias del sprint an
 
 Esta semana se centró en la integración de Sonarqube para analizar la deuda técnica, la finalización de la documentación estratégica y la preparación de la presentación del proyecto Athletica.
 
+
+# **Sprint 3**
+
+
 ## **Week 15**
 > 🗓 **Date: 05/05/2026**
 
