@@ -180,7 +180,19 @@ Diseñamos esta guía para que conozcas a fondo el funcionamiento de la aplicaci
 
 # 4. Despliegue de la Aplicación
 
-# Pruebas del proyecto Athletica
+Aplicación Web (Frontend): [https://athletica-flutter.vercel.app](https://www.google.com/url?sa=E&source=gmail&q=https://athletica-flutter.vercel.app)
+
+API / Backend (Servicios): [https://athletica-backend.onrender.com](https://www.google.com/search?q=https://athletica-backend.onrender.com)
+
+
+Frontend (Interfaz de Usuario): Desarrollado en Flutter Web. Esta tecnología nos permite tener una única base de código que se compila para múltiples plataformas. En esta fase, he desplegado la versión web en Vercel, lo que garantiza una carga rápida global mediante su red de distribución de contenido (CDN).
+
+Backend (Lógica y Datos): Implementado en Django (Python). Se encarga de la gestión de la lógica de negocio y la persistencia de datos. Este backend está desplegado en Render, operando como una API RESTful que permite la comunicación segura con el frontend.
+
+Integración y Seguridad: La comunicación entre el frontend y el backend se realiza mediante peticiones HTTP. He configurado políticas de CORS (Cross-Origin Resource Sharing) en Django para permitir la interacción segura y autorizada entre los dominios de Vercel y Render, asegurando la integridad de los datos durante el proceso de registro."
+
+
+# 5. Pruebas del proyecto Athletica
 
 Este documento describe las pruebas automatizadas que existen actualmente en el proyecto, que tipo de pruebas son y para que sirve cada grupo.
 
