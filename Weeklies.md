@@ -155,14 +155,34 @@ El enfoque principal de esta semana fue la documentación técnica, actualizando
 
 
 ## **Week 13**
-> 🗓 **Date: 21/03/2026**
+> 🗓 **Date: 21/04/2026**
 
 Semana dedicada al desarrollo técnico, aplicación de sugerencias del sprint anterior y la implementación del perfil entrenador.
 
 ## **Week 14**
-> 🗓 **Date: 28/03/2026**
+> 🗓 **Date: 28/04/2026**
 
 Esta semana se centró en la integración de Sonarqube para analizar la deuda técnica, la finalización de la documentación estratégica y la preparación de la presentación del proyecto Athletica.
+
+## **Week 15**
+> 🗓 **Date: 05/05/2026**
+
+Realizamos una sesión de retroalimentación para evaluar el progreso del proyecto, identificar aspectos de mejora y definir los objetivos y tareas que se desarrollarán en el próximo sprint.
+
+
+## **Week 16**
+> 🗓 **Date: 12/05/2026**
+
+En esta sesión, el equipo realizó la asignación de tareas para el Sprint 3.
+Semana dedicada al desarrollo técnico y aplicación de sugerencias del sprint anterior 
+
+
+## **Week 17**
+> 🗓 **Date: 19/05/2026**
+
+Reunión de verificación de sprint (entre team)
+Realizamos la entrega del MVP final, presentando la versión funcional del proyecto con las características principales implementadas y validadas.
+
 
 
 
